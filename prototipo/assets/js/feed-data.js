@@ -19,7 +19,7 @@ window.FEED_DATA = {
   semana: {
     eyebrow: "Atualização da Semana",
     title: "9 estudos reais para atualizar sua conduta nesta semana",
-    texto: "Um estudo observacional em enfermarias de medicina interna (Frontiers in Nutrition) mostra que quase metade dos pacientes internados está em risco nutricional, mas que 74% desses pacientes não recebem nenhuma intervenção nutricional durante a internação — reforçando a lacuna entre triagem e conduta efetiva. Uma coorte coreana de 15 anos (estudo KNOW-CKD, JAMA Network Open) mostra que ingestão de proteína abaixo de 0,6 g/kg/dia associa-se a maior risco de falência renal e de morte em pacientes com doença renal crônica não dialítica, contrariando a ideia de que restringir ao máximo sempre protege o rim. Uma meta-análise de 11 estudos (Clinical Nutrition) mostra que a dieta cetogênica muito baixa em carboidrato melhora peso, resistência insulínica e perfil hormonal em mulheres com SOP e sobrepeso, mas os próprios autores pedem ensaios mais longos antes de recomendá-la como conduta padrão. Uma meta-análise de 7 ECRs (Journal of the International Society of Sports Nutrition) mostra que a creatina traz ganho pequeno, porém real, de massa magra e força em mulheres na pós-menopausa, principalmente quando combinada a treino de força. Um ensaio randomizado na Índia (Frontiers in Nutrition) mostra que o consumo diário de amêndoas por 20 semanas melhora a qualidade percebida do sono, com a ressalva de que o estudo foi financiado pela indústria de amêndoas. O ensaio BIOME (British Journal of Nutrition, financiado pela empresa ZOE) mostra que uma mistura de mais de 30 alimentos vegetais muda mais a composição da microbiota do que um probiótico de cepa única em apenas 6 semanas. Um estudo de coorte da Columbia University (Frontiers in Nutrition) mostra que somar ômega-3 às vitaminas pré-natais associa-se a menor taxa de parto prematuro em gestantes nulíparas, ainda que sem provar causalidade. O ensaio cluster randomizado H2GO! (JAMA Network Open) mostra que um programa comunitário de 6 semanas focado em reduzir bebidas açucaradas melhora o escore z de IMC de crianças de 8-13 anos ao longo de 12 meses. E o ensaio multicêntrico ABA-feed (BMJ) mostra que um programa intensivo de suporte de pares não aumenta as taxas de amamentação além do que o cuidado padrão já entrega no Reino Unido. Cada card abre a leitura completa com o link do estudo original."
+    texto: "Uma meta-análise de 12 ECRs (Clinical Nutrition) mostra que elevar a dose de proteína enteral até o teto das diretrizes (2,0 g/kg/dia) não reduz a mortalidade em pacientes críticos e pode aumentar o risco de óbito em quem tem lesão renal aguda. Um ensaio randomizado multicêntrico (Osteoporosis International) mostra que o alimento médico simbiótico SBD111 não reduz a perda óssea da coluna lombar na média das mulheres na pós-menopausa, com sinal de benefício restrito a subgrupos com obesidade ou osteopenia — e financiado pela empresa que vende o produto. Um ensaio randomizado de 8 semanas (Frontiers in Nutrition) mostra que periodizar o carboidrato melhora a economia de corrida no limiar de lactato em homens recreacionalmente ativos, sem mudar o desempenho geral. Um ensaio cruzado com ressonância magnética (Obesity) mostra que 2 semanas de dieta ultraprocessada reduzem a resposta do cérebro a um alimento recompensador em adultos de 18-21 anos, mas não em adultos de 22-25 anos. Uma análise de 14 anos do NHANES (Clinical Gastroenterology and Hepatology) mostra que o uso de suplementos probióticos cresceu até 786% entre crianças e adolescentes nos EUA, sem crescimento equivalente no consumo de fibra. Uma revisão sistemática por cepa (Journal of Clinical Medicine) mostra que só algumas cepas específicas de probiótico (como B. longum 35624 e L. rhamnosus GG) têm evidência consistente para a síndrome do intestino irritável, enquanto outras amplamente vendidas não mostram efeito. Um ensaio piloto randomizado (Obesity Science & Practice) mostra que suporte alimentar estruturado reduz o reganho de peso nos 4 meses após a suspensão do GLP-1. O ensaio PrEggNut (The New England Journal of Medicine) mostra que aumentar o consumo de ovo e amendoim na gestação e na amamentação não reduz a alergia a esses alimentos no bebê. E um ensaio cruzado apresentado no Kidney Week 2026 (American Society of Nephrology) mostra que liberalizar o potássio de frutas e vegetais aumenta sua excreção urinária sem elevar o potássio sérico em adultos com doença renal crônica. Cada card abre a leitura completa com o link do estudo original."
   },
 
   /* Categorias (chips do feed) */
@@ -32,271 +32,271 @@ window.FEED_DATA = {
   cards: [
     /* ------------------------------------------------------------------ */
     {
-      id: "triagem-nutricional-hospitalar-oportunidades-perdidas-coorte",
+      id: "dose-proteina-enteral-pacientes-criticos-meta-analise",
       categoria: "Clínica",
-      areas: ["Clínica", "Gestão"],
-      data: "13 mai 2026",
-      title: "Estudo em enfermarias de clínica médica: quase metade dos pacientes internados está em risco nutricional, e 74% deles não recebe nenhuma intervenção nutricional",
-      resumo: "Estudo observacional em enfermarias de medicina interna avaliou pacientes adultos triados por risco nutricional (NRS-2002) nas primeiras 48 horas de internação: cerca de 42% foram classificados em risco nutricional, mas 74,4% desses pacientes de risco não receberam nenhuma intervenção nutricional durante a internação; os poucos que receberam suplementação nutricional mostraram tendência a menor mortalidade do que os que não receberam, uma associação consistente com benefício, mas que não prova causalidade.",
-      mudou: "Reforça, com dados hospitalares recentes, que a lacuna entre identificar o risco nutricional e efetivamente agir sobre ele continua grande na prática — quase 3 em cada 4 pacientes de risco ficam sem intervenção, mesmo quando a triagem já aponta a necessidade.",
-      aplicar: "Use este dado para reforçar, junto à equipe multiprofissional, que a triagem nutricional (NRS-2002 ou equivalente) só tem valor se estiver acoplada a um fluxo claro de encaminhamento e intervenção — proponha ou participe de auditorias que garantam que todo paciente identificado em risco nas primeiras 48h realmente receba avaliação e conduta nutricional, não apenas o registro do escore no prontuário.",
-      evidencia: 3,
-      link: "https://doi.org/10.3389/fnut.2026.1755750",
+      areas: ["Clínica"],
+      data: "29 mai 2026",
+      title: "Meta-análise: elevar a dose de proteína enteral até o teto das diretrizes (2,0 g/kg/dia) não reduz a mortalidade em pacientes críticos, e pode aumentar o risco em quem tem lesão renal aguda",
+      resumo: "Revisão sistemática com meta-análise de 12 ensaios clínicos randomizados (cerca de 6.440 pacientes adultos em estado crítico) comparou a oferta de proteína enteral em dose 'maior' (1,2-2,0 g/kg/dia, alinhada às diretrizes ASPEN/ESPEN) com dose 'menor' (abaixo de 1,2 g/kg/dia): não houve diferença de mortalidade entre os grupos (RR 1,01; IC95% 0,92-1,12), e no subgrupo de pacientes com lesão renal aguda (3 ECRs, 755 pacientes) a dose maior associou-se a maior mortalidade (RR 1,29; IC95% 1,05-1,58).",
+      mudou: "Reforça, com a maior síntese já feita sobre o tema, que simplesmente aumentar a dose de proteína enteral até o teto recomendado pelas diretrizes não traz benefício de sobrevida em pacientes críticos em geral — e pode ser prejudicial especificamente em quem tem lesão renal aguda, um subgrupo que antes não tinha evidência tão clara contra doses mais altas.",
+      aplicar: "Ao prescrever nutrição enteral em UTI, evite escalar a dose de proteína além de cerca de 1,2 g/kg/dia apenas porque a diretriz permite até 2,0 g/kg/dia — inicie com dose baixa e progrida de forma gradual, e seja particularmente cauteloso em pacientes com lesão renal aguda, onde doses mais altas podem estar associadas a maior mortalidade.",
+      evidencia: 5,
+      link: "https://documentserver.uhasselt.be/bitstream/1942/49182/1/main.pdf",
       fonte: {
-        autores: "Marinho, Craveiro, Ferreira, Carolino, Lopes, Correia, Marinho e Santos",
+        autores: "Summers, Bels, Karahalios e cols. (incluindo Heyland, Mesotten e Stoppe)",
+        revista: "Clinical Nutrition",
+        ano: "2026 (volume 61, artigo 106665)",
+        desenho: "Revisão sistemática com meta-análise de ensaios clínicos randomizados",
+        amostra: "12 ECRs, aproximadamente 6.440 pacientes adultos em estado crítico; busca atualizada até julho de 2025",
+        doi: "10.1016/j.clnu.2026.106665",
+        acesso: "Cópia do manuscrito aceito disponível no repositório institucional da Universidade de Hasselt (PMID 42048978); verificar acesso ao texto final no site da revista"
+      },
+      leitura: [
+        { h: "A pergunta do estudo", p: "Diretrizes como ASPEN e ESPEN recomendam oferecer de 1,2 a 2,0 g/kg/dia de proteína a pacientes críticos, mas ensaios individuais recentes vinham sugerindo que doses mais altas nem sempre trazem benefício e podem até ser prejudiciais em subgrupos específicos. Os autores reuniram os ensaios randomizados disponíveis para testar, de forma mais robusta, se a dose maior de proteína enteral melhora desfechos clínicos em relação à dose menor." },
+        { h: "Como o estudo foi feito", p: "A revisão sistemática identificou ensaios clínicos randomizados em pacientes adultos críticos que compararam proteína enteral em dose 'maior' (1,2-2,0 g/kg/dia) com dose 'menor' (abaixo de 1,2 g/kg/dia), com busca atualizada até julho de 2025. Doze ECRs, somando cerca de 6.440 pacientes, entraram na meta-análise de mortalidade; um subgrupo de 3 ECRs (755 pacientes) avaliou especificamente pacientes com lesão renal aguda." },
+        { h: "O que foi encontrado", p: "No conjunto geral, a dose maior de proteína não reduziu a mortalidade em comparação com a dose menor (RR 1,01; IC95% 0,92-1,12; I²=0%). No subgrupo com lesão renal aguda, porém, a dose maior associou-se a maior mortalidade (RR 1,29; IC95% 1,05-1,58), um sinal consistente com uma meta-análise anterior menor sobre o mesmo subgrupo." },
+        { h: "O que isso não responde", p: "A definição de lesão renal aguda variou entre os ensaios incluídos, o que limita a precisão do subgrupo. A revisão também não separa claramente o efeito por fase da doença crítica (fase aguda inicial versus recuperação), e os próprios autores de revisões anteriores notam que doses mais altas podem trazer benefício mais tarde na recuperação, quando a resistência anabólica característica do início da internação já diminuiu." },
+        { h: "Na prática do consultório/UTI", p: "Ao prescrever ou ajustar a nutrição enteral em UTI, evite escalar a proteína além de cerca de 1,2 g/kg/dia apenas porque a diretriz permite até 2,0 g/kg/dia — comece com dose baixa e progrida de forma gradual conforme a evolução clínica, e seja particularmente cauteloso ao elevar a dose em pacientes com lesão renal aguda, onde o sinal de maior mortalidade com dose alta é mais consistente." }
+      ]
+    },
+
+    /* ------------------------------------------------------------------ */
+    {
+      id: "sbd111-simbiotico-perda-ossea-pos-menopausa-ecr",
+      categoria: "Saúde da Mulher",
+      areas: ["Saúde da Mulher", "Suplementação"],
+      data: "15 ago 2025",
+      title: "ECR multicêntrico (SBD111): simbiótico não reduz a perda óssea da coluna lombar na média das mulheres na pós-menopausa, mas mostra sinal de benefício em subgrupos com obesidade ou osteopenia",
+      resumo: "Ensaio clínico randomizado, duplo-cego, multicêntrico, controlado por placebo, com 286 mulheres de 1 a 6 anos após a menopausa testou o alimento médico simbiótico SBD111 (duas vezes ao dia por 12 meses, com vitamina D para todas as participantes): no desfecho primário — variação da densidade mineral óssea da coluna lombar em 12 meses — não houve diferença significativa entre SBD111 e placebo; em análises de subgrupo pré-especificadas, o SBD111 associou-se a menor perda óssea do quadril em mulheres com IMC ≥30 kg/m² e a menor perda do colo do fêmur em mulheres com osteopenia.",
+      mudou: "Mostra, de forma honesta, que um simbiótico específico comercializado para saúde óssea não sustenta a promessa geral de proteger a coluna lombar na média das mulheres na pós-menopausa — o sinal positivo aparece apenas em subgrupos pré-especificados (obesidade ou osteopenia), o que deve ser lido como hipótese a confirmar, não como benefício estabelecido para todas as pacientes.",
+      aplicar: "Não recomende o SBD111 (ou simbióticos semelhantes) como estratégia geral e isolada para prevenir perda óssea em todas as pacientes na pós-menopausa — se a paciente já usa ou considera usar o produto, explique que o resultado principal do estudo foi negativo, que o sinal positivo existe apenas em subgrupos específicos (obesidade ou osteopenia) e que o estudo foi financiado pela empresa que vende o produto, o que pede cautela adicional na interpretação.",
+      evidencia: 4,
+      link: "https://doi.org/10.1007/s00198-025-07650-7",
+      fonte: {
+        autores: "Autoria não detalhada nos resumos consultados — conferir no artigo original",
+        revista: "Osteoporosis International",
+        ano: "2025",
+        desenho: "Ensaio clínico randomizado, duplo-cego, multicêntrico, controlado por placebo",
+        amostra: "286 mulheres na pós-menopausa (1-6 anos após a menopausa); 221 (77%) completaram os 12 meses de acompanhamento",
+        doi: "10.1007/s00198-025-07650-7",
+        acesso: "Verificar acesso ao texto completo no site da revista (Springer); estudo patrocinado pela Solarea Bio, fabricante do SBD111; registro NCT05009875"
+      },
+      leitura: [
+        { h: "A pergunta do estudo", p: "Simbióticos (combinações de probióticos e prebióticos) vêm sendo testados como estratégia nutricional para reduzir a perda óssea acelerada que ocorre nos primeiros anos após a menopausa. Os autores testaram se o alimento médico simbiótico SBD111, tomado por 12 meses, reduz a perda de densidade mineral óssea em mulheres recentemente na pós-menopausa." },
+        { h: "Como o estudo foi feito", p: "O ensaio multicêntrico, duplo-cego, controlado por placebo, randomizou 286 mulheres saudáveis de 1 a 6 anos após a menopausa para tomar SBD111 ou placebo (maltodextrina) duas vezes ao dia por 12 meses; todas as participantes também receberam vitamina D. O desfecho primário foi a variação da densidade mineral óssea da coluna lombar em 12 meses, com análises de subgrupo pré-especificadas por IMC e por presença de osteopenia." },
+        { h: "O que foi encontrado", p: "No desfecho primário, não houve diferença estatisticamente significativa entre os grupos na variação da densidade óssea da coluna lombar. Nas análises de subgrupo pré-especificadas, porém, o SBD111 associou-se a menor perda de densidade óssea do quadril em mulheres com IMC ≥30 kg/m² e a menor perda do colo do fêmur em mulheres com osteopenia — os autores descrevem esses achados como exploratórios." },
+        { h: "O que isso não responde", p: "Como o resultado positivo veio de análises de subgrupo, e não do desfecho primário pré-definido, ele deve ser tratado como gerador de hipótese, não como benefício comprovado — seria necessário um novo ensaio desenhado especificamente para essas populações (obesidade ou osteopenia) para confirmar o efeito. O estudo também foi financiado pela empresa que fabrica o produto testado, o que é um conflito de interesse relevante." },
+        { h: "Na prática do consultório", p: "Não recomende o SBD111 como estratégia isolada e geral para proteger a saúde óssea de toda paciente na pós-menopausa. Se a paciente já usa ou pergunta sobre o produto, explique que o desfecho principal do estudo foi negativo, que o sinal positivo apareceu só em subgrupos específicos e que o financiamento do fabricante pede uma leitura cautelosa — priorize as estratégias com evidência mais consolidada (cálcio, vitamina D, exercício de resistência) como base do cuidado ósseo." }
+      ]
+    },
+
+    /* ------------------------------------------------------------------ */
+    {
+      id: "periodizacao-carboidrato-economia-corrida-ecr",
+      categoria: "Esportiva",
+      areas: ["Esportiva"],
+      data: "15 jan 2026",
+      title: "ECR de 8 semanas: periodizar o consumo de carboidrato melhora a economia de corrida no limiar de lactato em homens recreacionalmente ativos, mas não muda o desempenho geral",
+      resumo: "Ensaio clínico randomizado de 8 semanas comparou a periodização de carboidrato (alternando fases de baixa e alta disponibilidade) com dietas contínuas de baixo carboidrato/alta gordura e de alto carboidrato, em homens recreacionalmente ativos em treinamento de corrida: a economia de corrida no limiar de lactato melhorou apenas no grupo de periodização (p<0,05), e a reintrodução de carboidrato restaurou o padrão de utilização de substrato observado no início do estudo, indicando que a flexibilidade metabólica é reversível; não houve diferença entre os grupos no desempenho geral, que melhorou com o tempo em todos eles.",
+      mudou: "Sugere que periodizar o carboidrato — e não apenas restringi-lo ou mantê-lo alto o tempo todo — pode trazer um benefício metabólico específico e mensurável (a economia de corrida no limiar de lactato), mesmo sem se traduzir, neste estudo, em ganho de desempenho geral; os próprios autores pedem avaliações de desempenho mais sensíveis em estudos futuros antes de recomendações práticas mais firmes.",
+      aplicar: "Para corredores recreacionais que já têm uma base de treino estruturada, considerar a periodização de carboidrato (fases de baixa disponibilidade alternadas com fases de alta disponibilidade, ajustadas à carga de treino) pode ser uma estratégia razoável para melhorar a economia de corrida — mas comunique que, neste estudo, isso não se traduziu em ganho claro de desempenho, tratando-a como ajuste metabólico fino, não como substituto de uma estratégia nutricional básica bem ajustada ao treino.",
+      evidencia: 3,
+      link: "https://doi.org/10.3389/fnut.2025.1750042",
+      fonte: {
+        autores: "Kripp, Feichter e König",
         revista: "Frontiers in Nutrition",
         ano: "2026",
-        desenho: "Estudo observacional de coorte em enfermarias de medicina interna",
-        amostra: "Pacientes adultos internados, triados por risco nutricional (NRS-2002) nas primeiras 48 horas de internação",
-        doi: "10.3389/fnut.2026.1755750",
+        desenho: "Ensaio clínico randomizado de 8 semanas, com 3 braços dietéticos",
+        amostra: "Homens recreacionalmente ativos em treinamento de corrida, avaliados no início (T0), em 4 semanas (T1) e em 8 semanas (T2)",
+        doi: "10.3389/fnut.2025.1750042",
         acesso: "Acesso aberto (texto completo livre, Frontiers)"
       },
       leitura: [
-        { h: "A pergunta do estudo", p: "A triagem de risco nutricional ao internar é amplamente recomendada, mas é comum que o escore seja registrado sem disparar um encaminhamento real. Os autores quiseram quantificar, em enfermarias de medicina interna, quantos pacientes de risco de fato não recebem nenhuma intervenção nutricional, e se isso se relaciona a desfechos como mortalidade." },
-        { h: "Como o estudo foi feito", p: "Pacientes adultos internados em enfermarias de medicina interna foram triados quanto ao risco nutricional pelo NRS-2002 nas primeiras 48 horas de internação. Os pesquisadores acompanharam quais desses pacientes de risco receberam alguma forma de intervenção nutricional (como suplementação oral) durante a internação, e compararam desfechos entre quem recebeu e quem não recebeu." },
-        { h: "O que foi encontrado", p: "Cerca de 42% dos pacientes internados foram classificados em risco nutricional. Entre esses, 74,4% não receberam nenhuma intervenção nutricional durante a internação. Os pacientes de risco que receberam suplementação nutricional apresentaram tendência a menor mortalidade do que os que não receberam, embora essa associação não comprove causalidade." },
-        { h: "O que isso não responde", p: "Os resumos consultados não detalham o tamanho exato da amostra, o período de coleta nem se o desenho foi prospectivo ou retrospectivo, o que limita uma avaliação mais fina da robustez estatística. Também não é possível, a partir da associação observada, afirmar que a suplementação nutricional por si só reduziu a mortalidade — pacientes que recebem intervenção podem diferir sistematicamente dos que não recebem." },
-        { h: "Na prática do consultório", p: "Use este achado para reforçar, junto à equipe hospitalar multiprofissional, que a triagem nutricional só cumpre sua função quando acoplada a um fluxo claro de ação — proponha ou participe de auditorias que verifiquem se todo paciente identificado em risco nas primeiras 48h realmente recebe avaliação e conduta nutricional subsequente, e não apenas o registro do escore no prontuário." }
+        { h: "A pergunta do estudo", p: "Dietas contínuas de baixo carboidrato/alta gordura podem melhorar a oxidação de gordura, mas às vezes às custas de desempenho em alta intensidade; dietas contínuas de alto carboidrato garantem substrato, mas sem o estímulo adaptativo de treinar com baixa disponibilidade. Os autores testaram se alternar fases de baixa e alta disponibilidade de carboidrato (periodização) traz vantagens metabólicas e de desempenho em relação às duas estratégias contínuas." },
+        { h: "Como o estudo foi feito", p: "O ensaio randomizado de 8 semanas distribuiu homens recreacionalmente ativos em treinamento de corrida em três grupos: periodização de carboidrato, dieta contínua de baixo carboidrato/alta gordura e dieta contínua de alto carboidrato. Economia de corrida, flexibilidade metabólica (uso de substrato) e desempenho foram avaliados no início, em 4 semanas e em 8 semanas." },
+        { h: "O que foi encontrado", p: "A economia de corrida no limiar de lactato melhorou de forma significativa apenas no grupo de periodização (p<0,05). A reintrodução de carboidrato nesse grupo restaurou o padrão de utilização de substrato observado no início do estudo, mostrando que a flexibilidade metabólica induzida é reversível. O desempenho geral melhorou ao longo do tempo nos três grupos, sem diferença significativa entre eles." },
+        { h: "O que isso não responde", p: "O estudo não usou um teste de desempenho mais sensível ou específico para detectar diferenças pequenas entre os grupos, e os próprios autores apontam essa limitação. A amostra é de homens recreacionalmente ativos, o que limita a extrapolação para atletas de elite ou para mulheres, e o estudo não avaliou desfechos de longo prazo além das 8 semanas." },
+        { h: "Na prática do consultório", p: "Para corredores recreacionais com base de treino já estruturada, a periodização de carboidrato pode ser considerada como estratégia para melhorar a economia de corrida, mas comunique que o ganho de desempenho geral não foi demonstrado neste estudo — trate-a como um ajuste metabólico fino, a ser somado a uma estratégia nutricional básica já bem ajustada ao volume e à intensidade do treino, não como substituto dela." }
       ]
     },
 
     /* ------------------------------------------------------------------ */
     {
-      id: "proteina-baixa-risco-falencia-renal-know-ckd-coorte",
-      categoria: "Clínica",
-      areas: ["Renal", "Clínica"],
-      data: "02 nov 2026",
-      title: "Coorte coreana KNOW-CKD (15 anos): ingestão de proteína abaixo de 0,6 g/kg/dia associa-se a maior risco de falência renal e de morte em pacientes com DRC não dialítica",
-      resumo: "Estudo de coorte prospectivo coreano (KNOW-CKD) acompanhou 1.861 pacientes com doença renal crônica não dialítica por mediana de 9,3 anos: quem consumia menos de 0,6 g/kg/dia de proteína teve cerca de 42% mais risco de evoluir para falência renal com necessidade de terapia renal substitutiva, e risco de mortalidade por todas as causas mais que o dobro, em comparação com quem tinha ingestão proteica mais alta.",
-      mudou: "Contraria a ideia de que 'quanto menos proteína, melhor' para preservar a função renal — neste estudo, a restrição proteica muito acentuada (abaixo de 0,6 g/kg/dia) associou-se a pior desfecho renal e maior mortalidade, não a proteção.",
-      aplicar: "Ao prescrever dieta hipoproteica para pacientes com DRC não dialítica, evite restringir abaixo de 0,6 g/kg/dia sem forte justificativa clínica e acompanhamento nutricional rigoroso — as diretrizes atuais (como KDIGO 2024) seguem recomendando algo em torno de 0,8 g/kg/dia para a maioria dos adultos com DRC; lembre-se também que este é um estudo observacional, então trate a associação com cautela e individualize conforme estágio da doença, estado nutricional e comorbidades.",
+      id: "dieta-ultraprocessada-resposta-cerebral-recompensa-ecr",
+      categoria: "Comportamental",
+      areas: ["Comportamental", "Obesidade"],
+      data: "18 nov 2026",
+      title: "ECR cruzado com ressonância magnética: 2 semanas de dieta ultraprocessada reduzem a resposta cerebral a um alimento recompensador em adultos de 18-21 anos, mas não em adultos de 22-25 anos",
+      resumo: "Ensaio clínico randomizado cruzado fez adultos jovens completarem duas dietas controladas de 14 dias cada (uma rica em alimentos ultraprocessados, outra livre deles), com ressonância magnética funcional antes e depois de cada dieta enquanto recebiam um milkshake ou uma solução sem sabor: nos participantes de 18-21 anos, a dieta ultraprocessada associou-se a menor resposta do córtex orbitofrontal ao milkshake (sinal de recompensa alimentar reduzido) em comparação com a dieta livre de ultraprocessados; nos participantes de 22-25 anos não houve mudança significativa entre as duas dietas.",
+      mudou: "Acrescenta evidência experimental (não apenas observacional) de que uma dieta rica em ultraprocessados pode alterar, em poucas semanas, circuitos cerebrais de recompensa relacionados à comida, e sugere que adultos mais jovens (18-21 anos) podem ser mais sensíveis a essa mudança do que adultos um pouco mais velhos (22-25 anos) — mas o próprio grupo de pesquisa classifica o achado por faixa etária como exploratório, obtido em amostra pequena.",
+      aplicar: "Ao discutir consumo de ultraprocessados com pacientes jovens adultos, pode-se citar este estudo como evidência inicial de que a exposição a dietas ricas em ultraprocessados pode alterar circuitos cerebrais de recompensa relacionados à comida em poucas semanas — mas deixe claro que a amostra é pequena, o achado por faixa etária é exploratório, e o estudo não avaliou se essa mudança persiste além das 2 semanas de intervenção.",
       evidencia: 3,
-      link: "https://doi.org/10.1001/jamanetworkopen.2026.34568",
+      link: "https://doi.org/10.1002/oby.70341",
       fonte: {
-        autores: "Suh, Choi, Kim e cols.; investigadores do estudo KNOW-CKD",
-        revista: "JAMA Network Open",
+        autores: "Leslie, DiFeliceantonio e cols. (Virginia Tech)",
+        revista: "Obesity",
         ano: "2026",
-        desenho: "Estudo de coorte prospectivo (KNOW-CKD)",
-        amostra: "1.861 pacientes coreanos com doença renal crônica não dialítica (estágios 3-5), seguimento de mediana de 9,3 anos",
-        doi: "10.1001/jamanetworkopen.2026.34568",
-        acesso: "Acesso aberto (JAMA Network Open)"
+        desenho: "Ensaio clínico randomizado cruzado, com ressonância magnética funcional",
+        amostra: "Adultos de 18 a 25 anos; cada participante completou as duas dietas controladas de 14 dias, em ordem randomizada",
+        doi: "10.1002/oby.70341",
+        acesso: "Verificar acesso ao texto completo no site da revista (Wiley)"
       },
       leitura: [
-        { h: "A pergunta do estudo", p: "A restrição de proteína é uma das condutas mais tradicionais no manejo da doença renal crônica (DRC), mas o quanto restringir, e até que ponto isso realmente protege a função renal sem prejudicar outros desfechos, ainda gera debate. Os autores quiseram testar, em uma coorte coreana de longo prazo, se a ingestão de proteína muito baixa (abaixo de 0,6 g/kg/dia) traz benefício ou risco para pacientes com DRC não dialítica." },
-        { h: "Como o estudo foi feito", p: "A coorte prospectiva KNOW-CKD acompanhou 1.861 pacientes coreanos com DRC não dialítica (estágios 3 a 5) por uma mediana de 9,3 anos. A ingestão de proteína foi estimada a partir de medidas objetivas na linha de base, e os pesquisadores compararam o risco de falência renal com necessidade de terapia renal substitutiva e de mortalidade por todas as causas entre diferentes faixas de ingestão proteica." },
-        { h: "O que foi encontrado", p: "Pacientes que consumiam menos de 0,6 g/kg/dia de proteína tiveram cerca de 42% mais risco de evoluir para falência renal com necessidade de diálise ou transplante, e risco de mortalidade por todas as causas mais que o dobro, em comparação com os que tinham ingestão proteica mais alta." },
-        { h: "O que isso não responde", p: "Por ser observacional, o estudo não prova causalidade — pacientes com ingestão proteica muito baixa podem já estar mais debilitados ou desnutridos por outros motivos (causalidade reversa). A estimativa de proteína veio de uma coleta pontual na linha de base, sem distinguir proteína animal de vegetal, nem controlar totalmente para o uso crescente de inibidores de SGLT2 ao longo do seguimento." },
-        { h: "Na prática do consultório", p: "Ao prescrever dieta hipoproteica para pacientes com DRC não dialítica, evite restringir abaixo de 0,6 g/kg/dia sem forte justificativa clínica e acompanhamento nutricional rigoroso — isso está alinhado com diretrizes atuais (KDIGO 2024), que recomendam algo próximo de 0,8 g/kg/dia para a maioria dos adultos com DRC. Trate este estudo como reforço para não exagerar na restrição proteica, individualizando sempre conforme estágio da doença, estado nutricional e comorbidades do paciente." }
+        { h: "A pergunta do estudo", p: "Estudos observacionais já associam o consumo de ultraprocessados a maior busca por recompensa alimentar, mas faltavam ensaios randomizados testando diretamente, com imagem cerebral, se uma dieta rica em ultraprocessados altera a resposta do cérebro a um alimento recompensador em um período curto e controlado." },
+        { h: "Como o estudo foi feito", p: "Adultos de 18 a 25 anos completaram, em ordem randomizada, duas dietas controladas de 14 dias cada: uma rica em alimentos ultraprocessados e outra livre deles. Antes e depois de cada dieta, os participantes passaram por ressonância magnética funcional enquanto recebiam, por um sistema de entrega, um milkshake ou uma solução sem sabor, permitindo medir a resposta de regiões cerebrais ligadas à recompensa, como o córtex orbitofrontal." },
+        { h: "O que foi encontrado", p: "Nos participantes de 18 a 21 anos, a dieta rica em ultraprocessados associou-se a uma resposta reduzida do córtex orbitofrontal ao milkshake, em comparação com a dieta livre de ultraprocessados. Nos participantes de 22 a 25 anos, não houve mudança significativa entre as duas dietas. Os autores descrevem a diferença por faixa etária como um achado exploratório." },
+        { h: "O que isso não responde", p: "A amostra é pequena e a comparação por faixa etária não era o desfecho primário planejado, o que exige cautela na interpretação. A intervenção durou apenas 2 semanas, então não se sabe se a mudança na resposta cerebral persiste, se reflete algo benéfico ou prejudicial a longo prazo, nem se ela se traduz em mudança real de comportamento alimentar fora do ambiente controlado do estudo." },
+        { h: "Na prática do consultório", p: "Pode-se usar este estudo como evidência inicial, ainda preliminar, de que dietas ricas em ultraprocessados podem alterar circuitos cerebrais de recompensa relacionados à comida em poucas semanas, especialmente em adultos mais jovens — mas evite extrapolar o achado como definitivo; ele não mostra, por si só, que isso leva a mais ganho de peso ou a compulsão alimentar no mundo real." }
       ]
     },
 
     /* ------------------------------------------------------------------ */
     {
-      id: "dieta-cetogenica-pcos-peso-insulina-meta-analise",
-      categoria: "Saúde da Mulher",
-      areas: ["Saúde da Mulher", "Obesidade"],
-      data: "03 dez 2025",
-      title: "Meta-análise: dieta cetogênica muito baixa em carboidrato melhora peso, resistência insulínica e perfil hormonal em mulheres com SOP e sobrepeso ou obesidade",
-      resumo: "Revisão sistemática com meta-análise de 12 estudos (11 incluídos na quantitativa) sobre dieta cetogênica muito baixa em carboidrato (VLCKD) em mulheres com síndrome dos ovários policísticos encontrou reduções significativas de IMC (diferença média -3,38 kg/m², IC95% 2,53-4,23) e de peso corporal (diferença média -10,77 kg, IC95% 8,73-12,81), com melhora também de marcadores de resistência insulínica e do perfil hormonal reprodutivo em mulheres com IMC acima de 25 kg/m².",
-      mudou: "Reforça, com uma síntese maior do que estudos isolados anteriores, que a VLCKD pode ser uma estratégia dietética eficaz para melhorar peso, resistência insulínica e hormônios reprodutivos na SOP — mas os próprios autores pedem ensaios maiores e de seguimento mais longo antes de recomendá-la como conduta padrão, já que a maioria dos estudos incluídos é de curto prazo.",
-      aplicar: "Considere a VLCKD como opção dietética para mulheres com SOP e IMC acima de 25 kg/m² que não respondem bem a abordagens convencionais, mas discuta previamente a exigência de adesão rigorosa e a falta de dados de longo prazo — monitore função renal, perfil lipídico e estado nutricional durante o acompanhamento, e reavalie a estratégia se a resposta não for satisfatória.",
-      evidencia: 5,
-      link: "https://doi.org/10.1016/j.clnu.2025.11.019",
+      id: "probiotico-suplemento-vs-fibra-alimentar-nhanes",
+      categoria: "Microbiota",
+      areas: ["Microbiota", "Comportamental"],
+      data: "07 set 2026",
+      title: "Análise de 14 anos do NHANES: uso de suplementos probióticos cresceu até 786% entre crianças e adolescentes nos EUA, mas o consumo de fibra e de alimentos ricos em micróbios não acompanhou esse crescimento",
+      resumo: "Estudo transversal com dados de 7 ciclos do NHANES (2009-2023) encontrou que o uso de suplementos probióticos aumentou 287% entre adultos americanos e até 786% entre menores de 20 anos no período, enquanto a ingestão de fibra alimentar não aumentou de forma relevante (com leve queda em alguns subgrupos) e o consumo de alimentos ricos em micróbios (como iogurte e alimentos fermentados) cresceu apenas de forma mínima; usuários de probióticos, em média, já consumiam mais fibra e tinham melhor qualidade de dieta microbiana do que não usuários.",
+      mudou: "Mostra uma mudança comportamental relevante para orientar pacientes: a população está recorrendo cada vez mais a suplementos probióticos, sem acompanhar isso de mudanças na alimentação que sustentam a própria microbiota (fibra e alimentos fermentados) — o desenho transversal não permite dizer se o probiótico está sendo usado no lugar da fibra ou apenas além dela, nem avalia desfechos clínicos de saúde intestinal.",
+      aplicar: "Ao atender pacientes que relatam uso de probióticos, pergunte ativamente sobre a ingestão de fibra e de alimentos fermentados — não assuma que o suplemento está compensando uma base alimentar pobre em fibra — e reforce que alimentos ricos em fibra continuam sendo a estratégia de primeira linha para sustentar a microbiota, com o probiótico (quando indicado) como complemento, não substituto.",
+      evidencia: 2,
+      link: "https://doi.org/10.1016/j.cgh.2026.08.029",
       fonte: {
-        autores: "Autoria não detalhada nos resumos consultados — conferir no artigo original",
-        revista: "Clinical Nutrition",
-        ano: "2026 (publicado on-line em dezembro de 2025)",
-        desenho: "Revisão sistemática com meta-análise de ensaios clínicos",
-        amostra: "12 estudos (11 incluídos na meta-análise quantitativa) em mulheres com SOP",
-        doi: "10.1016/j.clnu.2025.11.019",
+        autores: "Newman, Lee, Singh e cols. (University of Michigan Medical School)",
+        revista: "Clinical Gastroenterology and Hepatology",
+        ano: "2026",
+        desenho: "Estudo transversal de tendências temporais, com dados representativos nacionais (NHANES)",
+        amostra: "7 ciclos do NHANES (2009-2023), adultos e crianças/adolescentes dos EUA",
+        doi: "10.1016/j.cgh.2026.08.029",
         acesso: "Verificar acesso ao texto completo no site da revista"
       },
       leitura: [
-        { h: "A pergunta do estudo", p: "Estudos individuais já sugeriam que a dieta cetogênica muito baixa em carboidrato (VLCKD) poderia melhorar parâmetros metabólicos e hormonais na síndrome dos ovários policísticos (SOP), mas os resultados eram heterogêneos e vinham de amostras pequenas. Os autores reuniram os ensaios disponíveis para estimar, de forma mais robusta, o efeito da VLCKD sobre peso, resistência insulínica e hormônios reprodutivos em mulheres com SOP." },
-        { h: "Como o estudo foi feito", p: "A revisão sistemática identificou 12 estudos sobre VLCKD em mulheres com SOP, dos quais 11 entraram na meta-análise quantitativa. Os desfechos avaliados incluíram IMC, peso corporal, marcadores de resistência insulínica (como HOMA-IR) e hormônios reprodutivos, principalmente em mulheres com IMC acima de 25 kg/m²." },
-        { h: "O que foi encontrado", p: "A VLCKD associou-se a reduções significativas de IMC (diferença média de -3,38 kg/m²) e de peso corporal (diferença média de -10,77 kg) em relação aos grupos de comparação, com heterogeneidade baixa entre os estudos (I²=0% em ambos os desfechos). Também houve melhora de marcadores de resistência insulínica e do perfil hormonal reprodutivo." },
-        { h: "O que isso não responde", p: "A maioria dos estudos incluídos tem seguimento de curto prazo, o que não permite avaliar sustentabilidade do efeito, adesão a longo prazo nem segurança cardiovascular e renal de uma dieta tão restritiva em carboidrato ao longo de anos. Os próprios autores pedem ensaios maiores e mais longos antes de recomendar a VLCKD como conduta padrão." },
-        { h: "Na prática do consultório", p: "Considere a VLCKD como uma opção dietética para mulheres com SOP e IMC acima de 25 kg/m² que não respondem bem a abordagens convencionais, mas discuta com a paciente a exigência de adesão rigorosa e a falta de dados de longo prazo antes de indicar — monitore função renal, perfil lipídico e estado nutricional ao longo do acompanhamento, e reavalie a estratégia se a adesão ou a resposta não forem satisfatórias." }
+        { h: "A pergunta do estudo", p: "O uso de suplementos probióticos cresceu muito na última década, mas não se sabia se esse crescimento vinha acompanhado de mudanças na alimentação que, na teoria, sustentam uma microbiota saudável — como maior consumo de fibra e de alimentos fermentados. Os autores quiseram descrever essa tendência ao longo de 14 anos de dados nacionais dos EUA." },
+        { h: "Como o estudo foi feito", p: "Os pesquisadores analisaram dados de 7 ciclos do NHANES (National Health and Nutrition Examination Survey), de 2009 a 2023, comparando o uso relatado de suplementos probióticos com a ingestão de fibra alimentar e de alimentos ricos em micróbios (como iogurte e alimentos fermentados) em adultos e em crianças/adolescentes americanos." },
+        { h: "O que foi encontrado", p: "O uso de suplementos probióticos aumentou 287% entre adultos e até 786% entre menores de 20 anos no período estudado. A ingestão de fibra não acompanhou esse crescimento — manteve-se estável ou caiu levemente em alguns subgrupos — e o consumo de alimentos ricos em micróbios cresceu apenas de forma mínima. Usuários de probióticos, em média, já tinham dieta de melhor qualidade microbiana e consumiam cerca de 1,35 g mais fibra por 1.000 kcal do que não usuários." },
+        { h: "O que isso não responde", p: "Por ser um estudo transversal baseado em inquérito populacional, ele não avalia desfechos clínicos de saúde intestinal, nem prova que o probiótico está substituindo a fibra na prática — pode ser que pessoas com hábitos já mais saudáveis sejam também as que mais usam suplementos. O estudo também não mede composição real da microbiota, apenas hábitos relatados de consumo." },
+        { h: "Na prática do consultório", p: "Ao atender pacientes que já usam ou perguntam sobre probióticos, investigue ativamente a ingestão de fibra e de alimentos fermentados antes de assumir que o suplemento está suprindo essa base — reforce que fibra alimentar continua sendo a estratégia de primeira linha para sustentar a microbiota, posicionando o probiótico, quando houver indicação clínica específica, como complemento e não substituto da alimentação." }
       ]
     },
 
     /* ------------------------------------------------------------------ */
     {
-      id: "creatina-mulheres-pos-menopausa-massa-magra-forca-meta-analise",
-      categoria: "Esportiva",
-      areas: ["Esportiva", "Suplementação"],
-      data: "16 mai 2026",
-      title: "Meta-análise de 7 ECRs: creatina traz ganho pequeno, porém consistente, de massa magra e força em mulheres na pós-menopausa, especialmente combinada a treino de força",
-      resumo: "Revisão sistemática com meta-análise de 7 ensaios clínicos randomizados controlados por placebo (608 mulheres, a maioria por volta dos 62 anos) encontrou ganho adicional médio de massa magra de 0,37 kg com a suplementação de creatina (IC95% 0,05-0,69) e ganho de força no leg press, com benefício mais consistente quando a dose era de pelo menos 5 g/dia associada a treino de força; o intervalo de predição de 95% (-0,10 a +0,84 kg) cruza o zero, indicando que o efeito pode não se repetir em todos os contextos.",
-      mudou: "Consolida, com uma meta-análise específica para mulheres na pós-menopausa, que a creatina pode trazer benefício pequeno, porém real, sobre massa magra e força nessa fase — uma população historicamente sub-representada nos estudos de creatina, que se concentravam mais em homens jovens atletas.",
-      aplicar: "Para mulheres na pós-menopausa, considere a creatina (a partir de 5 g/dia) como adjuvante ao treino de força para ganho de massa magra e força, comunicando que o efeito médio é pequeno e que a resposta pode variar entre indivíduas — reforce que o treino de força continua sendo o pilar da intervenção, com a creatina como complemento, não substituto.",
-      evidencia: 4,
-      link: "https://doi.org/10.1080/15502783.2026.2668435",
-      fonte: {
-        autores: "Naddafha, Antonio, Kreider e Stout",
-        revista: "Journal of the International Society of Sports Nutrition",
-        ano: "2026",
-        desenho: "Revisão sistemática com meta-análise de ensaios clínicos randomizados controlados por placebo",
-        amostra: "7 ECRs, 608 mulheres na pós-menopausa (idade média em torno de 62 anos)",
-        doi: "10.1080/15502783.2026.2668435",
-        acesso: "Resumo livre; verificar acesso ao texto completo no site da revista"
-      },
-      leitura: [
-        { h: "A pergunta do estudo", p: "A maior parte da evidência sobre creatina e composição corporal vem de estudos com homens jovens treinados, deixando uma lacuna sobre o efeito em mulheres na pós-menopausa — fase da vida marcada por perda progressiva de massa magra e força. Os autores reuniram os ensaios randomizados disponíveis nessa população específica." },
-        { h: "Como o estudo foi feito", p: "Revisão sistemática com meta-análise reuniu 7 ensaios clínicos randomizados, controlados por placebo, com 608 mulheres na pós-menopausa (idade média em torno de 62 anos), testando suplementação de creatina com e sem treino de força associado. Os desfechos incluíram massa magra e força (por exemplo, no leg press)." },
-        { h: "O que foi encontrado", p: "A creatina produziu ganho adicional médio de massa magra de 0,37 kg (IC95% 0,05-0,69 kg) em relação ao placebo, além de ganho de força no leg press. O benefício foi mais consistente quando a dose era de pelo menos 5 g/dia e a suplementação vinha associada a treino de força. O intervalo de predição de 95% (-0,10 a +0,84 kg), porém, cruza o zero, sinalizando que o efeito pode não se repetir em todos os contextos ou estudos futuros." },
-        { h: "O que isso não responde", p: "A amostra total (608 mulheres) ainda é pequena para uma meta-análise definitiva, e a revisão não foi registrada prospectivamente, o que pode introduzir viés de seleção de desfechos. Os resumos consultados também não detalham se há diferença de efeito conforme tempo desde a menopausa ou uso de terapia hormonal." },
-        { h: "Na prática do consultório", p: "Para mulheres na pós-menopausa engajadas em treino de força, considere a creatina (a partir de 5 g/dia) como adjuvante razoável para ganho de massa magra e força, comunicando que o efeito médio é pequeno e pode variar entre indivíduas — reforce que o treino de força continua sendo o pilar da intervenção, com a creatina como complemento, não substituto." }
-      ]
-    },
-
-    /* ------------------------------------------------------------------ */
-    {
-      id: "amendoas-qualidade-sono-ecr",
-      categoria: "Comportamental",
-      areas: ["Comportamental", "Suplementação"],
-      data: "03 ago 2026",
-      title: "ECR na Índia: consumo diário de 60 g de amêndoas por 20 semanas melhora a qualidade percebida do sono em adultos com sono ruim",
-      resumo: "Ensaio clínico randomizado, aberto, paralelo, com avaliação de desfecho cegada, conduzido na região metropolitana de Mumbai, randomizou 209 adultos de 21-55 anos com má qualidade de sono para consumir 60 g/dia de amêndoas cruas ou um lanche salgado calórico equivalente; dos 175 que completaram as 20 semanas, o grupo das amêndoas apresentou melhor qualidade percebida do sono, maior eficiência do sono e menor tempo para adormecer (esta última diferença só foi significativa após ajuste para valores basais e sexo), além de níveis mais altos de melatonina ao final do estudo.",
-      mudou: "Fornece um ensaio randomizado (não apenas observacional) testando um alimento específico — amêndoas — como possível estratégia alimentar para melhorar o sono percebido, complementando evidências anteriores menores sobre o tema; os próprios autores alertam para não equiparar sono percebido a sono medido objetivamente.",
-      aplicar: "Pode-se sugerir o consumo diário de cerca de 60 g de amêndoas como estratégia alimentar adjuvante para pacientes que relatam má qualidade de sono, deixando claro que o desfecho medido foi a percepção subjetiva do sono (não polissonografia) e que o estudo foi financiado pela indústria de amêndoas (Almond Board of California), o que pede cautela na interpretação.",
-      evidencia: 3,
-      link: "https://doi.org/10.3389/fnut.2026.1892442",
-      fonte: {
-        autores: "Desai, Pinto, Halbe, Vaidya, Udipi e Kalita",
-        revista: "Frontiers in Nutrition",
-        ano: "2026",
-        desenho: "Ensaio clínico randomizado, aberto, paralelo, comunitário, com avaliação de desfecho cegada",
-        amostra: "209 adultos de 21-55 anos com má qualidade de sono na região metropolitana de Mumbai; 175 completaram as 20 semanas de acompanhamento",
-        doi: "10.3389/fnut.2026.1892442",
-        acesso: "Acesso aberto (texto completo livre, Frontiers); financiado pelo Almond Board of California"
-      },
-      leitura: [
-        { h: "A pergunta do estudo", p: "Alimentos específicos já foram associados a melhor qualidade de sono em estudos observacionais, e as amêndoas contêm nutrientes relacionados à síntese de melatonina e magnésio. Faltava um ensaio randomizado maior testando se o consumo diário de amêndoas realmente melhora a qualidade do sono percebida por adultos com sono ruim." },
-        { h: "Como o estudo foi feito", p: "O ensaio, conduzido na região metropolitana de Mumbai entre 2023 e 2025, randomizou 209 adultos de 21 a 55 anos com má qualidade de sono para consumir 60 g/dia de amêndoas cruas ou um lanche salgado calórico equivalente, por 20 semanas, em desenho aberto e comunitário, mas com avaliação de desfecho cegada. Qualidade de sono, eficiência do sono, tempo para adormecer e níveis de melatonina foram medidos ao final do estudo." },
-        { h: "O que foi encontrado", p: "Dos 209 randomizados, 175 completaram as 20 semanas. O grupo das amêndoas apresentou melhor qualidade percebida do sono, maior eficiência do sono e menor tempo para adormecer (esta última diferença só foi significativa após ajuste para valores basais e sexo), além de níveis mais altos de melatonina ao final do estudo em relação ao grupo controle." },
-        { h: "O que isso não responde", p: "O desfecho principal foi a qualidade de sono autorrelatada (percebida), não medida objetivamente por polissonografia ou actigrafia — os próprios autores alertam para não equiparar os dois tipos de medida. O estudo foi conduzido em uma população urbana indiana específica, o que limita a generalização para outros contextos, e foi financiado pelo Almond Board of California, entidade com interesse comercial direto no resultado." },
-        { h: "Na prática do consultório", p: "Pode-se sugerir o consumo diário de cerca de 60 g de amêndoas como estratégia alimentar adjuvante para pacientes que relatam má qualidade de sono, deixando claro que o desfecho medido foi a percepção subjetiva do sono, não um exame objetivo, e que o financiamento do estudo pela indústria de amêndoas pede uma leitura cautelosa dos resultados." }
-      ]
-    },
-
-    /* ------------------------------------------------------------------ */
-    {
-      id: "mistura-vegetal-microbiota-vs-probiotico-ecr",
-      categoria: "Microbiota",
-      areas: ["Microbiota", "Comportamental"],
-      data: "16 jul 2026",
-      title: "Ensaio BIOME: mistura de mais de 30 alimentos vegetais muda mais a composição da microbiota do que um probiótico de cepa única em 6 semanas",
-      resumo: "Ensaio clínico randomizado com 399 adultos saudáveis do Reino Unido (35-65 anos) comparou uma mistura em pó de mais de 30 alimentos vegetais (30 g/dia), um probiótico de cepa única (Lactobacillus rhamnosus, 15 bilhões UFC/dia) e um controle de croutons de pão (28 g/dia) por 6 semanas: a mistura vegetal alterou a abundância relativa de 57 espécies bacterianas, contra 14 no grupo controle e 4 no grupo probiótico (p<0,001 para ambas as comparações), além de mais relatos de melhora de indigestão, prisão de ventre, azia e flatulência do que no grupo controle; não houve redução da glicemia pós-prandial em um subestudo com refeição rica em carboidrato.",
-      mudou: "Sugere que a diversidade de fibras e compostos de múltiplas fontes vegetais pode remodelar a microbiota intestinal de forma mais ampla do que a suplementação de uma única cepa probiótica isolada — reforçando a ideia de 'diversidade vegetal' como estratégia preferencial sobre o 'probiótico isolado' para saúde da microbiota em adultos saudáveis.",
-      aplicar: "Ao orientar pacientes saudáveis preocupados com saúde intestinal, priorize recomendar variedade de alimentos vegetais (leguminosas, grãos integrais, hortaliças, frutas, oleaginosas) como primeira estratégia para a microbiota, em vez de depender de um único probiótico — mas informe que o estudo foi financiado pela empresa que comercializa a mistura testada (ZOE), o que é um conflito de interesse relevante a considerar na leitura dos resultados.",
-      evidencia: 4,
-      link: "https://doi.org/10.1017/S0007114526107703",
-      fonte: {
-        autores: "Berry e cols. (King's College London, em parceria com a ZOE)",
-        revista: "British Journal of Nutrition",
-        ano: "2026",
-        desenho: "Ensaio clínico randomizado de 3 braços",
-        amostra: "399 adultos saudáveis do Reino Unido, 35-65 anos, 6 semanas de intervenção",
-        doi: "10.1017/S0007114526107703",
-        acesso: "Resumo livre; verificar acesso ao texto completo no site da revista; estudo financiado pela ZOE Ltd"
-      },
-      leitura: [
-        { h: "A pergunta do estudo", p: "Probióticos de cepa única são amplamente comercializados para saúde intestinal, mas a diversidade de fibras e compostos de múltiplas fontes vegetais também é apontada, por estudos observacionais, como benéfica para a microbiota. Faltava um ensaio randomizado comparando diretamente uma mistura de múltiplos alimentos vegetais a um probiótico de cepa única." },
-        { h: "Como o estudo foi feito", p: "399 adultos saudáveis do Reino Unido, de 35 a 65 anos, foram randomizados em 3 braços por 6 semanas: uma mistura em pó de mais de 30 alimentos vegetais (30 g/dia), um probiótico de cepa única (Lactobacillus rhamnosus, 15 bilhões UFC/dia) ou um controle de croutons de pão (28 g/dia). Os pesquisadores sequenciaram a microbiota fecal antes e depois da intervenção e registraram sintomas gastrointestinais autorrelatados; um subestudo também testou o efeito sobre a glicemia pós-prandial." },
-        { h: "O que foi encontrado", p: "A mistura vegetal alterou a abundância relativa de 57 espécies bacterianas, contra 14 no grupo controle e apenas 4 no grupo probiótico (p<0,001 para ambas as comparações). Participantes do grupo da mistura vegetal relataram menos indigestão, prisão de ventre, azia e flatulência do que o grupo controle. No subestudo de glicemia, a mistura vegetal não reduziu a glicemia pós-prandial após uma refeição rica em carboidrato." },
-        { h: "O que isso não responde", p: "O estudo foi financiado e conduzido em parceria com a empresa que comercializa a mistura testada (ZOE), e parte da equipe de pesquisa inclui cofundadores da empresa — um conflito de interesse relevante. Os sintomas gastrointestinais foram autorrelatados, e o estudo não acompanhou desfechos clínicos de longo prazo (como risco cardiometabólico) além da composição da microbiota em 6 semanas." },
-        { h: "Na prática do consultório", p: "Ao orientar pacientes saudáveis preocupados com saúde intestinal, priorize recomendar variedade de alimentos vegetais (leguminosas, grãos integrais, hortaliças, frutas, oleaginosas) como estratégia de primeira linha para a microbiota, em vez de depender de um único probiótico isolado — mas, ao citar este estudo específico, deixe claro o financiamento da empresa que vende o produto testado." }
-      ]
-    },
-
-    /* ------------------------------------------------------------------ */
-    {
-      id: "omega3-vitaminas-pre-natais-parto-prematuro-coorte",
+      id: "probioticos-cepa-especifica-sindrome-intestino-irritavel-revisao",
       categoria: "Suplementação",
-      areas: ["Suplementação", "Materno Infantil"],
-      data: "06 jan 2026",
-      title: "Estudo de coorte: somar ômega-3 às vitaminas pré-natais associa-se a menor taxa de parto prematuro em gestantes nulíparas",
-      resumo: "Estudo de coorte observacional da Columbia University Irving Medical Center comparou gestantes nulíparas que usaram vitaminas pré-natais associadas a ômega-3 extra com as que usaram apenas vitaminas pré-natais: a taxa de parto prematuro foi de 5,04% no grupo com ômega-3 extra versus 8,41% no grupo sem, com chance de parto prematuro cerca de 36% menor após ajuste (OR ajustado 0,64); os próprios autores destacam que o desenho observacional não permite afirmar causalidade e que ensaios randomizados ainda são necessários.",
-      mudou: "Acrescenta um sinal observacional relativamente forte a favor da suplementação de ômega-3 somada às vitaminas pré-natais para redução do risco de parto prematuro, mas não resolve a questão de causalidade — revisões anteriores com ensaios randomizados já mostravam benefício mais consistente em mulheres com baixo status basal de ômega-3, e este estudo não distingue esse subgrupo.",
-      aplicar: "Pode-se discutir com gestantes a adição de ômega-3 às vitaminas pré-natais como estratégia nutricional razoável para tentar reduzir o risco de parto prematuro, especialmente em mulheres com baixo consumo de peixe — mas seja transparente de que a evidência aqui é observacional, sujeita a fatores de confusão não totalmente controlados, e sempre dentro da orientação obstétrica vigente.",
-      evidencia: 3,
-      link: "https://doi.org/10.3389/fnut.2025.1693844",
+      areas: ["Suplementação", "Clínica"],
+      data: "02 fev 2026",
+      title: "Revisão sistemática por cepa: só algumas cepas específicas de probiótico têm evidência consistente de benefício na síndrome do intestino irritável — outras, amplamente vendidas, não mostram efeito",
+      resumo: "Revisão sistemática com meta-análises específicas por cepa, incluindo apenas ensaios randomizados controlados por placebo com probióticos de cepa única, identificou evidência de eficácia para Bifidobacterium longum (antiga B. infantis) 35624, Lactobacillus rhamnosus GG, Lactiplantibacillus plantarum 299v, Saccharomyces cerevisiae CNCM I-3856 e Bacillus coagulans na síndrome do intestino irritável (SII); já Escherichia coli Nissle 1917, Lactobacillus gasseri BNR17 e Lactobacillus casei Shirota não mostraram eficácia nas cepas avaliadas.",
+      mudou: "Reforça que 'tomar um probiótico' genérico para SII não é uma recomendação precisa — o benefício parece depender da cepa específica usada no ensaio, e produtos amplamente comercializados com cepas sem evidência consistente continuam sendo vendidos para essa indicação sem suporte equivalente às cepas estudadas.",
+      aplicar: "Ao indicar probiótico para paciente com síndrome do intestino irritável, oriente a busca por produtos que informem claramente a cepa (não apenas o gênero/espécie) e prefira as cepas com evidência mais consistente nesta revisão (como B. longum 35624, L. rhamnosus GG, L. plantarum 299v, S. cerevisiae CNCM I-3856 ou B. coagulans) em vez de formulações multi-cepas genéricas sem essa informação.",
+      evidencia: 5,
+      link: "https://pubmed.ncbi.nlm.nih.gov/41682832/",
       fonte: {
-        autores: "Yakah, Haas, Grobman e cols. (Columbia University Irving Medical Center)",
-        revista: "Frontiers in Nutrition",
-        ano: "2026 (publicado on-line em janeiro de 2026)",
-        desenho: "Estudo de coorte observacional",
-        amostra: "Gestantes nulíparas em uso de vitaminas pré-natais, com ou sem suplementação adicional de ômega-3",
-        doi: "10.3389/fnut.2025.1693844",
-        acesso: "Acesso aberto (texto completo livre, Frontiers)"
+        autores: "Autoria não detalhada nos resumos consultados — conferir no artigo original",
+        revista: "Journal of Clinical Medicine",
+        ano: "2026",
+        desenho: "Revisão sistemática com meta-análises por cepa, de ensaios clínicos randomizados controlados por placebo",
+        amostra: "Ensaios randomizados controlados por placebo com probióticos de cepa única em pacientes com SII; busca até dezembro de 2025; registro PROSPERO CRD420251047092",
+        doi: "10.3390/jcm15031152",
+        acesso: "Acesso aberto (MDPI); PMID 41682832"
       },
       leitura: [
-        { h: "A pergunta do estudo", p: "Vitaminas pré-natais costumam conter pouco ou nenhum ômega-3, nutriente já associado, em estudos observacionais, a menor risco de parto prematuro. Os autores quiseram comparar, em gestantes nulíparas, as taxas de parto prematuro entre quem usava vitaminas pré-natais sozinhas e quem somava ômega-3 extra a elas." },
-        { h: "Como o estudo foi feito", p: "Estudo de coorte observacional da Columbia University Irving Medical Center comparou gestantes nulíparas em uso de vitaminas pré-natais associadas a ômega-3 adicional com gestantes em uso apenas de vitaminas pré-natais, registrando a ocorrência de parto prematuro e calculando a razão de chances ajustada para fatores de confusão conhecidos." },
-        { h: "O que foi encontrado", p: "A taxa de parto prematuro foi de 5,04% no grupo com ômega-3 extra, contra 8,41% no grupo sem ômega-3 adicional. Após ajuste para fatores de confusão, a chance de parto prematuro foi cerca de 36% menor no grupo que usava ômega-3 extra (OR ajustado de 0,64)." },
-        { h: "O que isso não responde", p: "Por ser observacional, o estudo não prova causalidade — mulheres que optam por suplementação adicional de ômega-3 podem diferir sistematicamente (em renda, acesso a cuidado pré-natal, outros hábitos de saúde) das que não optam, mesmo após ajuste estatístico. Os próprios autores afirmam que ensaios clínicos randomizados ainda são necessários para confirmar causalidade." },
-        { h: "Na prática do consultório", p: "Pode-se discutir com gestantes a adição de ômega-3 às vitaminas pré-natais como estratégia nutricional razoável, especialmente para aquelas com baixo consumo de peixe, mas comunique que a evidência aqui vem de um estudo observacional, não de um ensaio randomizado — e mantenha a decisão sempre alinhada à orientação obstétrica vigente." }
+        { h: "A pergunta do estudo", p: "Revisões anteriores sobre probióticos e síndrome do intestino irritável (SII) costumam agrupar resultados de cepas muito diferentes, o que dificulta saber qual produto específico realmente funciona. Os autores quiseram isolar o efeito por cepa, incluindo só ensaios com probióticos de cepa única comparados a placebo, para identificar quais têm evidência reproduzível." },
+        { h: "Como o estudo foi feito", p: "A revisão sistemática buscou em PubMed, Scopus, CENTRAL e ClinicalTrials.gov, até dezembro de 2025, ensaios clínicos randomizados controlados por placebo que testaram probióticos de cepa única (não misturas) em pacientes com SII. Só cepas avaliadas em mais de um ensaio puderam ser incluídas nas meta-análises por cepa, seguindo registro prévio no PROSPERO." },
+        { h: "O que foi encontrado", p: "As meta-análises por cepa mostraram eficácia para Bifidobacterium longum (antiga B. infantis) 35624, Lactobacillus rhamnosus GG, Lactiplantibacillus plantarum 299v, Saccharomyces cerevisiae CNCM I-3856 e Bacillus coagulans. Por outro lado, Escherichia coli Nissle 1917, Lactobacillus gasseri BNR17 e Lactobacillus casei Shirota não mostraram eficácia nas cepas avaliadas pela revisão." },
+        { h: "O que isso não responde", p: "A exigência de mais de um ensaio por cepa exclui produtos testados em apenas um estudo, mesmo que promissores, e revisões anteriores já apontavam certeza de evidência baixa a muito baixa para vários desses desfechos em SII. A revisão também não cobre misturas multi-cepas, que são as formulações mais vendidas no mercado." },
+        { h: "Na prática do consultório", p: "Ao indicar um probiótico para paciente com SII, oriente a escolha de um produto que declare claramente a cepa específica (não apenas o gênero e a espécie) e, sempre que possível, priorize as cepas com evidência mais consistente nesta revisão — e deixe claro para o paciente que cepas diferentes do mesmo gênero não têm necessariamente o mesmo efeito." }
       ]
     },
 
     /* ------------------------------------------------------------------ */
     {
-      id: "h2go-reducao-bebidas-acucaradas-imc-criancas-ecr",
+      id: "suporte-estruturado-reganho-peso-pos-glp1-ecr-piloto",
       categoria: "Obesidade",
-      areas: ["Obesidade", "Materno Infantil"],
-      data: "09 out 2026",
-      title: "Ensaio cluster randomizado H2GO!: programa comunitário para reduzir bebidas açucaradas melhora o escore z de IMC em crianças de 8-13 anos",
-      resumo: "Ensaio clínico cluster randomizado testou o programa comunitário H2GO! — 6 semanas com 12 sessões em grupo, conduzidas em unidades do Boys & Girls Clubs — com 437 crianças de 8-13 anos e um cuidador, focado em reduzir o consumo de bebidas açucaradas e aumentar o consumo de água: em 12 meses, as crianças do grupo intervenção tiveram redução significativamente maior do escore z de IMC do que as do grupo comparação, com cerca de 30% das crianças do grupo intervenção migrando para uma categoria de IMC mais baixa (vs. 18% no comparação), chegando a 47,5% entre as que começaram com obesidade (vs. 36,7% no comparação).",
-      mudou: "Mostra que um programa comunitário relativamente breve (6 semanas), focado especificamente em bebidas açucaradas e entregue por equipe de organizações comunitárias (não só por profissionais de saúde), pode gerar redução mensurável do IMC em crianças ao longo de 12 meses — um modelo de intervenção escalável fora do consultório tradicional.",
-      aplicar: "Ao orientar famílias de crianças com sobrepeso/obesidade, priorize a redução do consumo de bebidas açucaradas e o aumento da ingestão de água como meta concreta e de fácil mensuração — e, onde disponível, considere encaminhar famílias para programas comunitários estruturados (como os oferecidos por organizações extracurriculares) como complemento ao acompanhamento nutricional individual.",
-      evidencia: 4,
-      link: "https://doi.org/10.1001/jamanetworkopen.2026.38188",
+      areas: ["Obesidade", "Comportamental"],
+      data: "07 out 2026",
+      title: "ECR piloto: suporte alimentar estruturado (app comportamental ou refeições prontas) reduz o reganho de peso nos 4 meses após a suspensão do GLP-1",
+      resumo: "Ensaio clínico randomizado piloto com 39 adultos que haviam perdido peso usando agonistas de GLP-1 randomizou os participantes, no momento de suspender a medicação, para cuidado usual, um aplicativo digital de mudança de comportamento (Noom) ou refeições prontas nutricionalmente adequadas, por 4 meses: o grupo de cuidado usual reganhou em média 10,75% do peso corporal perdido, enquanto os dois grupos de intervenção tiveram reganho significativamente menor, com diferença ajustada de cerca de 5,8 pontos percentuais com o aplicativo e 6,3 pontos percentuais com as refeições, em relação ao cuidado usual.",
+      mudou: "Fornece um primeiro sinal randomizado — ainda que piloto e pequeno — de que acompanhar a interrupção do GLP-1 com suporte estruturado, seja comportamental digital ou fornecimento de refeições adequadas, pode reduzir o reganho de peso que costuma ocorrer nos meses seguintes à suspensão da medicação, um problema cada vez mais comum na prática clínica.",
+      aplicar: "Ao atender pacientes que estão planejando ou já interromperam o uso de GLP-1, não deixe o acompanhamento nutricional cair nesse momento de transição — considere estruturar um plano de suporte mais intensivo (contato mais frequente, metas comportamentais claras, planejamento de refeições) nos primeiros meses após a suspensão, já que esse parece ser o período de maior risco de reganho.",
+      evidencia: 3,
+      link: "https://doi.org/10.1002/osp4.70194",
       fonte: {
-        autores: "Wang e cols. (Boston University)",
-        revista: "JAMA Network Open",
+        autores: "Hollis-Hansen, Vonderschmidt, Haskins, Kane, Almandoz e Lingvay",
+        revista: "Obesity Science & Practice",
         ano: "2026",
-        desenho: "Ensaio clínico cluster randomizado (programa H2GO!)",
-        amostra: "437 crianças de 8-13 anos e um cuidador, recrutadas em unidades do Boys & Girls Clubs; seguimento de 12 meses",
-        doi: "10.1001/jamanetworkopen.2026.38188",
-        acesso: "Acesso aberto (JAMA Network Open)"
+        desenho: "Ensaio clínico randomizado piloto, de 3 braços",
+        amostra: "39 adultos com perda de peso prévia induzida por GLP-1, acompanhados remotamente por 4 meses a partir da suspensão da medicação",
+        doi: "10.1002/osp4.70194",
+        acesso: "Acesso aberto (Wiley Open Access)"
       },
       leitura: [
-        { h: "A pergunta do estudo", p: "Programas de prevenção de obesidade infantil conduzidos dentro do sistema de saúde nem sempre alcançam as famílias que mais precisam, e organizações comunitárias (como clubes recreativos) são um canal alternativo pouco estudado em ensaios randomizados de boa qualidade. Os autores testaram se um programa de 6 semanas focado em reduzir bebidas açucaradas, entregue nesse formato comunitário, reduz o IMC de crianças ao longo de 12 meses." },
-        { h: "Como o estudo foi feito", p: "O ensaio cluster randomizado H2GO! recrutou 437 crianças de 8 a 13 anos, cada uma com um cuidador, em unidades do Boys & Girls Clubs. O programa consistiu em 6 semanas com 12 sessões em grupo, conduzidas por equipe treinada da própria organização comunitária, focadas em reduzir o consumo de bebidas açucaradas e aumentar o consumo de água. O desfecho principal foi a mudança no escore z de IMC em 12 meses." },
-        { h: "O que foi encontrado", p: "As crianças do grupo intervenção tiveram redução significativamente maior do escore z de IMC em 12 meses do que as do grupo comparação. Cerca de 30% das crianças do grupo intervenção migraram para uma categoria de IMC mais baixa, contra 18% no grupo comparação; entre as crianças que começaram o estudo com obesidade, 47,5% do grupo intervenção melhoraram de categoria de IMC, contra 36,7% no grupo comparação." },
-        { h: "O que isso não responde", p: "Os resumos consultados não detalham a magnitude exata (em kg/m² ou unidades de escore z) da diferença entre os grupos, nem se o efeito se mantém além dos 12 meses de seguimento. Também não está claro, pelos dados disponíveis, qual componente específico do programa (educação, suporte do grupo, mudança de disponibilidade de bebidas em casa) mais contribuiu para o resultado." },
-        { h: "Na prática do consultório", p: "Ao orientar famílias de crianças com sobrepeso ou obesidade, priorize a redução do consumo de bebidas açucaradas e o aumento da ingestão de água como meta concreta, de fácil mensuração e com respaldo deste ensaio — e, onde houver organizações comunitárias locais (clubes, ONGs, programas extracurriculares) dispostas a implementar abordagens semelhantes, considere isso como um complemento valioso ao acompanhamento nutricional individual." }
+        { h: "A pergunta do estudo", p: "O reganho de peso após a suspensão de agonistas de GLP-1 é um problema cada vez mais relatado na prática clínica, mas havia pouca evidência randomizada sobre como atenuá-lo. Os autores testaram se oferecer suporte estruturado — um aplicativo comportamental ou refeições prontas nutricionalmente adequadas — reduz esse reganho em comparação com o cuidado usual." },
+        { h: "Como o estudo foi feito", p: "Trinta e nove adultos com perda de peso prévia induzida por GLP-1 foram randomizados, no momento da suspensão da medicação, para cuidado usual, um aplicativo digital de mudança de comportamento (Noom) ou refeições prontas nutricionalmente adequadas, e acompanhados remotamente por 4 meses. O desfecho principal foi a variação percentual do peso corporal." },
+        { h: "O que foi encontrado", p: "O grupo de cuidado usual reganhou, em média, 10,75% do peso corporal perdido em 4 meses. Os dois grupos de intervenção tiveram reganho significativamente menor após ajuste para peso basal e perda de peso prévia: a diferença em relação ao cuidado usual foi de cerca de 5,8 pontos percentuais com o aplicativo e 6,3 pontos percentuais com as refeições prontas." },
+        { h: "O que isso não responde", p: "A amostra é pequena (39 participantes) e o estudo é piloto, sem grupo placebo e com acompanhamento de apenas 4 meses — não se sabe se o efeito se mantém a longo prazo, nem se resultados semelhantes ocorreriam em populações mais diversas. Os próprios autores pedem estudos maiores, mais longos e com amostras mais diversas antes de qualquer recomendação definitiva." },
+        { h: "Na prática do consultório", p: "Ao atender pacientes que planejam ou já interromperam o uso de GLP-1, priorize manter ou intensificar o acompanhamento nutricional nesse momento de transição — considerando contato mais frequente, metas comportamentais claras e planejamento de refeições — já que os primeiros meses após a suspensão parecem ser o período de maior risco de reganho de peso." }
       ]
     },
 
     /* ------------------------------------------------------------------ */
     {
-      id: "aba-feed-suporte-pares-amamentacao-ecr",
+      id: "preggnut-dieta-ovo-amendoim-gestacao-alergia-infantil-ecr",
       categoria: "Materno Infantil",
-      areas: ["Materno Infantil", "Comportamental"],
-      data: "31 mar 2026",
-      title: "ECR multicêntrico do Reino Unido (ABA-feed): suporte intensivo de pares não aumenta as taxas de amamentação em relação ao cuidado padrão",
-      resumo: "Ensaio clínico randomizado multicêntrico no Reino Unido comparou um programa intensivo de suporte de pares para amamentação (ABA-feed, 1.458 participantes) ao cuidado padrão (1.017 participantes): a taxa de qualquer amamentação em 8 semanas foi semelhante entre os grupos (69,8% vs. 68,8%; diferença de risco ajustada de 0,01, IC95% -0,03 a 0,04), sem diferença também em iniciação da amamentação (94,2% vs. 92,5%) nem nos demais desfechos secundários em 8, 16 e 24 semanas, exceto um ganho transitório de suporte social percebido às 8 semanas no grupo intervenção, que não se sustentou às 16 semanas.",
-      mudou: "Contraria, neste contexto populacional específico do Reino Unido (com taxa basal de amamentação já alta, próxima de 69%), a expectativa de que um programa intensivo e estruturado de suporte de pares aumentaria as taxas de amamentação acima do que o cuidado padrão já entrega — os próprios autores concluem que esse programa, nesse formato, não deveria ser implementado nesse contexto sem evidência adicional de efetividade local.",
-      aplicar: "Antes de recomendar ou implementar um programa específico de suporte de pares para amamentação, considere que a efetividade pode depender muito do contexto local (taxa basal de amamentação, estrutura do cuidado padrão já oferecido) — avalie evidência de efetividade no contexto onde o programa será aplicado antes de assumir benefício automático, e continue oferecendo suporte individualizado baseado nas necessidades específicas de cada binômio mãe-bebê.",
+      areas: ["Materno Infantil", "Saúde da Mulher"],
+      data: "17 set 2026",
+      title: "Ensaio PrEggNut: consumir mais ovo e amendoim na gestação e na amamentação não reduz (nem aumenta) o risco de alergia a esses alimentos no bebê",
+      resumo: "Ensaio clínico randomizado multicêntrico australiano (PrEggNut) randomizou 2.137 gestantes com alto risco familiar de alergia para uma dieta rica em ovo e amendoim (pelo menos 6 ovos e 60 amendoins por semana) ou uma dieta padrão (até 3 ovos e 30 amendoins por semana), mantida na gestação e na amamentação: a alergia a ovo ou amendoim mediada por IgE no primeiro ano de vida foi de 7,8% no grupo de alto consumo contra 8,4% no grupo padrão, sem diferença estatisticamente significativa (RR 0,93; IC95% 0,69-1,26; p=0,65).",
+      mudou: "Contraria a expectativa de que aumentar deliberadamente o consumo materno desses alérgenos durante a gestação e a amamentação preveniria a alergia infantil a eles — o resultado foi neutro, nem benéfico nem prejudicial, em uma população selecionada por alto risco familiar; os autores notam que a prevalência de alergia observada (cerca de 8%) foi menor que a esperada (16%), o que pode ter limitado a capacidade do estudo de detectar um efeito.",
+      aplicar: "Não oriente gestantes a aumentar deliberadamente o consumo de ovo e amendoim com o objetivo específico de prevenir alergia alimentar no bebê — este ensaio não mostra esse benefício; a estratégia com evidência mais consolidada continua sendo introduzir ovo e amendoim na alimentação do próprio bebê de forma precoce, no primeiro ano de vida, o que este estudo não contradiz.",
       evidencia: 4,
-      link: "https://doi.org/10.1136/bmj-2025-086558",
+      link: "https://doi.org/10.1056/NEJMoa2605659",
       fonte: {
-        autores: "Jolly e cols.",
-        revista: "The BMJ",
-        ano: "2026",
-        desenho: "Ensaio clínico randomizado multicêntrico, paralelo",
-        amostra: "2.475 gestantes/puérperas no Reino Unido (1.458 no grupo ABA-feed, 1.017 no cuidado padrão)",
-        doi: "10.1136/bmj-2025-086558",
-        acesso: "Acesso aberto (BMJ)"
+        autores: "Palmer, Campbell, Nanan e cols.",
+        revista: "The New England Journal of Medicine",
+        ano: "2026 (395(11):1090-1099)",
+        desenho: "Ensaio clínico randomizado multicêntrico, simples-cego",
+        amostra: "2.137 gestantes em 4 cidades australianas, com pelo menos dois parentes de primeiro grau com doença alérgica diagnosticada; acompanhamento do bebê até 1 ano",
+        doi: "10.1056/NEJMoa2605659",
+        acesso: "Verificar acesso ao texto completo no site da revista (NEJM)"
       },
       leitura: [
-        { h: "A pergunta do estudo", p: "Programas de suporte de pares (mulheres que já amamentaram orientando outras mães) são frequentemente recomendados para aumentar as taxas de amamentação, mas sua efetividade real, testada em ensaios grandes e bem desenhados, ainda é incerta — especialmente em contextos onde o cuidado padrão já é relativamente robusto. Os autores testaram um programa intensivo de suporte de pares (ABA-feed) contra o cuidado padrão no Reino Unido." },
-        { h: "Como o estudo foi feito", p: "Ensaio clínico randomizado multicêntrico, paralelo, no Reino Unido, alocou 1.458 participantes para o programa intensivo de suporte de pares ABA-feed e 1.017 para o cuidado padrão de amamentação. O desfecho primário foi qualquer amamentação em 8 semanas pós-parto; desfechos secundários incluíram iniciação da amamentação, amamentação exclusiva, práticas de uso de fórmula, ansiedade, suporte social percebido e utilização de serviços de saúde, avaliados em 8, 16 e 24 semanas." },
-        { h: "O que foi encontrado", p: "A taxa de qualquer amamentação em 8 semanas foi semelhante entre os grupos (69,8% no ABA-feed vs. 68,8% no cuidado padrão; diferença de risco ajustada de 0,01, IC95% -0,03 a 0,04). A iniciação da amamentação também foi semelhante (94,2% vs. 92,5%). Entre os desfechos secundários, a única diferença encontrada foi um ganho transitório de suporte social percebido às 8 semanas no grupo intervenção, que não se sustentou na avaliação de 16 semanas." },
-        { h: "O que isso não responde", p: "A taxa basal de amamentação no cuidado padrão já era alta (quase 69%), mais alta do que o esperado no planejamento do estudo — isso pode ter reduzido a margem para o programa de suporte de pares mostrar benefício adicional detectável. O estudo não testa se o mesmo programa traria benefício em contextos com taxas basais de amamentação mais baixas." },
-        { h: "Na prática do consultório", p: "Antes de recomendar ou apoiar a implementação de um programa específico de suporte de pares para amamentação, considere que a efetividade pode depender muito do contexto local — avalie a taxa basal de amamentação e a qualidade do cuidado padrão já oferecido antes de assumir benefício automático de um programa estruturado, e continue priorizando o suporte individualizado conforme as necessidades específicas de cada binômio mãe-bebê." }
+        { h: "A pergunta do estudo", p: "Estudos anteriores sugeriram que o consumo materno de alérgenos alimentares comuns, como ovo e amendoim, durante a gestação e a amamentação, poderia influenciar o risco de alergia a esses alimentos no bebê. O ensaio PrEggNut testou diretamente, em gestantes com alto risco familiar de alergia, se aumentar deliberadamente esse consumo reduz a alergia infantil." },
+        { h: "Como o estudo foi feito", p: "O ensaio multicêntrico, simples-cego, randomizou 2.137 gestantes em 4 cidades australianas — elegíveis por terem pelo menos dois parentes de primeiro grau com doença alérgica diagnosticada — para uma dieta rica em ovo e amendoim (pelo menos 6 ovos e 60 amendoins por semana) ou uma dieta padrão (até 3 ovos e 30 amendoins por semana), mantida durante a gestação e a amamentação. O desfecho principal foi a alergia a ovo ou amendoim mediada por IgE no bebê ao 1 ano de idade." },
+        { h: "O que foi encontrado", p: "A alergia a ovo ou amendoim mediada por IgE ocorreu em 7,8% (83/1.066) dos bebês do grupo de alto consumo e em 8,4% (89/1.064) do grupo padrão, uma diferença sem significância estatística (RR 0,93; IC95% 0,69-1,26; p=0,65). Os perfis de segurança foram semelhantes entre os grupos." },
+        { h: "O que isso não responde", p: "A prevalência de alergia observada no estudo (cerca de 8%) foi bem menor do que a esperada no planejamento (16%), o que pode ter reduzido a capacidade do estudo de detectar uma diferença real entre os grupos, caso ela exista. A adesão às dietas assinaladas também foi apenas moderada nesta população, o que pode ter diluído o efeito de qualquer diferença real de consumo." },
+        { h: "Na prática do consultório", p: "Não oriente gestantes a aumentar deliberadamente o consumo de ovo e amendoim com o objetivo específico de prevenir alergia alimentar no bebê — este ensaio não sustenta esse benefício. Continue recomendando a introdução precoce de ovo e amendoim na alimentação do próprio bebê, no primeiro ano de vida, estratégia com evidência mais consolidada e que este estudo não contradiz." }
+      ]
+    },
+
+    /* ------------------------------------------------------------------ */
+    {
+      id: "potassio-liberalizado-frutas-vegetais-dklib-ckd-ecr",
+      categoria: "Clínica",
+      areas: ["Renal", "Clínica"],
+      data: "22 out 2026",
+      title: "ECR cruzado (DK-Lib CKD): liberalizar o potássio de frutas e vegetais aumenta a excreção urinária de potássio sem elevar o potássio sérico em adultos com doença renal crônica",
+      resumo: "Ensaio clínico randomizado cruzado, aberto, com 30 adultos de Winnipeg (Canadá) com doença renal crônica (TFGe 15-45 mL/min/1,73m² e potássio sérico basal de 4,5-5,5 mEq/L) comparou, por 6 semanas cada, uma dieta liberalizada de potássio vindo de frutas e vegetais (cerca de 3.500 mg/dia) com a dieta padrão restrita em potássio (abaixo de 2.000 mg/dia): a dieta liberalizada aumentou a excreção urinária de potássio sem elevar significativamente o potássio sérico. Os resultados foram apresentados no Kidney Week 2026 (American Society of Nephrology) e ainda não foram publicados como artigo completo revisado por pares com os dados numéricos detalhados.",
+      mudou: "Soma-se a outros sinais recentes — incluindo o estudo de coorte KNOW-CKD já destacado neste feed — de que a restrição rígida e generalizada de potássio proveniente de frutas e vegetais pode não ser necessária para todos os pacientes com DRC: os rins parecem conseguir excretar o potássio extra sem elevar o nível sérico, ao menos neste subgrupo com função renal moderadamente reduzida e potássio basal não muito elevado.",
+      aplicar: "Antes de restringir automaticamente frutas e vegetais ricos em potássio em todo paciente com DRC, avalie individualmente a TFGe e o potássio sérico basal — para pacientes com função renal moderadamente reduzida e potássio sérico não elevado, pode haver espaço para liberalizar o consumo de frutas e vegetais, mas trate este resultado como preliminar (apresentado em congresso, ainda sem artigo completo publicado) e mantenha o monitoramento laboratorial ao ajustar a conduta.",
+      evidencia: 3,
+      link: "https://doi.org/10.1681/ASN.2026t1yq1btf",
+      fonte: {
+        autores: "Tangri, Seniuk, Hager e cols.",
+        revista: "Resumo apresentado no Kidney Week 2026 (American Society of Nephrology), Denver",
+        ano: "2026",
+        desenho: "Ensaio clínico randomizado cruzado, aberto, de 2 períodos",
+        amostra: "30 adultos de Winnipeg (Canadá) com DRC (TFGe 15-45 mL/min/1,73m², potássio sérico basal 4,5-5,5 mEq/L); protocolo publicado em BMC Nephrology em 2023 (estudo DK-Lib CKD, NCT05090865)",
+        doi: "10.1681/ASN.2026t1yq1btf",
+        acesso: "Resumo de congresso (Abstract TH-PO1247); protocolo completo com acesso aberto em BMC Nephrology (PMC10576319); aguardar publicação do artigo completo com os resultados"
+      },
+      leitura: [
+        { h: "A pergunta do estudo", p: "A orientação clássica para doença renal crônica (DRC) é restringir alimentos ricos em potássio, incluindo frutas e vegetais, para evitar hipercalemia. Mas essa restrição pode reduzir a qualidade geral da dieta, e evidências recentes sugerem que a capacidade renal de excretar potássio pode ser maior do que se pensava em pacientes com função renal moderadamente reduzida. Os autores testaram diretamente, em um ensaio randomizado, se liberalizar o potássio de frutas e vegetais eleva o potássio sérico." },
+        { h: "Como o estudo foi feito", p: "O ensaio cruzado, aberto, randomizou 30 adultos de Winnipeg com DRC (TFGe 15-45 mL/min/1,73m² e potássio sérico basal entre 4,5 e 5,5 mEq/L) para seguir, em ordem randomizada, uma dieta liberalizada de potássio de frutas e vegetais (cerca de 3.500 mg/dia) e a dieta padrão restrita (abaixo de 2.000 mg/dia), por 6 semanas cada, com um período de washout entre as fases. O protocolo completo do estudo (DK-Lib CKD) foi publicado em 2023 na BMC Nephrology." },
+        { h: "O que foi encontrado", p: "A dieta liberalizada de potássio aumentou a excreção urinária de potássio em relação à dieta restrita, sem elevar de forma estatisticamente significativa o potássio sérico. Os resultados foram apresentados como resumo (Abstract TH-PO1247) no Kidney Week 2026, em Denver, mas os valores numéricos detalhados (médias, intervalos de confiança) ainda não estão disponíveis em artigo completo revisado por pares." },
+        { h: "O que isso não responde", p: "Por ora, os dados vêm de um resumo de congresso, não de um artigo completo revisado por pares — os números exatos, a análise estatística detalhada e eventuais limitações metodológicas ainda precisam ser verificados na publicação final. A amostra também é pequena (30 participantes) e restrita a um perfil específico de função renal e potássio basal, o que limita a generalização para pacientes com DRC mais avançada ou potássio basal mais alto." },
+        { h: "Na prática do consultório", p: "Evite restringir automaticamente frutas e vegetais ricos em potássio em todo paciente com DRC — avalie individualmente a TFGe e o potássio sérico basal antes de decidir. Para pacientes com perfil semelhante ao deste estudo (função renal moderadamente reduzida, potássio sérico não muito elevado), pode haver espaço para liberalizar o consumo, mas trate o achado como preliminar até a publicação do artigo completo, e mantenha o monitoramento laboratorial ao fazer qualquer ajuste." }
       ]
     }
   ]
