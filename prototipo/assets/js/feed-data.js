@@ -19,7 +19,7 @@ window.FEED_DATA = {
   semana: {
     eyebrow: "Atualização da Semana",
     title: "9 estudos reais para atualizar sua conduta nesta semana",
-    texto: "Uma meta-análise de 12 ECRs (Clinical Nutrition) mostra que elevar a dose de proteína enteral até o teto das diretrizes (2,0 g/kg/dia) não reduz a mortalidade em pacientes críticos e pode aumentar o risco de óbito em quem tem lesão renal aguda. Um ensaio randomizado multicêntrico (Osteoporosis International) mostra que o alimento médico simbiótico SBD111 não reduz a perda óssea da coluna lombar na média das mulheres na pós-menopausa, com sinal de benefício restrito a subgrupos com obesidade ou osteopenia — e financiado pela empresa que vende o produto. Um ensaio randomizado de 8 semanas (Frontiers in Nutrition) mostra que periodizar o carboidrato melhora a economia de corrida no limiar de lactato em homens recreacionalmente ativos, sem mudar o desempenho geral. Um ensaio cruzado com ressonância magnética (Obesity) mostra que 2 semanas de dieta ultraprocessada reduzem a resposta do cérebro a um alimento recompensador em adultos de 18-21 anos, mas não em adultos de 22-25 anos. Uma análise de 14 anos do NHANES (Clinical Gastroenterology and Hepatology) mostra que o uso de suplementos probióticos cresceu até 786% entre crianças e adolescentes nos EUA, sem crescimento equivalente no consumo de fibra. Uma revisão sistemática por cepa (Journal of Clinical Medicine) mostra que só algumas cepas específicas de probiótico (como B. longum 35624 e L. rhamnosus GG) têm evidência consistente para a síndrome do intestino irritável, enquanto outras amplamente vendidas não mostram efeito. Um ensaio piloto randomizado (Obesity Science & Practice) mostra que suporte alimentar estruturado reduz o reganho de peso nos 4 meses após a suspensão do GLP-1. O ensaio PrEggNut (The New England Journal of Medicine) mostra que aumentar o consumo de ovo e amendoim na gestação e na amamentação não reduz a alergia a esses alimentos no bebê. E um ensaio cruzado apresentado no Kidney Week 2026 (American Society of Nephrology) mostra que liberalizar o potássio de frutas e vegetais aumenta sua excreção urinária sem elevar o potássio sérico em adultos com doença renal crônica. Cada card abre a leitura completa com o link do estudo original."
+    texto: "Um ensaio randomizado de 6 meses com 141 adultos com sobrepeso (European Journal of Clinical Nutrition) mostra que quatro abordagens dietéticas diferentes — baixo carboidrato, baixa gordura, macronutrientes equilibrados e aconselhamento em grupo — reduzem peso e gordura visceral de forma semelhante, sem vantagem clara de uma dieta sobre as outras. Um ensaio randomizado, placebo-controlado, com mulheres na pós-menopausa com câncer de mama em uso de inibidor de aromatase (Medical Sciences) mostra que a suplementação de ômega-3 e ácido gama-linolênico melhora o perfil de ácidos graxos plasmáticos, mas nem essa suplementação nem a dieta anti-inflamatória testada reduziram marcadores inflamatórios de forma significativa frente ao placebo. Um ensaio cruzado piloto (BMC Sports Science, Medicine and Rehabilitation) mostra que ingerir carboidrato durante um treino de força eleva a glicemia, mas não altera claramente força ou resistência muscular. Um ensaio piloto randomizado (Nature Communications) testou cestas de compras adaptadas e apoio (coaching) de recursos alimentares entregues por um banco de alimentos, com resultados ainda exploratórios sobre qualidade da dieta e segurança alimentar. Uma análise secundária de um ensaio randomizado com bebês prematuros (Gut Microbes) associa a suplementação com simbiótico a uma microbiota intestinal com maior capacidade de fermentação de piruvato, ligada a melhor mielinização da substância branca cerebral — uma associação, não uma prova de causa. Um ensaio randomizado de 12 semanas (Journal of the International Society of Sports Nutrition) mostra que a creatina, mesmo sem exercício, aumenta massa magra e força em adultos de meia-idade e idosos, e que associada a exercício e dieta reduz mais o percentual de gordura corporal. O ensaio SLIM-TARGET (Endocrine Journal), com 294 adultos japoneses, não encontrou diferença significativa no desfecho principal entre cuidado padrão e intensivo, mas o cuidado intensivo reduziu mais a gordura visceral. Uma coorte prospectiva com 51 crianças (Maternal & Child Nutrition) associa a ingestão alta de proteína animal (não vegetal) na alimentação complementar a maior peso e IMC aos 7 anos. E um ensaio randomizado japonês com 36 pacientes com DRC avançada (American Journal of Kidney Diseases) mostra que uma dieta com 70% da proteína de origem vegetal reduz o TMAO sérico e não eleva o potássio, em comparação com 50% de proteína vegetal. Cada card abre a leitura completa com o link do estudo original."
   },
 
   /* Categorias (chips do feed) */
@@ -32,271 +32,271 @@ window.FEED_DATA = {
   cards: [
     /* ------------------------------------------------------------------ */
     {
-      id: "dose-proteina-enteral-pacientes-criticos-meta-analise",
-      categoria: "Clínica",
-      areas: ["Clínica"],
-      data: "29 mai 2026",
-      title: "Meta-análise: elevar a dose de proteína enteral até o teto das diretrizes (2,0 g/kg/dia) não reduz a mortalidade em pacientes críticos, e pode aumentar o risco em quem tem lesão renal aguda",
-      resumo: "Revisão sistemática com meta-análise de 12 ensaios clínicos randomizados (cerca de 6.440 pacientes adultos em estado crítico) comparou a oferta de proteína enteral em dose 'maior' (1,2-2,0 g/kg/dia, alinhada às diretrizes ASPEN/ESPEN) com dose 'menor' (abaixo de 1,2 g/kg/dia): não houve diferença de mortalidade entre os grupos (RR 1,01; IC95% 0,92-1,12), e no subgrupo de pacientes com lesão renal aguda (3 ECRs, 755 pacientes) a dose maior associou-se a maior mortalidade (RR 1,29; IC95% 1,05-1,58).",
-      mudou: "Reforça, com a maior síntese já feita sobre o tema, que simplesmente aumentar a dose de proteína enteral até o teto recomendado pelas diretrizes não traz benefício de sobrevida em pacientes críticos em geral — e pode ser prejudicial especificamente em quem tem lesão renal aguda, um subgrupo que antes não tinha evidência tão clara contra doses mais altas.",
-      aplicar: "Ao prescrever nutrição enteral em UTI, evite escalar a dose de proteína além de cerca de 1,2 g/kg/dia apenas porque a diretriz permite até 2,0 g/kg/dia — inicie com dose baixa e progrida de forma gradual, e seja particularmente cauteloso em pacientes com lesão renal aguda, onde doses mais altas podem estar associadas a maior mortalidade.",
-      evidencia: 5,
-      link: "https://documentserver.uhasselt.be/bitstream/1942/49182/1/main.pdf",
+      id: "quatro-dietas-gordura-abdominal-cardiometabolico-ecr-6-meses",
+      categoria: "Obesidade",
+      areas: ["Obesidade", "Clínica"],
+      data: "16 nov 2026",
+      title: "ECR de 6 meses: quatro abordagens dietéticas diferentes reduzem peso e gordura visceral de forma semelhante em adultos com sobrepeso, sem vantagem clara de uma dieta sobre as outras",
+      resumo: "Ensaio clínico randomizado com 141 adultos com sobrepeso, atendidos em ambulatório em Recife (PE), comparou por 6 meses quatro intervenções: dieta com restrição de carboidrato, dieta com restrição de gordura, dieta com manejo calórico e macronutrientes equilibrados, e um grupo controle com aconselhamento qualitativo em grupo: peso corporal e gordura visceral caíram de forma significativa ao longo do tempo em todos os grupos (redução média de peso de cerca de 3%), sem diferença significativa entre as quatro abordagens; colesterol total, glicose, HbA1c e pressão arterial também melhoraram ao longo do tempo, igualmente sem diferença entre grupos.",
+      mudou: "Reforça, em um desenho que testou diretamente quatro estratégias lado a lado, que a adesão sustentada a um plano com déficit calórico pesa mais para reduzir peso e gordura visceral do que a distribuição específica de macronutrientes escolhida — mas os próprios autores relatam que os grupos de baixo carboidrato e baixa gordura tenderam a convergir para um padrão mais equilibrado ao longo do estudo, o que pode ter diluído diferenças reais entre as dietas.",
+      aplicar: "Ao escolher entre diferentes composições de macronutrientes para perda de peso e redução de gordura visceral, priorize a que o paciente consiga sustentar com maior adesão a longo prazo em vez de assumir que uma distribuição específica (baixo carboidrato ou baixa gordura) é superior — e monitore a adesão real ao longo do acompanhamento, já que mesmo planos bem prescritos tendem a convergir para padrões mais equilibrados na prática.",
+      evidencia: 4,
+      link: "https://www.nature.com/articles/s41430-026-01845-9",
       fonte: {
-        autores: "Summers, Bels, Karahalios e cols. (incluindo Heyland, Mesotten e Stoppe)",
-        revista: "Clinical Nutrition",
-        ano: "2026 (volume 61, artigo 106665)",
-        desenho: "Revisão sistemática com meta-análise de ensaios clínicos randomizados",
-        amostra: "12 ECRs, aproximadamente 6.440 pacientes adultos em estado crítico; busca atualizada até julho de 2025",
-        doi: "10.1016/j.clnu.2026.106665",
-        acesso: "Cópia do manuscrito aceito disponível no repositório institucional da Universidade de Hasselt (PMID 42048978); verificar acesso ao texto final no site da revista"
+        autores: "Rodrigues IG, Arcoverde Floro GMP, Nascimento CLC, Silva NF, Diniz AS, Fernández-Real JM, Pinho CPS, Sobral Filho DC",
+        revista: "European Journal of Clinical Nutrition",
+        ano: "2026",
+        desenho: "Ensaio clínico randomizado de 6 meses, com 4 braços (baixo carboidrato, baixa gordura, macronutrientes equilibrados com restrição calórica, e controle com aconselhamento em grupo)",
+        amostra: "141 adultos com sobrepeso, atendidos em ambulatório em Recife (PE)",
+        doi: "10.1038/s41430-026-01845-9",
+        acesso: "Verificar acesso ao texto completo no site da revista (Nature/Springer); PMID 43039960"
       },
       leitura: [
-        { h: "A pergunta do estudo", p: "Diretrizes como ASPEN e ESPEN recomendam oferecer de 1,2 a 2,0 g/kg/dia de proteína a pacientes críticos, mas ensaios individuais recentes vinham sugerindo que doses mais altas nem sempre trazem benefício e podem até ser prejudiciais em subgrupos específicos. Os autores reuniram os ensaios randomizados disponíveis para testar, de forma mais robusta, se a dose maior de proteína enteral melhora desfechos clínicos em relação à dose menor." },
-        { h: "Como o estudo foi feito", p: "A revisão sistemática identificou ensaios clínicos randomizados em pacientes adultos críticos que compararam proteína enteral em dose 'maior' (1,2-2,0 g/kg/dia) com dose 'menor' (abaixo de 1,2 g/kg/dia), com busca atualizada até julho de 2025. Doze ECRs, somando cerca de 6.440 pacientes, entraram na meta-análise de mortalidade; um subgrupo de 3 ECRs (755 pacientes) avaliou especificamente pacientes com lesão renal aguda." },
-        { h: "O que foi encontrado", p: "No conjunto geral, a dose maior de proteína não reduziu a mortalidade em comparação com a dose menor (RR 1,01; IC95% 0,92-1,12; I²=0%). No subgrupo com lesão renal aguda, porém, a dose maior associou-se a maior mortalidade (RR 1,29; IC95% 1,05-1,58), um sinal consistente com uma meta-análise anterior menor sobre o mesmo subgrupo." },
-        { h: "O que isso não responde", p: "A definição de lesão renal aguda variou entre os ensaios incluídos, o que limita a precisão do subgrupo. A revisão também não separa claramente o efeito por fase da doença crítica (fase aguda inicial versus recuperação), e os próprios autores de revisões anteriores notam que doses mais altas podem trazer benefício mais tarde na recuperação, quando a resistência anabólica característica do início da internação já diminuiu." },
-        { h: "Na prática do consultório/UTI", p: "Ao prescrever ou ajustar a nutrição enteral em UTI, evite escalar a proteína além de cerca de 1,2 g/kg/dia apenas porque a diretriz permite até 2,0 g/kg/dia — comece com dose baixa e progrida de forma gradual conforme a evolução clínica, e seja particularmente cauteloso ao elevar a dose em pacientes com lesão renal aguda, onde o sinal de maior mortalidade com dose alta é mais consistente." }
+        { h: "A pergunta do estudo", p: "Debates sobre qual composição de macronutrientes é 'melhor' para perder peso e reduzir gordura abdominal persistem, com defensores de dietas de baixo carboidrato e de baixa gordura. Os autores testaram diretamente, em um ensaio randomizado de 6 meses, se dietas com diferentes composições de macronutrientes diferem entre si na redução de gordura abdominal e de marcadores cardiometabólicos." },
+        { h: "Como o estudo foi feito", p: "O ensaio randomizou 141 adultos com sobrepeso em ambulatório em Recife para quatro grupos por 6 meses: dieta com restrição de carboidrato (35% carboidrato, 45% gordura, 20% proteína), dieta com restrição de gordura (65% carboidrato, 20% gordura, 15% proteína), dieta calórica com macronutrientes equilibrados, e um grupo controle com aconselhamento qualitativo em grupo. Peso, gordura visceral (por exame de imagem) e marcadores cardiometabólicos foram medidos ao longo do tempo." },
+        { h: "O que foi encontrado", p: "Peso corporal e gordura visceral caíram de forma significativa ao longo do tempo em todos os quatro grupos, com redução média de peso de cerca de 3%, sem diferença estatisticamente significativa entre os grupos (ausência de interação tempo × grupo). Colesterol total, glicose, HbA1c e pressão arterial também melhoraram ao longo do tempo, novamente sem diferença entre os grupos." },
+        { h: "O que isso não responde", p: "Os próprios autores relatam que a distribuição de macronutrientes efetivamente consumida foi alcançada principalmente no grupo de dieta equilibrada, enquanto os grupos de baixo carboidrato e de baixa gordura tenderam a convergir para um padrão mais próximo do equilibrado ao longo dos 6 meses — uma limitação importante, já que a comparação real entre as dietas pode ter sido diluída pela baixa adesão às composições extremas prescritas." },
+        { h: "Na prática do consultório", p: "Ao prescrever uma dieta para perda de peso e redução de gordura visceral, não assuma que uma distribuição específica de macronutrientes é superior às demais — priorize a que o paciente consiga sustentar com boa adesão, e monitore ativamente se a composição real da dieta está se mantendo ao longo do acompanhamento, já que planos mais restritivos tendem a 'relaxar' na prática." }
       ]
     },
 
     /* ------------------------------------------------------------------ */
     {
-      id: "sbd111-simbiotico-perda-ossea-pos-menopausa-ecr",
+      id: "dieta-antiinflamatoria-vs-suplemento-omega3-inibidor-aromatase-ecr",
       categoria: "Saúde da Mulher",
       areas: ["Saúde da Mulher", "Suplementação"],
-      data: "15 ago 2025",
-      title: "ECR multicêntrico (SBD111): simbiótico não reduz a perda óssea da coluna lombar na média das mulheres na pós-menopausa, mas mostra sinal de benefício em subgrupos com obesidade ou osteopenia",
-      resumo: "Ensaio clínico randomizado, duplo-cego, multicêntrico, controlado por placebo, com 286 mulheres de 1 a 6 anos após a menopausa testou o alimento médico simbiótico SBD111 (duas vezes ao dia por 12 meses, com vitamina D para todas as participantes): no desfecho primário — variação da densidade mineral óssea da coluna lombar em 12 meses — não houve diferença significativa entre SBD111 e placebo; em análises de subgrupo pré-especificadas, o SBD111 associou-se a menor perda óssea do quadril em mulheres com IMC ≥30 kg/m² e a menor perda do colo do fêmur em mulheres com osteopenia.",
-      mudou: "Mostra, de forma honesta, que um simbiótico específico comercializado para saúde óssea não sustenta a promessa geral de proteger a coluna lombar na média das mulheres na pós-menopausa — o sinal positivo aparece apenas em subgrupos pré-especificados (obesidade ou osteopenia), o que deve ser lido como hipótese a confirmar, não como benefício estabelecido para todas as pacientes.",
-      aplicar: "Não recomende o SBD111 (ou simbióticos semelhantes) como estratégia geral e isolada para prevenir perda óssea em todas as pacientes na pós-menopausa — se a paciente já usa ou considera usar o produto, explique que o resultado principal do estudo foi negativo, que o sinal positivo existe apenas em subgrupos específicos (obesidade ou osteopenia) e que o estudo foi financiado pela empresa que vende o produto, o que pede cautela adicional na interpretação.",
+      data: "14 dez 2026",
+      title: "ECR placebo-controlado: suplementação de ômega-3 e GLA melhora o perfil de ácidos graxos em mulheres na pós-menopausa com câncer de mama em uso de inibidor de aromatase, mas nem ela nem a dieta anti-inflamatória reduzem marcadores inflamatórios frente ao placebo",
+      resumo: "Ensaio clínico randomizado, triplo-cego, controlado por placebo, conduzido pelo Instituto de Pesquisa Médica da Universidade de Belgrado em mulheres na pós-menopausa com câncer de mama em terapia com inibidor de aromatase, comparou por 16 semanas uma dieta anti-inflamatória personalizada, um suplemento de óleo de peixe (ômega-3) mais óleo de prímula (ácido gama-linolênico), e placebo: o grupo de suplementação melhorou o perfil de ácidos graxos plasmáticos e reduziu a relação ômega-6/ômega-3 de forma mais consistente que os demais; o LDL-colesterol caiu dentro do grupo de dieta, mas após ajuste para valores basais os marcadores inflamatórios sistêmicos não diferiram de forma significativa entre os três grupos.",
+      mudou: "Mostra, de forma honesta, que nem a dieta anti-inflamatória nem o suplemento de ômega-3/GLA testados comprovaram reduzir a inflamação sistêmica frente ao placebo nesta população — o benefício mais claro e consistente foi bioquímico (melhora do perfil de ácidos graxos com a suplementação), e a possível vantagem da dieta sobre o LDL-colesterol precisa de confirmação em estudos maiores antes de ser tratada como benefício estabelecido.",
+      aplicar: "Ao orientar mulheres em terapia com inibidor de aromatase sobre estratégias nutricionais, pode-se considerar a suplementação de ômega-3 (óleo de peixe) como forma de melhorar o perfil de ácidos graxos plasmáticos, mas não a apresente como tratamento comprovado para reduzir inflamação ou efeitos colaterais da terapia — e, ao recomendar um padrão alimentar anti-inflamatório, deixe claro que o benefício sobre LDL-colesterol observado aqui foi uma análise dentro do grupo, ainda não confirmada contra placebo.",
       evidencia: 4,
-      link: "https://doi.org/10.1007/s00198-025-07650-7",
+      link: "https://www.mdpi.com/2076-3271/14/8/892",
       fonte: {
-        autores: "Autoria não detalhada nos resumos consultados — conferir no artigo original",
-        revista: "Osteoporosis International",
-        ano: "2025",
-        desenho: "Ensaio clínico randomizado, duplo-cego, multicêntrico, controlado por placebo",
-        amostra: "286 mulheres na pós-menopausa (1-6 anos após a menopausa); 221 (77%) completaram os 12 meses de acompanhamento",
-        doi: "10.1007/s00198-025-07650-7",
-        acesso: "Verificar acesso ao texto completo no site da revista (Springer); estudo patrocinado pela Solarea Bio, fabricante do SBD111; registro NCT05009875"
+        autores: "Equipe do Instituto de Pesquisa Médica, Universidade de Belgrado (projeto AID, coordenação Vesna Vučić) — autoria completa a conferir no artigo original",
+        revista: "Medical Sciences (MDPI)",
+        ano: "2026",
+        desenho: "Ensaio clínico randomizado, triplo-cego, controlado por placebo, de 3 braços (dieta anti-inflamatória / suplemento de óleo de peixe + óleo de prímula / placebo)",
+        amostra: "Mulheres na pós-menopausa com câncer de mama em terapia com inibidor de aromatase, acompanhadas por 16 semanas (registro NCT06214598)",
+        doi: "10.3390/medsci14080892",
+        acesso: "Acesso aberto (MDPI)"
       },
       leitura: [
-        { h: "A pergunta do estudo", p: "Simbióticos (combinações de probióticos e prebióticos) vêm sendo testados como estratégia nutricional para reduzir a perda óssea acelerada que ocorre nos primeiros anos após a menopausa. Os autores testaram se o alimento médico simbiótico SBD111, tomado por 12 meses, reduz a perda de densidade mineral óssea em mulheres recentemente na pós-menopausa." },
-        { h: "Como o estudo foi feito", p: "O ensaio multicêntrico, duplo-cego, controlado por placebo, randomizou 286 mulheres saudáveis de 1 a 6 anos após a menopausa para tomar SBD111 ou placebo (maltodextrina) duas vezes ao dia por 12 meses; todas as participantes também receberam vitamina D. O desfecho primário foi a variação da densidade mineral óssea da coluna lombar em 12 meses, com análises de subgrupo pré-especificadas por IMC e por presença de osteopenia." },
-        { h: "O que foi encontrado", p: "No desfecho primário, não houve diferença estatisticamente significativa entre os grupos na variação da densidade óssea da coluna lombar. Nas análises de subgrupo pré-especificadas, porém, o SBD111 associou-se a menor perda de densidade óssea do quadril em mulheres com IMC ≥30 kg/m² e a menor perda do colo do fêmur em mulheres com osteopenia — os autores descrevem esses achados como exploratórios." },
-        { h: "O que isso não responde", p: "Como o resultado positivo veio de análises de subgrupo, e não do desfecho primário pré-definido, ele deve ser tratado como gerador de hipótese, não como benefício comprovado — seria necessário um novo ensaio desenhado especificamente para essas populações (obesidade ou osteopenia) para confirmar o efeito. O estudo também foi financiado pela empresa que fabrica o produto testado, o que é um conflito de interesse relevante." },
-        { h: "Na prática do consultório", p: "Não recomende o SBD111 como estratégia isolada e geral para proteger a saúde óssea de toda paciente na pós-menopausa. Se a paciente já usa ou pergunta sobre o produto, explique que o desfecho principal do estudo foi negativo, que o sinal positivo apareceu só em subgrupos específicos e que o financiamento do fabricante pede uma leitura cautelosa — priorize as estratégias com evidência mais consolidada (cálcio, vitamina D, exercício de resistência) como base do cuidado ósseo." }
+        { h: "A pergunta do estudo", p: "Inibidores de aromatase, usados no tratamento adjuvante do câncer de mama em mulheres na pós-menopausa, associam-se a efeitos colaterais e a um estado inflamatório que preocupa pela possível relação com o prognóstico. Os autores testaram se uma dieta anti-inflamatória personalizada ou a suplementação direcionada de ômega-3 e ácido gama-linolênico (GLA) reduzem marcadores inflamatórios e melhoram o perfil de ácidos graxos nessas pacientes, em comparação com placebo." },
+        { h: "Como o estudo foi feito", p: "O ensaio triplo-cego, controlado por placebo, randomizou mulheres na pós-menopausa com câncer de mama em uso de inibidor de aromatase para três grupos por 16 semanas: dieta anti-inflamatória personalizada, suplemento de óleo de peixe mais óleo de prímula (fonte de GLA), ou placebo. Foram medidos marcadores inflamatórios sistêmicos (como IL-6, IL-8, IL-10, TNF-α), perfil lipídico e composição de ácidos graxos plasmáticos." },
+        { h: "O que foi encontrado", p: "O grupo de suplementação apresentou melhora mais consistente do perfil de ácidos graxos plasmáticos, com redução da relação ômega-6/ômega-3. No grupo de dieta, houve queda do LDL-colesterol dentro do próprio grupo. Após ajuste para os valores basais, porém, os marcadores inflamatórios sistêmicos não diferiram de forma estatisticamente significativa entre os três grupos." },
+        { h: "O que isso não responde", p: "Como o desfecho inflamatório central não mostrou diferença significativa após ajuste, o estudo não comprova um efeito anti-inflamatório da dieta nem do suplemento frente ao placebo nesta amostra — o achado de LDL-colesterol mais baixo no grupo de dieta vem de uma comparação dentro do próprio grupo, o que é mais fraco do que uma comparação direta contra placebo, e pede confirmação em um estudo maior." },
+        { h: "Na prática do consultório", p: "Ao atender pacientes em terapia com inibidor de aromatase, a suplementação de ômega-3 pode ser considerada para melhorar o perfil de ácidos graxos plasmáticos, mas não a apresente como estratégia comprovada para reduzir inflamação sistêmica ou efeitos colaterais da terapia — e, ao discutir um padrão alimentar anti-inflamatório, seja transparente de que o sinal sobre LDL-colesterol ainda é preliminar." }
       ]
     },
 
     /* ------------------------------------------------------------------ */
     {
-      id: "periodizacao-carboidrato-economia-corrida-ecr",
+      id: "carboidrato-exercicio-resistencia-glicemia-forca-ecr-piloto",
       categoria: "Esportiva",
       areas: ["Esportiva"],
-      data: "15 jan 2026",
-      title: "ECR de 8 semanas: periodizar o consumo de carboidrato melhora a economia de corrida no limiar de lactato em homens recreacionalmente ativos, mas não muda o desempenho geral",
-      resumo: "Ensaio clínico randomizado de 8 semanas comparou a periodização de carboidrato (alternando fases de baixa e alta disponibilidade) com dietas contínuas de baixo carboidrato/alta gordura e de alto carboidrato, em homens recreacionalmente ativos em treinamento de corrida: a economia de corrida no limiar de lactato melhorou apenas no grupo de periodização (p<0,05), e a reintrodução de carboidrato restaurou o padrão de utilização de substrato observado no início do estudo, indicando que a flexibilidade metabólica é reversível; não houve diferença entre os grupos no desempenho geral, que melhorou com o tempo em todos eles.",
-      mudou: "Sugere que periodizar o carboidrato — e não apenas restringi-lo ou mantê-lo alto o tempo todo — pode trazer um benefício metabólico específico e mensurável (a economia de corrida no limiar de lactato), mesmo sem se traduzir, neste estudo, em ganho de desempenho geral; os próprios autores pedem avaliações de desempenho mais sensíveis em estudos futuros antes de recomendações práticas mais firmes.",
-      aplicar: "Para corredores recreacionais que já têm uma base de treino estruturada, considerar a periodização de carboidrato (fases de baixa disponibilidade alternadas com fases de alta disponibilidade, ajustadas à carga de treino) pode ser uma estratégia razoável para melhorar a economia de corrida — mas comunique que, neste estudo, isso não se traduziu em ganho claro de desempenho, tratando-a como ajuste metabólico fino, não como substituto de uma estratégia nutricional básica bem ajustada ao treino.",
-      evidencia: 3,
-      link: "https://doi.org/10.3389/fnut.2025.1750042",
-      fonte: {
-        autores: "Kripp, Feichter e König",
-        revista: "Frontiers in Nutrition",
-        ano: "2026",
-        desenho: "Ensaio clínico randomizado de 8 semanas, com 3 braços dietéticos",
-        amostra: "Homens recreacionalmente ativos em treinamento de corrida, avaliados no início (T0), em 4 semanas (T1) e em 8 semanas (T2)",
-        doi: "10.3389/fnut.2025.1750042",
-        acesso: "Acesso aberto (texto completo livre, Frontiers)"
-      },
-      leitura: [
-        { h: "A pergunta do estudo", p: "Dietas contínuas de baixo carboidrato/alta gordura podem melhorar a oxidação de gordura, mas às vezes às custas de desempenho em alta intensidade; dietas contínuas de alto carboidrato garantem substrato, mas sem o estímulo adaptativo de treinar com baixa disponibilidade. Os autores testaram se alternar fases de baixa e alta disponibilidade de carboidrato (periodização) traz vantagens metabólicas e de desempenho em relação às duas estratégias contínuas." },
-        { h: "Como o estudo foi feito", p: "O ensaio randomizado de 8 semanas distribuiu homens recreacionalmente ativos em treinamento de corrida em três grupos: periodização de carboidrato, dieta contínua de baixo carboidrato/alta gordura e dieta contínua de alto carboidrato. Economia de corrida, flexibilidade metabólica (uso de substrato) e desempenho foram avaliados no início, em 4 semanas e em 8 semanas." },
-        { h: "O que foi encontrado", p: "A economia de corrida no limiar de lactato melhorou de forma significativa apenas no grupo de periodização (p<0,05). A reintrodução de carboidrato nesse grupo restaurou o padrão de utilização de substrato observado no início do estudo, mostrando que a flexibilidade metabólica induzida é reversível. O desempenho geral melhorou ao longo do tempo nos três grupos, sem diferença significativa entre eles." },
-        { h: "O que isso não responde", p: "O estudo não usou um teste de desempenho mais sensível ou específico para detectar diferenças pequenas entre os grupos, e os próprios autores apontam essa limitação. A amostra é de homens recreacionalmente ativos, o que limita a extrapolação para atletas de elite ou para mulheres, e o estudo não avaliou desfechos de longo prazo além das 8 semanas." },
-        { h: "Na prática do consultório", p: "Para corredores recreacionais com base de treino já estruturada, a periodização de carboidrato pode ser considerada como estratégia para melhorar a economia de corrida, mas comunique que o ganho de desempenho geral não foi demonstrado neste estudo — trate-a como um ajuste metabólico fino, a ser somado a uma estratégia nutricional básica já bem ajustada ao volume e à intensidade do treino, não como substituto dela." }
-      ]
-    },
-
-    /* ------------------------------------------------------------------ */
-    {
-      id: "dieta-ultraprocessada-resposta-cerebral-recompensa-ecr",
-      categoria: "Comportamental",
-      areas: ["Comportamental", "Obesidade"],
-      data: "18 nov 2026",
-      title: "ECR cruzado com ressonância magnética: 2 semanas de dieta ultraprocessada reduzem a resposta cerebral a um alimento recompensador em adultos de 18-21 anos, mas não em adultos de 22-25 anos",
-      resumo: "Ensaio clínico randomizado cruzado fez adultos jovens completarem duas dietas controladas de 14 dias cada (uma rica em alimentos ultraprocessados, outra livre deles), com ressonância magnética funcional antes e depois de cada dieta enquanto recebiam um milkshake ou uma solução sem sabor: nos participantes de 18-21 anos, a dieta ultraprocessada associou-se a menor resposta do córtex orbitofrontal ao milkshake (sinal de recompensa alimentar reduzido) em comparação com a dieta livre de ultraprocessados; nos participantes de 22-25 anos não houve mudança significativa entre as duas dietas.",
-      mudou: "Acrescenta evidência experimental (não apenas observacional) de que uma dieta rica em ultraprocessados pode alterar, em poucas semanas, circuitos cerebrais de recompensa relacionados à comida, e sugere que adultos mais jovens (18-21 anos) podem ser mais sensíveis a essa mudança do que adultos um pouco mais velhos (22-25 anos) — mas o próprio grupo de pesquisa classifica o achado por faixa etária como exploratório, obtido em amostra pequena.",
-      aplicar: "Ao discutir consumo de ultraprocessados com pacientes jovens adultos, pode-se citar este estudo como evidência inicial de que a exposição a dietas ricas em ultraprocessados pode alterar circuitos cerebrais de recompensa relacionados à comida em poucas semanas — mas deixe claro que a amostra é pequena, o achado por faixa etária é exploratório, e o estudo não avaliou se essa mudança persiste além das 2 semanas de intervenção.",
-      evidencia: 3,
-      link: "https://doi.org/10.1002/oby.70341",
-      fonte: {
-        autores: "Leslie, DiFeliceantonio e cols. (Virginia Tech)",
-        revista: "Obesity",
-        ano: "2026",
-        desenho: "Ensaio clínico randomizado cruzado, com ressonância magnética funcional",
-        amostra: "Adultos de 18 a 25 anos; cada participante completou as duas dietas controladas de 14 dias, em ordem randomizada",
-        doi: "10.1002/oby.70341",
-        acesso: "Verificar acesso ao texto completo no site da revista (Wiley)"
-      },
-      leitura: [
-        { h: "A pergunta do estudo", p: "Estudos observacionais já associam o consumo de ultraprocessados a maior busca por recompensa alimentar, mas faltavam ensaios randomizados testando diretamente, com imagem cerebral, se uma dieta rica em ultraprocessados altera a resposta do cérebro a um alimento recompensador em um período curto e controlado." },
-        { h: "Como o estudo foi feito", p: "Adultos de 18 a 25 anos completaram, em ordem randomizada, duas dietas controladas de 14 dias cada: uma rica em alimentos ultraprocessados e outra livre deles. Antes e depois de cada dieta, os participantes passaram por ressonância magnética funcional enquanto recebiam, por um sistema de entrega, um milkshake ou uma solução sem sabor, permitindo medir a resposta de regiões cerebrais ligadas à recompensa, como o córtex orbitofrontal." },
-        { h: "O que foi encontrado", p: "Nos participantes de 18 a 21 anos, a dieta rica em ultraprocessados associou-se a uma resposta reduzida do córtex orbitofrontal ao milkshake, em comparação com a dieta livre de ultraprocessados. Nos participantes de 22 a 25 anos, não houve mudança significativa entre as duas dietas. Os autores descrevem a diferença por faixa etária como um achado exploratório." },
-        { h: "O que isso não responde", p: "A amostra é pequena e a comparação por faixa etária não era o desfecho primário planejado, o que exige cautela na interpretação. A intervenção durou apenas 2 semanas, então não se sabe se a mudança na resposta cerebral persiste, se reflete algo benéfico ou prejudicial a longo prazo, nem se ela se traduz em mudança real de comportamento alimentar fora do ambiente controlado do estudo." },
-        { h: "Na prática do consultório", p: "Pode-se usar este estudo como evidência inicial, ainda preliminar, de que dietas ricas em ultraprocessados podem alterar circuitos cerebrais de recompensa relacionados à comida em poucas semanas, especialmente em adultos mais jovens — mas evite extrapolar o achado como definitivo; ele não mostra, por si só, que isso leva a mais ganho de peso ou a compulsão alimentar no mundo real." }
-      ]
-    },
-
-    /* ------------------------------------------------------------------ */
-    {
-      id: "probiotico-suplemento-vs-fibra-alimentar-nhanes",
-      categoria: "Microbiota",
-      areas: ["Microbiota", "Comportamental"],
-      data: "07 set 2026",
-      title: "Análise de 14 anos do NHANES: uso de suplementos probióticos cresceu até 786% entre crianças e adolescentes nos EUA, mas o consumo de fibra e de alimentos ricos em micróbios não acompanhou esse crescimento",
-      resumo: "Estudo transversal com dados de 7 ciclos do NHANES (2009-2023) encontrou que o uso de suplementos probióticos aumentou 287% entre adultos americanos e até 786% entre menores de 20 anos no período, enquanto a ingestão de fibra alimentar não aumentou de forma relevante (com leve queda em alguns subgrupos) e o consumo de alimentos ricos em micróbios (como iogurte e alimentos fermentados) cresceu apenas de forma mínima; usuários de probióticos, em média, já consumiam mais fibra e tinham melhor qualidade de dieta microbiana do que não usuários.",
-      mudou: "Mostra uma mudança comportamental relevante para orientar pacientes: a população está recorrendo cada vez mais a suplementos probióticos, sem acompanhar isso de mudanças na alimentação que sustentam a própria microbiota (fibra e alimentos fermentados) — o desenho transversal não permite dizer se o probiótico está sendo usado no lugar da fibra ou apenas além dela, nem avalia desfechos clínicos de saúde intestinal.",
-      aplicar: "Ao atender pacientes que relatam uso de probióticos, pergunte ativamente sobre a ingestão de fibra e de alimentos fermentados — não assuma que o suplemento está compensando uma base alimentar pobre em fibra — e reforce que alimentos ricos em fibra continuam sendo a estratégia de primeira linha para sustentar a microbiota, com o probiótico (quando indicado) como complemento, não substituto.",
+      data: "26 nov 2026",
+      title: "ECR cruzado piloto: ingerir carboidrato durante um treino de força eleva a glicemia pós-exercício, mas não muda claramente a força ou a resistência muscular",
+      resumo: "Ensaio clínico randomizado, cego para o participante, controlado por placebo, cruzado, com 15 adultos treinados em musculação, comparou a ingestão de 60 g de maltodextrina com um placebo de sabor equivalente durante uma sessão de treino de corpo inteiro a 80% de 1RM: a glicemia capilar pós-exercício foi maior na condição com carboidrato, mas não houve diferença clara entre as condições em lactato sanguíneo, força reativa ou força de preensão manual.",
+      mudou: "Soma-se a evidência prévia mostrando que elevar a glicemia durante uma sessão aguda de treino de força não se traduz automaticamente em ganho de desempenho mensurável — pelo menos nos desfechos avaliados neste estudo piloto pequeno, a ingestão de carboidrato intra-treino não trouxe vantagem clara sobre o placebo.",
+      aplicar: "Para pacientes que fazem treino de força e perguntam sobre carboidrato durante a sessão, não prometa ganho de força ou resistência muscular com base apenas na ingestão intra-treino — trate essa estratégia como de benefício ainda não demonstrado para sessões únicas de força, reservando a atenção ao carboidrato peri-treino principalmente para contextos de maior volume ou duração (treinos longos, múltiplas sessões no dia).",
       evidencia: 2,
-      link: "https://doi.org/10.1016/j.cgh.2026.08.029",
+      link: "https://doi.org/10.1186/s13102-026-02297-1",
       fonte: {
-        autores: "Newman, Lee, Singh e cols. (University of Michigan Medical School)",
-        revista: "Clinical Gastroenterology and Hepatology",
+        autores: "Engeroff T, Niederer D",
+        revista: "BMC Sports Science, Medicine and Rehabilitation",
         ano: "2026",
-        desenho: "Estudo transversal de tendências temporais, com dados representativos nacionais (NHANES)",
-        amostra: "7 ciclos do NHANES (2009-2023), adultos e crianças/adolescentes dos EUA",
-        doi: "10.1016/j.cgh.2026.08.029",
-        acesso: "Verificar acesso ao texto completo no site da revista"
+        desenho: "Ensaio clínico randomizado, cego para o participante, controlado por placebo, cruzado, piloto",
+        amostra: "15 de 16 adultos treinados em musculação randomizados, cada um completando as duas condições (carboidrato e placebo)",
+        doi: "10.1186/s13102-026-02297-1",
+        acesso: "Acesso aberto (BioMed Central/Springer)"
       },
       leitura: [
-        { h: "A pergunta do estudo", p: "O uso de suplementos probióticos cresceu muito na última década, mas não se sabia se esse crescimento vinha acompanhado de mudanças na alimentação que, na teoria, sustentam uma microbiota saudável — como maior consumo de fibra e de alimentos fermentados. Os autores quiseram descrever essa tendência ao longo de 14 anos de dados nacionais dos EUA." },
-        { h: "Como o estudo foi feito", p: "Os pesquisadores analisaram dados de 7 ciclos do NHANES (National Health and Nutrition Examination Survey), de 2009 a 2023, comparando o uso relatado de suplementos probióticos com a ingestão de fibra alimentar e de alimentos ricos em micróbios (como iogurte e alimentos fermentados) em adultos e em crianças/adolescentes americanos." },
-        { h: "O que foi encontrado", p: "O uso de suplementos probióticos aumentou 287% entre adultos e até 786% entre menores de 20 anos no período estudado. A ingestão de fibra não acompanhou esse crescimento — manteve-se estável ou caiu levemente em alguns subgrupos — e o consumo de alimentos ricos em micróbios cresceu apenas de forma mínima. Usuários de probióticos, em média, já tinham dieta de melhor qualidade microbiana e consumiam cerca de 1,35 g mais fibra por 1.000 kcal do que não usuários." },
-        { h: "O que isso não responde", p: "Por ser um estudo transversal baseado em inquérito populacional, ele não avalia desfechos clínicos de saúde intestinal, nem prova que o probiótico está substituindo a fibra na prática — pode ser que pessoas com hábitos já mais saudáveis sejam também as que mais usam suplementos. O estudo também não mede composição real da microbiota, apenas hábitos relatados de consumo." },
-        { h: "Na prática do consultório", p: "Ao atender pacientes que já usam ou perguntam sobre probióticos, investigue ativamente a ingestão de fibra e de alimentos fermentados antes de assumir que o suplemento está suprindo essa base — reforce que fibra alimentar continua sendo a estratégia de primeira linha para sustentar a microbiota, posicionando o probiótico, quando houver indicação clínica específica, como complemento e não substituto da alimentação." }
+        { h: "A pergunta do estudo", p: "A ingestão de carboidrato durante o exercício é uma estratégia já consolidada para provas de resistência longas, mas sua utilidade durante uma sessão isolada de treino de força é menos clara. Os autores testaram se ingerir carboidrato durante uma sessão de treino de força de corpo inteiro melhora marcadores agudos de desempenho em comparação com um placebo com sabor equivalente." },
+        { h: "Como o estudo foi feito", p: "O ensaio cruzado, cego para o participante e controlado por placebo, randomizou a ordem em que 15 adultos treinados em musculação (de 16 recrutados) completaram duas sessões de treino de corpo inteiro a 80% de 1RM, ingerindo 60 g de maltodextrina em uma sessão e um placebo de sabor equivalente na outra. Foram medidos glicemia capilar, lactato sanguíneo, força reativa e força de preensão manual antes e depois do exercício." },
+        { h: "O que foi encontrado", p: "A glicemia capilar pós-exercício foi maior na condição com ingestão de carboidrato em comparação com o placebo. Não houve diferença clara entre as condições em lactato sanguíneo, força reativa ou força de preensão manual." },
+        { h: "O que isso não responde", p: "A amostra é pequena (15 participantes) e o desenho é piloto, o que limita a capacidade de detectar diferenças reais de desempenho, caso existam. O estudo avaliou apenas uma sessão aguda de treino, não o efeito cumulativo de várias sessões ou de um período de treinamento mais longo, nem desfechos de treino de maior volume ou duração." },
+        { h: "Na prática do consultório", p: "Para pacientes que fazem treino de força e perguntam sobre a ingestão de carboidrato durante a sessão, não prometa ganho de força ou de resistência muscular com base só nesse hábito — os dados atuais, ainda preliminares, não mostram esse benefício para sessões isoladas de treino de força. A estratégia de carboidrato intra-treino segue mais bem fundamentada para sessões de maior volume, duração ou frequência." }
       ]
     },
 
     /* ------------------------------------------------------------------ */
     {
-      id: "probioticos-cepa-especifica-sindrome-intestino-irritavel-revisao",
-      categoria: "Suplementação",
-      areas: ["Suplementação", "Clínica"],
-      data: "02 fev 2026",
-      title: "Revisão sistemática por cepa: só algumas cepas específicas de probiótico têm evidência consistente de benefício na síndrome do intestino irritável — outras, amplamente vendidas, não mostram efeito",
-      resumo: "Revisão sistemática com meta-análises específicas por cepa, incluindo apenas ensaios randomizados controlados por placebo com probióticos de cepa única, identificou evidência de eficácia para Bifidobacterium longum (antiga B. infantis) 35624, Lactobacillus rhamnosus GG, Lactiplantibacillus plantarum 299v, Saccharomyces cerevisiae CNCM I-3856 e Bacillus coagulans na síndrome do intestino irritável (SII); já Escherichia coli Nissle 1917, Lactobacillus gasseri BNR17 e Lactobacillus casei Shirota não mostraram eficácia nas cepas avaliadas.",
-      mudou: "Reforça que 'tomar um probiótico' genérico para SII não é uma recomendação precisa — o benefício parece depender da cepa específica usada no ensaio, e produtos amplamente comercializados com cepas sem evidência consistente continuam sendo vendidos para essa indicação sem suporte equivalente às cepas estudadas.",
-      aplicar: "Ao indicar probiótico para paciente com síndrome do intestino irritável, oriente a busca por produtos que informem claramente a cepa (não apenas o gênero/espécie) e prefira as cepas com evidência mais consistente nesta revisão (como B. longum 35624, L. rhamnosus GG, L. plantarum 299v, S. cerevisiae CNCM I-3856 ou B. coagulans) em vez de formulações multi-cepas genéricas sem essa informação.",
-      evidencia: 5,
-      link: "https://pubmed.ncbi.nlm.nih.gov/41682832/",
+      id: "cestas-alimentos-coaching-pantry-ecr-piloto-dallas",
+      categoria: "Comportamental",
+      areas: ["Comportamental", "Clínica"],
+      data: "06 nov 2026",
+      title: "ECR piloto: cestas de alimentos adaptadas e apoio individual (coaching) de recursos alimentares, entregues por um banco de alimentos, mostram resultados ainda exploratórios sobre qualidade da dieta e segurança alimentar",
+      resumo: "Ensaio clínico randomizado piloto com 210 pacientes de uma clínica de rede de proteção social em Dallas (EUA), vinculados a um banco de alimentos, comparou o uso habitual do banco de alimentos com a adição de cestas de alimentos adaptadas (medically tailored groceries) e, em um terceiro braço, cestas adaptadas somadas a sessões mensais individuais de apoio (coaching) para acesso a recursos alimentares: o artigo relata desfechos secundários e exploratórios sobre qualidade da dieta autorrelatada, segurança alimentar e saúde percebida, além de pressão arterial extraída de prontuário eletrônico (n=166), com 81% de conclusão do acompanhamento — os objetivos primários do ensaio foram viabilidade, aceitabilidade e adesão à intervenção, não efeito clínico definitivo.",
+      mudou: "Mostra que é viável testar, dentro da estrutura já existente de um banco de alimentos, intervenções mais estruturadas de 'alimentação como remédio' (cestas adaptadas e apoio individual) com boa taxa de conclusão de acompanhamento (81%) — mas, por ser um estudo piloto com foco primário em viabilidade e desfechos de saúde tratados como secundários e exploratórios, ainda não estabelece o tamanho do benefício clínico dessas intervenções.",
+      aplicar: "Ao articular parcerias com bancos de alimentos ou programas de segurança alimentar para pacientes em vulnerabilidade, considere que agregar cestas adaptadas às necessidades nutricionais e, principalmente, apoio individual de acompanhamento parece ser operacionalmente viável e bem aceito — mas comunique à equipe que a evidência de impacto clínico direto (pressão arterial, qualidade da dieta) ainda é preliminar e exploratória, exigindo estudos maiores e com desfechos primários de saúde antes de generalizar a estratégia.",
+      evidencia: 2,
+      link: "https://www.nature.com/articles/s41467-026-79207-z",
       fonte: {
-        autores: "Autoria não detalhada nos resumos consultados — conferir no artigo original",
-        revista: "Journal of Clinical Medicine",
+        autores: "Autoria não detalhada nos resumos consultados — conferir no artigo original (equipe vinculada à UT Southwestern, Dallas)",
+        revista: "Nature Communications",
         ano: "2026",
-        desenho: "Revisão sistemática com meta-análises por cepa, de ensaios clínicos randomizados controlados por placebo",
-        amostra: "Ensaios randomizados controlados por placebo com probióticos de cepa única em pacientes com SII; busca até dezembro de 2025; registro PROSPERO CRD420251047092",
-        doi: "10.3390/jcm15031152",
-        acesso: "Acesso aberto (MDPI); PMID 41682832"
+        desenho: "Ensaio clínico randomizado piloto, de 3 braços, com desfechos primários de viabilidade/aceitabilidade/adesão e desfechos de dieta e saúde secundários/exploratórios",
+        amostra: "210 pacientes de uma clínica de rede de proteção social em Dallas (EUA), vinculados a um banco de alimentos; dados de pressão arterial por prontuário em 166 participantes; 81% de conclusão do acompanhamento (registro NCT06242808)",
+        doi: "10.1038/s41467-026-79207-z",
+        acesso: "Acesso aberto (Nature Communications)"
       },
       leitura: [
-        { h: "A pergunta do estudo", p: "Revisões anteriores sobre probióticos e síndrome do intestino irritável (SII) costumam agrupar resultados de cepas muito diferentes, o que dificulta saber qual produto específico realmente funciona. Os autores quiseram isolar o efeito por cepa, incluindo só ensaios com probióticos de cepa única comparados a placebo, para identificar quais têm evidência reproduzível." },
-        { h: "Como o estudo foi feito", p: "A revisão sistemática buscou em PubMed, Scopus, CENTRAL e ClinicalTrials.gov, até dezembro de 2025, ensaios clínicos randomizados controlados por placebo que testaram probióticos de cepa única (não misturas) em pacientes com SII. Só cepas avaliadas em mais de um ensaio puderam ser incluídas nas meta-análises por cepa, seguindo registro prévio no PROSPERO." },
-        { h: "O que foi encontrado", p: "As meta-análises por cepa mostraram eficácia para Bifidobacterium longum (antiga B. infantis) 35624, Lactobacillus rhamnosus GG, Lactiplantibacillus plantarum 299v, Saccharomyces cerevisiae CNCM I-3856 e Bacillus coagulans. Por outro lado, Escherichia coli Nissle 1917, Lactobacillus gasseri BNR17 e Lactobacillus casei Shirota não mostraram eficácia nas cepas avaliadas pela revisão." },
-        { h: "O que isso não responde", p: "A exigência de mais de um ensaio por cepa exclui produtos testados em apenas um estudo, mesmo que promissores, e revisões anteriores já apontavam certeza de evidência baixa a muito baixa para vários desses desfechos em SII. A revisão também não cobre misturas multi-cepas, que são as formulações mais vendidas no mercado." },
-        { h: "Na prática do consultório", p: "Ao indicar um probiótico para paciente com SII, oriente a escolha de um produto que declare claramente a cepa específica (não apenas o gênero e a espécie) e, sempre que possível, priorize as cepas com evidência mais consistente nesta revisão — e deixe claro para o paciente que cepas diferentes do mesmo gênero não têm necessariamente o mesmo efeito." }
+        { h: "A pergunta do estudo", p: "Programas de 'alimentação como remédio' (food is medicine) vêm sendo testados como forma de melhorar a alimentação e a saúde de pacientes em insegurança alimentar, muitas vezes usando a estrutura já existente de bancos de alimentos. Os autores testaram a viabilidade de somar a essa estrutura cestas de alimentos adaptadas às necessidades nutricionais e, em um braço adicional, apoio individual (coaching) de recursos alimentares." },
+        { h: "Como o estudo foi feito", p: "O ensaio piloto randomizou 210 pacientes de uma clínica de rede de proteção social em Dallas, já vinculados a um banco de alimentos, para três grupos: serviços habituais do banco de alimentos, serviços habituais mais cestas de alimentos adaptadas (medically tailored groceries), ou serviços habituais mais cestas adaptadas e sessões mensais individuais de apoio para acesso a recursos alimentares. Os desfechos primários foram viabilidade, aceitabilidade e adesão; dieta, segurança alimentar, saúde percebida e pressão arterial (por prontuário, em 166 participantes) foram desfechos secundários e exploratórios." },
+        { h: "O que foi encontrado", p: "A taxa de conclusão do acompanhamento foi de 81%, indicando boa viabilidade operacional da intervenção dentro da estrutura do banco de alimentos. O artigo relata resultados exploratórios de qualidade da dieta autorrelatada, segurança alimentar, saúde percebida e pressão arterial, mas não apresenta esses desfechos como achados confirmatórios de eficácia clínica." },
+        { h: "O que isso não responde", p: "Por ser um estudo piloto desenhado principalmente para testar viabilidade, aceitabilidade e adesão, ele não tem poder estatístico dimensionado para provar efeito clínico nos desfechos de dieta e saúde — esses resultados são tratados pelos próprios autores como secundários e exploratórios, e exigem confirmação em um ensaio maior com desfecho primário de saúde bem definido." },
+        { h: "Na prática do consultório/gestão de programas", p: "Para equipes que avaliam parcerias com bancos de alimentos, este estudo sugere que agregar cestas adaptadas e apoio individual de acompanhamento é operacionalmente viável e bem aceito pelos pacientes — mas comunique que a evidência de benefício clínico direto ainda é preliminar, e que os desfechos de saúde relatados aqui foram exploratórios, não o objetivo principal do ensaio." }
       ]
     },
 
     /* ------------------------------------------------------------------ */
     {
-      id: "suporte-estruturado-reganho-peso-pos-glp1-ecr-piloto",
-      categoria: "Obesidade",
-      areas: ["Obesidade", "Comportamental"],
+      id: "sinbiotico-prematuros-microbiota-substancia-branca-analise-secundaria",
+      categoria: "Microbiota",
+      areas: ["Microbiota", "Materno Infantil"],
       data: "07 out 2026",
-      title: "ECR piloto: suporte alimentar estruturado (app comportamental ou refeições prontas) reduz o reganho de peso nos 4 meses após a suspensão do GLP-1",
-      resumo: "Ensaio clínico randomizado piloto com 39 adultos que haviam perdido peso usando agonistas de GLP-1 randomizou os participantes, no momento de suspender a medicação, para cuidado usual, um aplicativo digital de mudança de comportamento (Noom) ou refeições prontas nutricionalmente adequadas, por 4 meses: o grupo de cuidado usual reganhou em média 10,75% do peso corporal perdido, enquanto os dois grupos de intervenção tiveram reganho significativamente menor, com diferença ajustada de cerca de 5,8 pontos percentuais com o aplicativo e 6,3 pontos percentuais com as refeições, em relação ao cuidado usual.",
-      mudou: "Fornece um primeiro sinal randomizado — ainda que piloto e pequeno — de que acompanhar a interrupção do GLP-1 com suporte estruturado, seja comportamental digital ou fornecimento de refeições adequadas, pode reduzir o reganho de peso que costuma ocorrer nos meses seguintes à suspensão da medicação, um problema cada vez mais comum na prática clínica.",
-      aplicar: "Ao atender pacientes que estão planejando ou já interromperam o uso de GLP-1, não deixe o acompanhamento nutricional cair nesse momento de transição — considere estruturar um plano de suporte mais intensivo (contato mais frequente, metas comportamentais claras, planejamento de refeições) nos primeiros meses após a suspensão, já que esse parece ser o período de maior risco de reganho.",
-      evidencia: 3,
-      link: "https://doi.org/10.1002/osp4.70194",
+      title: "Análise secundária de ECR: simbiótico em bebês prematuros muda a microbiota intestinal de forma associada a melhor mielinização da substância branca cerebral — uma associação, não uma prova de benefício neurológico",
+      resumo: "Análise secundária de um ensaio clínico randomizado (registro ISRCTN96620855) com bebês prematuros muito ou extremamente prematuros, que receberam um simbiótico (combinando Bifidobacterium breve M-16V, oligossacarídeos e L-glutamina) ou placebo, associou a suplementação a comunidades de microbiota intestinal com maior capacidade funcional de fermentação de piruvato; bebês com atraso na mielinização da substância branca cerebral apresentaram menor capacidade de fermentação de piruvato na microbiota intestinal, mas os escores gerais de lesão cerebral não diferiram entre os grupos do ensaio original.",
+      mudou: "Acrescenta um elo funcional específico — fermentação de piruvato pela microbiota intestinal — à hipótese do eixo intestino-cérebro em prematuros, indo além da composição da microbiota para olhar sua atividade metabólica; mas, por ser uma análise secundária e associativa, e porque a lesão cerebral global não diferiu entre os grupos do ensaio original, o achado não demonstra que o simbiótico melhora o desenvolvimento neurológico do bebê prematuro.",
+      aplicar: "Ao discutir com a equipe neonatal o uso de simbióticos em prematuros, pode-se citar este achado como hipótese biológica que liga a atividade metabólica da microbiota intestinal ao desenvolvimento cerebral — mas não comunique aos pais que o simbiótico 'melhora o cérebro' do bebê: o próprio ensaio de origem não mostrou diferença nos escores gerais de lesão cerebral entre os grupos, e a ligação com mielinização veio de uma análise secundária, não do desfecho principal.",
+      evidencia: 2,
+      link: "https://doi.org/10.1080/19490976.2026.2743949",
       fonte: {
-        autores: "Hollis-Hansen, Vonderschmidt, Haskins, Kane, Almandoz e Lingvay",
-        revista: "Obesity Science & Practice",
+        autores: "Voulgari-Kokota A, Janson E, Heikamp-de Jong I, Knol J, e cols. (incluindo Meijssen CB)",
+        revista: "Gut Microbes",
         ano: "2026",
-        desenho: "Ensaio clínico randomizado piloto, de 3 braços",
-        amostra: "39 adultos com perda de peso prévia induzida por GLP-1, acompanhados remotamente por 4 meses a partir da suspensão da medicação",
-        doi: "10.1002/osp4.70194",
-        acesso: "Acesso aberto (Wiley Open Access)"
+        desenho: "Análise secundária, exploratória e associativa, de um ensaio clínico randomizado, duplo-cego, controlado por placebo",
+        amostra: "Bebês muito ou extremamente prematuros participantes do ensaio ISRCTN96620855, randomizados para simbiótico (B. breve M-16V + oligossacarídeos + L-glutamina) ou placebo",
+        doi: "10.1080/19490976.2026.2743949",
+        acesso: "Verificar acesso ao texto completo no site da revista (Taylor & Francis)"
       },
       leitura: [
-        { h: "A pergunta do estudo", p: "O reganho de peso após a suspensão de agonistas de GLP-1 é um problema cada vez mais relatado na prática clínica, mas havia pouca evidência randomizada sobre como atenuá-lo. Os autores testaram se oferecer suporte estruturado — um aplicativo comportamental ou refeições prontas nutricionalmente adequadas — reduz esse reganho em comparação com o cuidado usual." },
-        { h: "Como o estudo foi feito", p: "Trinta e nove adultos com perda de peso prévia induzida por GLP-1 foram randomizados, no momento da suspensão da medicação, para cuidado usual, um aplicativo digital de mudança de comportamento (Noom) ou refeições prontas nutricionalmente adequadas, e acompanhados remotamente por 4 meses. O desfecho principal foi a variação percentual do peso corporal." },
-        { h: "O que foi encontrado", p: "O grupo de cuidado usual reganhou, em média, 10,75% do peso corporal perdido em 4 meses. Os dois grupos de intervenção tiveram reganho significativamente menor após ajuste para peso basal e perda de peso prévia: a diferença em relação ao cuidado usual foi de cerca de 5,8 pontos percentuais com o aplicativo e 6,3 pontos percentuais com as refeições prontas." },
-        { h: "O que isso não responde", p: "A amostra é pequena (39 participantes) e o estudo é piloto, sem grupo placebo e com acompanhamento de apenas 4 meses — não se sabe se o efeito se mantém a longo prazo, nem se resultados semelhantes ocorreriam em populações mais diversas. Os próprios autores pedem estudos maiores, mais longos e com amostras mais diversas antes de qualquer recomendação definitiva." },
-        { h: "Na prática do consultório", p: "Ao atender pacientes que planejam ou já interromperam o uso de GLP-1, priorize manter ou intensificar o acompanhamento nutricional nesse momento de transição — considerando contato mais frequente, metas comportamentais claras e planejamento de refeições — já que os primeiros meses após a suspensão parecem ser o período de maior risco de reganho de peso." }
+        { h: "A pergunta do estudo", p: "O eixo intestino-cérebro é uma hipótese ativa em neonatologia, especialmente para bebês prematuros, que têm maior risco de lesão da substância branca cerebral e alterações da microbiota intestinal. Os autores investigaram, em uma análise secundária de um ensaio já realizado com simbiótico em prematuros, se a atividade funcional da microbiota intestinal (não apenas sua composição) se associa ao grau de mielinização da substância branca cerebral." },
+        { h: "Como o estudo foi feito", p: "A análise usou amostras e dados de bebês muito ou extremamente prematuros do ensaio randomizado, duplo-cego, controlado por placebo ISRCTN96620855, que testou um simbiótico (Bifidobacterium breve M-16V combinado a oligossacarídeos e L-glutamina) contra placebo. Os autores caracterizaram a capacidade funcional da microbiota intestinal (incluindo vias de fermentação) e relacionaram esses achados a medidas de mielinização da substância branca cerebral." },
+        { h: "O que foi encontrado", p: "A suplementação com simbiótico associou-se a comunidades de microbiota intestinal com maior capacidade funcional de fermentação de piruvato. Bebês que apresentaram atraso na mielinização da substância branca cerebral tinham, em paralelo, menor capacidade de fermentação de piruvato na microbiota intestinal. No entanto, os escores gerais de lesão cerebral do ensaio original não diferiram entre os grupos simbiótico e placebo." },
+        { h: "O que isso não responde", p: "Por ser uma análise secundária e exploratória, feita após o resultado principal do ensaio já ser conhecido, ela mostra associação, não causalidade — não se pode concluir que o simbiótico melhora a mielinização cerebral ou o desenvolvimento neurológico. O fato de os escores gerais de lesão cerebral não terem diferido entre os grupos no ensaio original reforça a necessidade de cautela antes de atribuir um benefício neurológico ao simbiótico." },
+        { h: "Na prática clínica/neonatal", p: "Ao conversar com a equipe neonatal sobre simbióticos em prematuros, esse achado pode ser citado como hipótese biológica interessante sobre o eixo intestino-cérebro, baseada na atividade metabólica da microbiota — mas evite comunicar aos pais ou à equipe que o simbiótico 'protege o cérebro' do bebê prematuro; o ensaio de origem não mostrou esse benefício no desfecho principal de lesão cerebral." }
       ]
     },
 
     /* ------------------------------------------------------------------ */
     {
-      id: "preggnut-dieta-ovo-amendoim-gestacao-alergia-infantil-ecr",
-      categoria: "Materno Infantil",
-      areas: ["Materno Infantil", "Saúde da Mulher"],
-      data: "17 set 2026",
-      title: "Ensaio PrEggNut: consumir mais ovo e amendoim na gestação e na amamentação não reduz (nem aumenta) o risco de alergia a esses alimentos no bebê",
-      resumo: "Ensaio clínico randomizado multicêntrico australiano (PrEggNut) randomizou 2.137 gestantes com alto risco familiar de alergia para uma dieta rica em ovo e amendoim (pelo menos 6 ovos e 60 amendoins por semana) ou uma dieta padrão (até 3 ovos e 30 amendoins por semana), mantida na gestação e na amamentação: a alergia a ovo ou amendoim mediada por IgE no primeiro ano de vida foi de 7,8% no grupo de alto consumo contra 8,4% no grupo padrão, sem diferença estatisticamente significativa (RR 0,93; IC95% 0,69-1,26; p=0,65).",
-      mudou: "Contraria a expectativa de que aumentar deliberadamente o consumo materno desses alérgenos durante a gestação e a amamentação preveniria a alergia infantil a eles — o resultado foi neutro, nem benéfico nem prejudicial, em uma população selecionada por alto risco familiar; os autores notam que a prevalência de alergia observada (cerca de 8%) foi menor que a esperada (16%), o que pode ter limitado a capacidade do estudo de detectar um efeito.",
-      aplicar: "Não oriente gestantes a aumentar deliberadamente o consumo de ovo e amendoim com o objetivo específico de prevenir alergia alimentar no bebê — este ensaio não mostra esse benefício; a estratégia com evidência mais consolidada continua sendo introduzir ovo e amendoim na alimentação do próprio bebê de forma precoce, no primeiro ano de vida, o que este estudo não contradiz.",
+      id: "creatina-adultos-meia-idade-idosos-composicao-corporal-cognicao-ecr",
+      categoria: "Suplementação",
+      areas: ["Suplementação", "Esportiva"],
+      data: "11 ago 2026",
+      title: "ECR de 12 semanas: creatina aumenta massa magra e força em adultos de meia-idade e idosos mesmo sem exercício, e associada a exercício e dieta reduz mais o percentual de gordura corporal",
+      resumo: "Ensaio clínico randomizado, duplo-cego, controlado por placebo, com 64 adultos de 45 a 65 anos (40 mulheres, 24 homens) que escolheram previamente participar de um grupo sem exercício ou de um grupo com exercício e dieta de perda de peso, e depois foram randomizados para creatina monohidratada ou placebo por 12 semanas: no grupo sem exercício, a creatina associou-se a ganho de massa magra e de força (supino e leg press) em comparação com placebo; no grupo com exercício e dieta, a creatina produziu maior redução do percentual de gordura corporal do que exercício e dieta isolados; alguns marcadores cognitivos e de memória também melhoraram mais com creatina, mas os próprios autores classificam esses achados cognitivos como exploratórios.",
+      mudou: "Amplia a evidência de que a creatina pode beneficiar composição corporal e força em adultos de meia-idade e idosos mesmo na ausência de treino físico — um público para o qual a creatina é menos estudada do que em atletas jovens — e sugere, de forma ainda preliminar, um efeito aditivo sobre a perda de gordura corporal quando combinada a exercício e dieta; os achados cognitivos, por serem exploratórios em uma amostra pequena, não devem ser tratados como benefício comprovado.",
+      aplicar: "Para pacientes de meia-idade ou idosos com sarcopenia, perda de força ou que buscam otimizar a composição corporal durante um programa de exercício e dieta, a suplementação de creatina monohidratada pode ser considerada como estratégia nutricional complementar — mas comunique que o benefício cognitivo observado neste estudo é preliminar e exploratório, não uma indicação estabelecida da creatina para função cognitiva.",
       evidencia: 4,
-      link: "https://doi.org/10.1056/NEJMoa2605659",
+      link: "https://doi.org/10.1080/15502783.2026.2716273",
       fonte: {
-        autores: "Palmer, Campbell, Nanan e cols.",
-        revista: "The New England Journal of Medicine",
-        ano: "2026 (395(11):1090-1099)",
-        desenho: "Ensaio clínico randomizado multicêntrico, simples-cego",
-        amostra: "2.137 gestantes em 4 cidades australianas, com pelo menos dois parentes de primeiro grau com doença alérgica diagnosticada; acompanhamento do bebê até 1 ano",
-        doi: "10.1056/NEJMoa2605659",
-        acesso: "Verificar acesso ao texto completo no site da revista (NEJM)"
+        autores: "Chun J, Liu Y, Kibler GL, Lee H, Babakhani K, Rhoades N, Bivins I, Ko J, Dickerson B, Gonzalez DE, Sowinski RJ, Rasmussen CJ, Kreider RB",
+        revista: "Journal of the International Society of Sports Nutrition",
+        ano: "2026",
+        desenho: "Ensaio clínico randomizado, duplo-cego, controlado por placebo, de 12 semanas",
+        amostra: "64 adultos de 45 a 65 anos (40 mulheres, 24 homens), que escolheram previamente um braço sem exercício ou um braço com exercício e dieta, antes de serem randomizados para creatina ou placebo",
+        doi: "10.1080/15502783.2026.2716273",
+        acesso: "Acesso aberto (Journal of the International Society of Sports Nutrition)"
       },
       leitura: [
-        { h: "A pergunta do estudo", p: "Estudos anteriores sugeriram que o consumo materno de alérgenos alimentares comuns, como ovo e amendoim, durante a gestação e a amamentação, poderia influenciar o risco de alergia a esses alimentos no bebê. O ensaio PrEggNut testou diretamente, em gestantes com alto risco familiar de alergia, se aumentar deliberadamente esse consumo reduz a alergia infantil." },
-        { h: "Como o estudo foi feito", p: "O ensaio multicêntrico, simples-cego, randomizou 2.137 gestantes em 4 cidades australianas — elegíveis por terem pelo menos dois parentes de primeiro grau com doença alérgica diagnosticada — para uma dieta rica em ovo e amendoim (pelo menos 6 ovos e 60 amendoins por semana) ou uma dieta padrão (até 3 ovos e 30 amendoins por semana), mantida durante a gestação e a amamentação. O desfecho principal foi a alergia a ovo ou amendoim mediada por IgE no bebê ao 1 ano de idade." },
-        { h: "O que foi encontrado", p: "A alergia a ovo ou amendoim mediada por IgE ocorreu em 7,8% (83/1.066) dos bebês do grupo de alto consumo e em 8,4% (89/1.064) do grupo padrão, uma diferença sem significância estatística (RR 0,93; IC95% 0,69-1,26; p=0,65). Os perfis de segurança foram semelhantes entre os grupos." },
-        { h: "O que isso não responde", p: "A prevalência de alergia observada no estudo (cerca de 8%) foi bem menor do que a esperada no planejamento (16%), o que pode ter reduzido a capacidade do estudo de detectar uma diferença real entre os grupos, caso ela exista. A adesão às dietas assinaladas também foi apenas moderada nesta população, o que pode ter diluído o efeito de qualquer diferença real de consumo." },
-        { h: "Na prática do consultório", p: "Não oriente gestantes a aumentar deliberadamente o consumo de ovo e amendoim com o objetivo específico de prevenir alergia alimentar no bebê — este ensaio não sustenta esse benefício. Continue recomendando a introdução precoce de ovo e amendoim na alimentação do próprio bebê, no primeiro ano de vida, estratégia com evidência mais consolidada e que este estudo não contradiz." }
+        { h: "A pergunta do estudo", p: "A creatina monohidratada é amplamente estudada em atletas jovens para ganho de força e massa muscular, mas sua utilidade em adultos de meia-idade e idosos, incluindo seus efeitos sobre cognição e composição corporal durante perda de peso, é menos explorada. Os autores testaram os efeitos da creatina com e sem um programa de exercício e dieta nessa faixa etária." },
+        { h: "Como o estudo foi feito", p: "Sessenta e quatro adultos de 45 a 65 anos escolheram, antes da randomização, participar de um grupo sem intervenção de exercício ou de um grupo com programa de exercício e dieta de perda de peso; dentro de cada escolha, foram randomizados, de forma duplo-cega, para creatina monohidratada ou placebo por 12 semanas. Foram avaliados composição corporal, força muscular (supino e leg press), marcadores de saúde e desempenho cognitivo." },
+        { h: "O que foi encontrado", p: "No grupo sem exercício, a creatina associou-se a ganho de massa magra e de força em comparação com placebo. No grupo com exercício e dieta, a creatina levou a uma redução maior do percentual de gordura corporal do que exercício e dieta isolados. Alguns marcadores de memória e função cognitiva também melhoraram mais no grupo creatina, mas sem melhora na capacidade aeróbica." },
+        { h: "O que isso não responde", p: "A amostra é pequena (64 participantes) e os próprios autores descrevem os achados cognitivos e de alguns biomarcadores como exploratórios, exigindo confirmação em estudos maiores e desenhados especificamente para esse desfecho. O estudo também não acompanha os participantes além das 12 semanas, então não se sabe se os benefícios se mantêm a longo prazo." },
+        { h: "Na prática do consultório", p: "Para pacientes de meia-idade ou idosos com sarcopenia, perda de força funcional, ou em programa de exercício e dieta para perda de peso, a creatina monohidratada pode ser considerada como suplementação complementar para preservar ou ganhar massa magra e força, e potencialmente ajudar na redução do percentual de gordura — mas não apresente o benefício cognitivo observado como comprovado, já que os próprios autores o tratam como exploratório." }
       ]
     },
 
     /* ------------------------------------------------------------------ */
     {
-      id: "potassio-liberalizado-frutas-vegetais-dklib-ckd-ecr",
+      id: "slim-target-cuidado-intensivo-perda-peso-gordura-visceral-ecr",
+      categoria: "Obesidade",
+      areas: ["Obesidade"],
+      data: "02 nov 2026",
+      title: "ECR SLIM-TARGET: cuidado intensivo para perda de peso não supera o cuidado padrão no desfecho principal, mas reduz mais a gordura visceral e dobra a remissão de doenças relacionadas à obesidade",
+      resumo: "Ensaio clínico randomizado multicêntrico japonês (26 hospitais especializados em obesidade) com 294 adultos com sobrepeso ou obesidade comparou cuidado padrão com cuidado intensivo para perda de peso ao longo de 12 meses: a perda de peso média foi de 1,7% no cuidado padrão e 2,5% no cuidado intensivo, ambas abaixo das metas de 3% e 7% respectivamente, sem diferença estatisticamente significativa no desfecho principal (perda de peso associada a melhora de pelo menos duas comorbidades relacionadas à obesidade); em desfechos secundários, a redução de gordura visceral foi maior com cuidado intensivo (-20,46 cm² vs -8,9 cm²; p=0,039), e a remissão de comorbidades ocorreu em 16,9% do grupo intensivo contra 6,2% do grupo padrão (OR ajustada 3,079; IC95% 1,075-8,823; p=0,036).",
+      mudou: "Mostra que, mesmo quando a meta de perda de peso definida a priori não é atingida por nenhum dos grupos, um cuidado mais intensivo (provavelmente com contato mais frequente e acompanhamento estruturado) pode trazer benefícios metabólicos mensuráveis — maior redução de gordura visceral e maior chance de remissão de comorbidades — que não aparecem olhando só para o percentual de perda de peso na balança.",
+      aplicar: "Ao definir a intensidade do acompanhamento nutricional para pacientes com obesidade e comorbidades associadas, considere que um cuidado mais intensivo e estruturado pode trazer benefício metabólico relevante (redução de gordura visceral, maior chance de remissão de comorbidades) mesmo quando a perda de peso total fica abaixo da meta inicial — e comunique à equipe e ao paciente que o sucesso do tratamento não deve ser medido apenas pelo número na balança.",
+      evidencia: 4,
+      link: "https://doi.org/10.1507/endocrj.EJ26-0217",
+      fonte: {
+        autores: "Koshizaka M, Yokote K, e grupo de estudo SLIM-TARGET",
+        revista: "Endocrine Journal",
+        ano: "2026 (73(11):1203-1217)",
+        desenho: "Ensaio clínico randomizado multicêntrico (26 hospitais especializados em obesidade no Japão)",
+        amostra: "294 adultos com sobrepeso ou obesidade, acompanhados por 12 meses",
+        doi: "10.1507/endocrj.EJ26-0217",
+        acesso: "Verificar acesso ao texto completo no site da revista (J-STAGE); PMID 42686580"
+      },
+      leitura: [
+        { h: "A pergunta do estudo", p: "Programas de perda de peso costumam ser avaliados principalmente pelo percentual de peso perdido, mas esse pode não ser o melhor marcador de benefício metabólico real. Os autores testaram se um cuidado mais intensivo para perda de peso supera o cuidado padrão no desfecho combinado de atingir a meta de peso e melhorar comorbidades relacionadas à obesidade, e avaliaram também desfechos metabólicos secundários." },
+        { h: "Como o estudo foi feito", p: "O ensaio multicêntrico randomizou 294 adultos com sobrepeso ou obesidade, em 26 hospitais japoneses especializados em obesidade, para cuidado padrão ou cuidado intensivo por 12 meses. O desfecho principal foi perda de peso (meta de 3% no cuidado padrão e 7% no intensivo) combinada à melhora de pelo menos duas comorbidades relacionadas à obesidade. Gordura visceral e remissão de comorbidades foram desfechos secundários." },
+        { h: "O que foi encontrado", p: "A perda de peso média foi de 1,7% no grupo padrão e 2,5% no grupo intensivo, ambas abaixo das respectivas metas, sem diferença significativa no desfecho principal combinado. Nos desfechos secundários, a redução de gordura visceral foi maior no grupo intensivo (-20,46 cm² vs -8,9 cm²; p=0,039), e a remissão de comorbidades ocorreu em 16,9% do grupo intensivo contra 6,2% do grupo padrão (OR ajustada 3,079; IC95% 1,075-8,823; p=0,036)." },
+        { h: "O que isso não responde", p: "O desfecho principal não foi atingido por nenhum dos grupos, o que limita a conclusão de que o cuidado intensivo é superior de forma geral — os achados positivos vieram de análises secundárias, que os próprios autores tratam como necessitando confirmação. O estudo também não detalha quais componentes específicos do cuidado intensivo (frequência de contato, tipo de orientação) mais contribuíram para o resultado em gordura visceral." },
+        { h: "Na prática do consultório", p: "Ao planejar a intensidade do acompanhamento para pacientes com obesidade e comorbidades, use este estudo para argumentar que benefícios metabólicos relevantes — como redução de gordura visceral e maior chance de remissão de comorbidades — podem ocorrer mesmo quando a meta de perda de peso não é atingida, reforçando a importância de acompanhar desfechos metabólicos além do peso na balança." }
+      ]
+    },
+
+    /* ------------------------------------------------------------------ */
+    {
+      id: "proteina-alimentacao-complementar-crescimento-7-anos-coorte",
+      categoria: "Materno Infantil",
+      areas: ["Materno Infantil"],
+      data: "27 nov 2026",
+      title: "Coorte prospectiva: alta ingestão de proteína animal (mas não vegetal) aos 9-12 meses associa-se a maior peso e IMC aos 7 anos de idade",
+      resumo: "Estudo de coorte prospectiva com 51 crianças nascidas a termo e saudáveis, que mediu a ingestão de proteína aos 9-12 meses de idade e acompanhou crescimento e composição corporal até cerca de 7 anos: 29% das crianças tinham alta ingestão de proteína (acima de 15% do valor energético total) aos 9-12 meses; em comparação com o grupo de ingestão normal, o grupo de alta ingestão apresentou maior escore-z de peso para idade e de IMC aos 7 anos, sem diferença no escore-z de altura; a associação existiu apenas para proteína de origem animal — a ingestão de proteína vegetal não se associou a nenhum desfecho de crescimento ou composição corporal.",
+      mudou: "Reforça, com seguimento de longo prazo até os 7 anos, que a fonte da proteína na alimentação complementar (animal versus vegetal) pode importar tanto quanto a quantidade total para o risco futuro de sobrepeso — um achado consistente com estudos anteriores sobre proteína e crescimento na primeira infância, mas agora estendido a um desfecho mais distante no tempo; por ser uma coorte pequena e observacional, o estudo mostra associação, não causalidade comprovada.",
+      aplicar: "Ao orientar famílias sobre a introdução alimentar entre 9 e 12 meses, evite recomendar quantidades excessivas de proteína de origem animal (acima de 15% do valor energético total) apenas visando crescimento — e ao discutir prevenção de sobrepeso infantil, inclua a fonte da proteína (não só a quantidade) como um elemento da orientação, deixando claro aos pais que a evidência ainda vem de estudos observacionais e pede acompanhamento individualizado do crescimento da criança.",
+      evidencia: 2,
+      link: "https://doi.org/10.1111/mcn.70307",
+      fonte: {
+        autores: "Limsirivallop e cols. — autoria completa a conferir no artigo original",
+        revista: "Maternal & Child Nutrition",
+        ano: "2026 (vol. 22, e70307)",
+        desenho: "Estudo de coorte prospectiva",
+        amostra: "51 crianças nascidas a termo e saudáveis, com ingestão de proteína avaliada aos 9-12 meses e acompanhamento de crescimento/composição corporal até cerca de 7 anos de idade",
+        doi: "10.1111/mcn.70307",
+        acesso: "Verificar acesso ao texto completo no site da revista (Wiley); PMID 43100173"
+      },
+      leitura: [
+        { h: "A pergunta do estudo", p: "Estudos anteriores já associaram a alta ingestão de proteína na alimentação complementar (primeiro e segundo ano de vida) a maior risco de sobrepeso infantil, mas a maioria tinha seguimento mais curto e nem sempre distinguia a fonte da proteína (animal versus vegetal). Os autores acompanharam uma coorte de crianças desde a alimentação complementar até os 7 anos de idade para testar essa associação com um seguimento mais longo e separando a fonte da proteína." },
+        { h: "Como o estudo foi feito", p: "A coorte prospectiva acompanhou 51 crianças nascidas a termo e saudáveis, medindo a ingestão de proteína (total, de origem animal e de origem vegetal, como percentual do valor energético total) aos 9-12 meses de idade, e reavaliando crescimento (escores-z de peso, altura e IMC para a idade) e composição corporal por volta dos 7 anos." },
+        { h: "O que foi encontrado", p: "Vinte e nove por cento das crianças tinham alta ingestão de proteína (acima de 15% do valor energético total) aos 9-12 meses. Em comparação com o grupo de ingestão normal, o grupo de alta ingestão apresentou maior escore-z de peso para idade e de IMC aos 7 anos, sem diferença no escore-z de altura. Após ajuste para fatores de confusão, houve uma relação dose-resposta entre a ingestão de proteína de origem animal e o IMC aos 7 anos; a ingestão de proteína vegetal não se associou a nenhum desfecho de crescimento ou composição corporal." },
+        { h: "O que isso não responde", p: "A amostra é pequena (51 crianças) e o desenho é observacional, o que não permite afirmar causalidade — outros fatores ligados tanto à escolha alimentar quanto ao crescimento (padrão alimentar familiar, nível socioeconômico, genética) podem estar confundindo a associação. Uma revisão sistemática e meta-análise anterior, mais ampla, já havia encontrado evidência insuficiente para concluir que a proteína na alimentação complementar afeta de forma consistente o crescimento ou a composição corporal, o que pede cautela na generalização deste achado." },
+        { h: "Na prática do consultório", p: "Ao orientar famílias sobre a introdução alimentar entre 9 e 12 meses, evite recomendar quantidades excessivas de proteína de origem animal visando apenas crescimento, e inclua a fonte da proteína como parte da orientação sobre prevenção de sobrepeso — mas comunique que a evidência ainda é observacional e de amostra pequena, e priorize o acompanhamento individualizado da curva de crescimento de cada criança em vez de regras rígidas baseadas só neste estudo." }
+      ]
+    },
+
+    /* ------------------------------------------------------------------ */
+    {
+      id: "dieta-plant-dominante-proteina-toxinas-uremicas-microbiota-drc-ecr",
       categoria: "Clínica",
       areas: ["Renal", "Clínica"],
-      data: "22 out 2026",
-      title: "ECR cruzado (DK-Lib CKD): liberalizar o potássio de frutas e vegetais aumenta a excreção urinária de potássio sem elevar o potássio sérico em adultos com doença renal crônica",
-      resumo: "Ensaio clínico randomizado cruzado, aberto, com 30 adultos de Winnipeg (Canadá) com doença renal crônica (TFGe 15-45 mL/min/1,73m² e potássio sérico basal de 4,5-5,5 mEq/L) comparou, por 6 semanas cada, uma dieta liberalizada de potássio vindo de frutas e vegetais (cerca de 3.500 mg/dia) com a dieta padrão restrita em potássio (abaixo de 2.000 mg/dia): a dieta liberalizada aumentou a excreção urinária de potássio sem elevar significativamente o potássio sérico. Os resultados foram apresentados no Kidney Week 2026 (American Society of Nephrology) e ainda não foram publicados como artigo completo revisado por pares com os dados numéricos detalhados.",
-      mudou: "Soma-se a outros sinais recentes — incluindo o estudo de coorte KNOW-CKD já destacado neste feed — de que a restrição rígida e generalizada de potássio proveniente de frutas e vegetais pode não ser necessária para todos os pacientes com DRC: os rins parecem conseguir excretar o potássio extra sem elevar o nível sérico, ao menos neste subgrupo com função renal moderadamente reduzida e potássio basal não muito elevado.",
-      aplicar: "Antes de restringir automaticamente frutas e vegetais ricos em potássio em todo paciente com DRC, avalie individualmente a TFGe e o potássio sérico basal — para pacientes com função renal moderadamente reduzida e potássio sérico não elevado, pode haver espaço para liberalizar o consumo de frutas e vegetais, mas trate este resultado como preliminar (apresentado em congresso, ainda sem artigo completo publicado) e mantenha o monitoramento laboratorial ao ajustar a conduta.",
+      data: "21 set 2026",
+      title: "ECR japonês (PLANT-CKD): dieta normoproteica com 70% da proteína de origem vegetal reduz o TMAO sérico e não eleva o potássio em pacientes com DRC avançada, em comparação com 50% de proteína vegetal",
+      resumo: "Ensaio clínico randomizado com 36 pacientes japoneses com doença renal crônica avançada comparou, por 4 semanas, uma dieta normoproteica com 70% da proteína total de origem vegetal com uma dieta com 50% de proteína vegetal (ambas com dietas pré-preparadas fornecidas aos participantes): o grupo com 70% de proteína vegetal apresentou queda do TMAO sérico (um toxina urêmica derivada da microbiota) e mudança favorável na composição da microbiota intestinal, sem elevação significativa do potássio sérico em relação ao grupo com 50%; a adesão às dietas fornecidas foi de 94% em 4 semanas.",
+      mudou: "Soma-se a outros sinais recentes de que aumentar a proporção de proteína vegetal dentro de uma dieta normoproteica (sem reduzir a quantidade total de proteína) pode reduzir toxinas urêmicas derivadas da microbiota intestinal sem o risco de hipercalemia que tradicionalmente se atribui a dietas mais vegetais em pacientes com doença renal crônica — um resultado que, junto com estudos anteriores sobre liberalização de potássio de frutas e vegetais, sugere que a restrição automática e generalizada de alimentos vegetais pode não ser necessária para todo paciente com DRC.",
+      aplicar: "Ao prescrever dieta para pacientes com DRC avançada, considere aumentar a proporção de proteína de origem vegetal dentro da cota proteica total recomendada (sem necessariamente reduzir a quantidade total de proteína) como estratégia para modular toxinas urêmicas e a microbiota intestinal — mas, como o estudo é pequeno e de curta duração (4 semanas), mantenha o monitoramento do potássio sérico ao fazer esse ajuste, individualizando a conduta conforme a função renal e o potássio basal de cada paciente.",
       evidencia: 3,
-      link: "https://doi.org/10.1681/ASN.2026t1yq1btf",
+      link: "https://doi.org/10.1053/j.ajkd.2026.07.008",
       fonte: {
-        autores: "Tangri, Seniuk, Hager e cols.",
-        revista: "Resumo apresentado no Kidney Week 2026 (American Society of Nephrology), Denver",
+        autores: "Uwatoko R, Sakaguchi Y, e cols. (incluindo Isaka Y)",
+        revista: "American Journal of Kidney Diseases",
         ano: "2026",
-        desenho: "Ensaio clínico randomizado cruzado, aberto, de 2 períodos",
-        amostra: "30 adultos de Winnipeg (Canadá) com DRC (TFGe 15-45 mL/min/1,73m², potássio sérico basal 4,5-5,5 mEq/L); protocolo publicado em BMC Nephrology em 2023 (estudo DK-Lib CKD, NCT05090865)",
-        doi: "10.1681/ASN.2026t1yq1btf",
-        acesso: "Resumo de congresso (Abstract TH-PO1247); protocolo completo com acesso aberto em BMC Nephrology (PMC10576319); aguardar publicação do artigo completo com os resultados"
+        desenho: "Ensaio clínico randomizado",
+        amostra: "36 pacientes japoneses com doença renal crônica avançada, recebendo dietas pré-preparadas por 4 semanas (70% vs. 50% de proteína de origem vegetal); registro vinculado ao estudo PLANT-CKD apresentado no Kidney Week 2025",
+        doi: "10.1053/j.ajkd.2026.07.008",
+        acesso: "Verificar acesso ao texto completo no site da revista (Elsevier/AJKD); PMID 42767319"
       },
       leitura: [
-        { h: "A pergunta do estudo", p: "A orientação clássica para doença renal crônica (DRC) é restringir alimentos ricos em potássio, incluindo frutas e vegetais, para evitar hipercalemia. Mas essa restrição pode reduzir a qualidade geral da dieta, e evidências recentes sugerem que a capacidade renal de excretar potássio pode ser maior do que se pensava em pacientes com função renal moderadamente reduzida. Os autores testaram diretamente, em um ensaio randomizado, se liberalizar o potássio de frutas e vegetais eleva o potássio sérico." },
-        { h: "Como o estudo foi feito", p: "O ensaio cruzado, aberto, randomizou 30 adultos de Winnipeg com DRC (TFGe 15-45 mL/min/1,73m² e potássio sérico basal entre 4,5 e 5,5 mEq/L) para seguir, em ordem randomizada, uma dieta liberalizada de potássio de frutas e vegetais (cerca de 3.500 mg/dia) e a dieta padrão restrita (abaixo de 2.000 mg/dia), por 6 semanas cada, com um período de washout entre as fases. O protocolo completo do estudo (DK-Lib CKD) foi publicado em 2023 na BMC Nephrology." },
-        { h: "O que foi encontrado", p: "A dieta liberalizada de potássio aumentou a excreção urinária de potássio em relação à dieta restrita, sem elevar de forma estatisticamente significativa o potássio sérico. Os resultados foram apresentados como resumo (Abstract TH-PO1247) no Kidney Week 2026, em Denver, mas os valores numéricos detalhados (médias, intervalos de confiança) ainda não estão disponíveis em artigo completo revisado por pares." },
-        { h: "O que isso não responde", p: "Por ora, os dados vêm de um resumo de congresso, não de um artigo completo revisado por pares — os números exatos, a análise estatística detalhada e eventuais limitações metodológicas ainda precisam ser verificados na publicação final. A amostra também é pequena (30 participantes) e restrita a um perfil específico de função renal e potássio basal, o que limita a generalização para pacientes com DRC mais avançada ou potássio basal mais alto." },
-        { h: "Na prática do consultório", p: "Evite restringir automaticamente frutas e vegetais ricos em potássio em todo paciente com DRC — avalie individualmente a TFGe e o potássio sérico basal antes de decidir. Para pacientes com perfil semelhante ao deste estudo (função renal moderadamente reduzida, potássio sérico não muito elevado), pode haver espaço para liberalizar o consumo, mas trate o achado como preliminar até a publicação do artigo completo, e mantenha o monitoramento laboratorial ao fazer qualquer ajuste." }
+        { h: "A pergunta do estudo", p: "Dietas com maior proporção de proteína vegetal vêm sendo estudadas como estratégia para reduzir toxinas urêmicas derivadas da microbiota intestinal em pacientes com doença renal crônica (DRC), mas existe receio de que alimentos vegetais, por serem ricos em potássio, aumentem o risco de hipercalemia nesses pacientes. Os autores testaram diretamente, em um ensaio randomizado, se uma dieta normoproteica com maior proporção de proteína vegetal reduz toxinas urêmicas sem elevar o potássio sérico." },
+        { h: "Como o estudo foi feito", p: "O ensaio randomizou 36 pacientes japoneses com DRC avançada para receber, por 4 semanas, dietas pré-preparadas normoproteicas com 70% ou 50% da proteína total de origem vegetal. Foram medidos TMAO sérico (uma toxina urêmica produzida pela microbiota intestinal), composição da microbiota intestinal, potássio sérico e adesão às dietas fornecidas." },
+        { h: "O que foi encontrado", p: "O grupo com 70% de proteína vegetal apresentou queda do TMAO sérico e mudança favorável na composição da microbiota intestinal, em comparação com o grupo de 50%. O potássio sérico não se elevou de forma significativa no grupo de maior proporção vegetal. A adesão às dietas fornecidas foi de 94% ao final das 4 semanas." },
+        { h: "O que isso não responde", p: "O estudo é pequeno (36 pacientes) e de curta duração (4 semanas), o que limita a conclusão sobre segurança e eficácia a longo prazo, especialmente em pacientes com potássio sérico basal mais elevado ou função renal mais comprometida do que a amostra estudada. Por usar dietas pré-preparadas e fornecidas aos participantes, a adesão observada (94%) pode não se repetir quando o paciente precisa montar a própria dieta no dia a dia." },
+        { h: "Na prática do consultório", p: "Ao prescrever dieta para pacientes com DRC avançada, considere aumentar a proporção de proteína vegetal dentro da cota proteica total (sem necessariamente reduzir a proteína total) como estratégia para modular toxinas urêmicas e microbiota — mas avalie individualmente a função renal e o potássio sérico basal antes de liberalizar alimentos vegetais, e mantenha monitoramento laboratorial ao longo do ajuste, já que a evidência ainda vem de um estudo pequeno e de curto prazo." }
       ]
     }
   ]
