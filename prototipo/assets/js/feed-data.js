@@ -19,7 +19,7 @@ window.FEED_DATA = {
   semana: {
     eyebrow: "Atualização da Semana",
     title: "9 estudos reais para atualizar sua conduta nesta semana",
-    texto: "Uma meta-análise de 12 ECRs (Clinical Nutrition) mostra que elevar a dose de proteína enteral até o teto das diretrizes (2,0 g/kg/dia) não reduz a mortalidade em pacientes críticos e pode aumentar o risco de óbito em quem tem lesão renal aguda. Um ensaio randomizado multicêntrico (Osteoporosis International) mostra que o alimento médico simbiótico SBD111 não reduz a perda óssea da coluna lombar na média das mulheres na pós-menopausa, com sinal de benefício restrito a subgrupos com obesidade ou osteopenia — e financiado pela empresa que vende o produto. Um ensaio randomizado de 8 semanas (Frontiers in Nutrition) mostra que periodizar o carboidrato melhora a economia de corrida no limiar de lactato em homens recreacionalmente ativos, sem mudar o desempenho geral. Um ensaio cruzado com ressonância magnética (Obesity) mostra que 2 semanas de dieta ultraprocessada reduzem a resposta do cérebro a um alimento recompensador em adultos de 18-21 anos, mas não em adultos de 22-25 anos. Uma análise de 14 anos do NHANES (Clinical Gastroenterology and Hepatology) mostra que o uso de suplementos probióticos cresceu até 786% entre crianças e adolescentes nos EUA, sem crescimento equivalente no consumo de fibra. Uma revisão sistemática por cepa (Journal of Clinical Medicine) mostra que só algumas cepas específicas de probiótico (como B. longum 35624 e L. rhamnosus GG) têm evidência consistente para a síndrome do intestino irritável, enquanto outras amplamente vendidas não mostram efeito. Um ensaio piloto randomizado (Obesity Science & Practice) mostra que suporte alimentar estruturado reduz o reganho de peso nos 4 meses após a suspensão do GLP-1. O ensaio PrEggNut (The New England Journal of Medicine) mostra que aumentar o consumo de ovo e amendoim na gestação e na amamentação não reduz a alergia a esses alimentos no bebê. E um ensaio cruzado apresentado no Kidney Week 2026 (American Society of Nephrology) mostra que liberalizar o potássio de frutas e vegetais aumenta sua excreção urinária sem elevar o potássio sérico em adultos com doença renal crônica. Cada card abre a leitura completa com o link do estudo original."
+    texto: "Uma meta-análise no BMJ com 69 ECRs e mais de 150 mil participantes mostra que cálcio, vitamina D ou a combinação dos dois têm pouco ou nenhum efeito na prevenção de fraturas e quedas em adultos (RR do cálcio isolado 0,91; IC95% 0,81-1,01). Um ensaio randomizado de 12 meses (estudo RENEW, American Journal of Clinical Nutrition) mostra que o cálcio obtido do permeado do soro do leite preserva a densidade óssea do colo do fêmur em mulheres na pós-menopausa melhor do que o placebo, embora o estudo não tenha sido desenhado para medir redução de fraturas. Uma meta-análise bayesiana de 75 ECRs (Journal of the International Society of Sports Nutrition) mostra que o benefício da proteína suplementar sobre desempenho esportivo e recuperação aparece sobretudo nos estudos em que a ingestão calórica total não foi equiparada entre os grupos. O ensaio PANDA (Blood Advances) mostra que nenhum dos três esquemas de ferro oral testados evita que a maioria das gestantes chegue ao fim da gestação com estoques de ferro depletados, ainda que a dose diária pareça atender melhor à demanda de ferro. O ensaio de fase 3 GEMINI-1 (JAMA) mostra que o novo agonista duplo GLP-1/GIP ribupatide leva a perdas de peso de até 17,7% em 48 semanas em adultos chineses com obesidade, com um sinal de segurança (câncer de tireoide) a monitorar. Um ensaio randomizado de 6 semanas (Cell Host & Microbe) mostra que benefícios de saciedade e de barreira intestinal da fibra alimentar aparecem mesmo com fibra que a microbiota não consegue fermentar, enquanto a resposta cardiometabólica varia de pessoa para pessoa. Uma revisão guarda-chuva de 45 revisões sistemáticas (Nutrients) mostra que a creatina tem benefício consistente para força e massa magra, mas que a maioria das revisões sobre o tema tem qualidade metodológica baixa a criticamente baixa. Uma revisão sistemática de 15 ECRs (JMIR mHealth and uHealth) mostra que intervenções digitais de saúde reduzem a alimentação emocional, mas a evidência para compulsão alimentar segue muito incerta. E um ensaio piloto de factibilidade apresentado no Kidney Week 2026 (American Society of Nephrology) mostra que entregar frutas e vegetais alcalinizantes em casa é viável como alternativa ao bicarbonato de sódio oral na acidose metabólica da doença renal crônica, ainda que a amostra pequena não permita concluir equivalência. Cada card abre a leitura completa com o link do estudo original."
   },
 
   /* Categorias (chips do feed) */
@@ -32,271 +32,271 @@ window.FEED_DATA = {
   cards: [
     /* ------------------------------------------------------------------ */
     {
-      id: "dose-proteina-enteral-pacientes-criticos-meta-analise",
+      id: "calcio-vitamina-d-combinada-fraturas-quedas-meta-analise-bmj",
       categoria: "Clínica",
-      areas: ["Clínica"],
-      data: "29 mai 2026",
-      title: "Meta-análise: elevar a dose de proteína enteral até o teto das diretrizes (2,0 g/kg/dia) não reduz a mortalidade em pacientes críticos, e pode aumentar o risco em quem tem lesão renal aguda",
-      resumo: "Revisão sistemática com meta-análise de 12 ensaios clínicos randomizados (cerca de 6.440 pacientes adultos em estado crítico) comparou a oferta de proteína enteral em dose 'maior' (1,2-2,0 g/kg/dia, alinhada às diretrizes ASPEN/ESPEN) com dose 'menor' (abaixo de 1,2 g/kg/dia): não houve diferença de mortalidade entre os grupos (RR 1,01; IC95% 0,92-1,12), e no subgrupo de pacientes com lesão renal aguda (3 ECRs, 755 pacientes) a dose maior associou-se a maior mortalidade (RR 1,29; IC95% 1,05-1,58).",
-      mudou: "Reforça, com a maior síntese já feita sobre o tema, que simplesmente aumentar a dose de proteína enteral até o teto recomendado pelas diretrizes não traz benefício de sobrevida em pacientes críticos em geral — e pode ser prejudicial especificamente em quem tem lesão renal aguda, um subgrupo que antes não tinha evidência tão clara contra doses mais altas.",
-      aplicar: "Ao prescrever nutrição enteral em UTI, evite escalar a dose de proteína além de cerca de 1,2 g/kg/dia apenas porque a diretriz permite até 2,0 g/kg/dia — inicie com dose baixa e progrida de forma gradual, e seja particularmente cauteloso em pacientes com lesão renal aguda, onde doses mais altas podem estar associadas a maior mortalidade.",
+      areas: ["Clínica", "Suplementação"],
+      data: "20 mai 2026",
+      title: "Meta-análise no BMJ (69 ECRs, mais de 150 mil participantes): cálcio, vitamina D ou a combinação dos dois têm pouco ou nenhum efeito na prevenção de fraturas e quedas em adultos",
+      resumo: "Revisão sistemática com meta-análise reuniu 69 ensaios clínicos randomizados (153.902 participantes) testando suplementação de cálcio, vitamina D ou a combinação dos dois para prevenir fraturas e quedas: para qualquer fratura, o cálcio isolado teve efeito pequeno ou nulo (RR 0,91; IC95% 0,81-1,01; 11 ECRs, 9.067 participantes; certeza moderada), a vitamina D isolada também não mostrou efeito relevante (RR próximo de 1,00), e a combinação dos dois tampouco demonstrou benefício que ultrapassasse o limiar de diferença clinicamente relevante adotado pelos autores.",
+      mudou: "Reforça, com a maior síntese já feita sobre o tema, que simplesmente prescrever cálcio e/ou vitamina D para prevenir fraturas e quedas na população adulta em geral não tem respaldo robusto — um hábito ainda comum na prática clínica que esta revisão não sustenta, ressalvadas indicações específicas (deficiência comprovada, parte de tratamento combinado da osteoporose).",
+      aplicar: "Evite recomendar cálcio e/ou vitamina D de forma genérica como estratégia isolada de prevenção de fraturas ou quedas em todo paciente adulto — reserve a suplementação para casos com indicação clínica específica (deficiência documentada, parte do tratamento medicamentoso da osteoporose) e priorize, para prevenção geral, estratégias com evidência mais consistente, como exercício de resistência e programas multifatoriais de prevenção de quedas.",
       evidencia: 5,
-      link: "https://documentserver.uhasselt.be/bitstream/1942/49182/1/main.pdf",
+      link: "https://pubmed.ncbi.nlm.nih.gov/42161415/",
       fonte: {
-        autores: "Summers, Bels, Karahalios e cols. (incluindo Heyland, Mesotten e Stoppe)",
-        revista: "Clinical Nutrition",
-        ano: "2026 (volume 61, artigo 106665)",
+        autores: "Massé, Mercurio, Dupuis, Al Sahwi e cols.",
+        revista: "The BMJ",
+        ano: "2026 (publicado em 20 de maio)",
         desenho: "Revisão sistemática com meta-análise de ensaios clínicos randomizados",
-        amostra: "12 ECRs, aproximadamente 6.440 pacientes adultos em estado crítico; busca atualizada até julho de 2025",
-        doi: "10.1016/j.clnu.2026.106665",
-        acesso: "Cópia do manuscrito aceito disponível no repositório institucional da Universidade de Hasselt (PMID 42048978); verificar acesso ao texto final no site da revista"
+        amostra: "69 ECRs, 153.902 participantes; comparações de cálcio isolado, vitamina D isolada e cálcio associado a vitamina D, vs. controle",
+        doi: "DOI não confirmado nesta curadoria — conferir no site da revista; registro PMID 42161415",
+        acesso: "Verificar acesso ao texto completo no site do BMJ"
       },
       leitura: [
-        { h: "A pergunta do estudo", p: "Diretrizes como ASPEN e ESPEN recomendam oferecer de 1,2 a 2,0 g/kg/dia de proteína a pacientes críticos, mas ensaios individuais recentes vinham sugerindo que doses mais altas nem sempre trazem benefício e podem até ser prejudiciais em subgrupos específicos. Os autores reuniram os ensaios randomizados disponíveis para testar, de forma mais robusta, se a dose maior de proteína enteral melhora desfechos clínicos em relação à dose menor." },
-        { h: "Como o estudo foi feito", p: "A revisão sistemática identificou ensaios clínicos randomizados em pacientes adultos críticos que compararam proteína enteral em dose 'maior' (1,2-2,0 g/kg/dia) com dose 'menor' (abaixo de 1,2 g/kg/dia), com busca atualizada até julho de 2025. Doze ECRs, somando cerca de 6.440 pacientes, entraram na meta-análise de mortalidade; um subgrupo de 3 ECRs (755 pacientes) avaliou especificamente pacientes com lesão renal aguda." },
-        { h: "O que foi encontrado", p: "No conjunto geral, a dose maior de proteína não reduziu a mortalidade em comparação com a dose menor (RR 1,01; IC95% 0,92-1,12; I²=0%). No subgrupo com lesão renal aguda, porém, a dose maior associou-se a maior mortalidade (RR 1,29; IC95% 1,05-1,58), um sinal consistente com uma meta-análise anterior menor sobre o mesmo subgrupo." },
-        { h: "O que isso não responde", p: "A definição de lesão renal aguda variou entre os ensaios incluídos, o que limita a precisão do subgrupo. A revisão também não separa claramente o efeito por fase da doença crítica (fase aguda inicial versus recuperação), e os próprios autores de revisões anteriores notam que doses mais altas podem trazer benefício mais tarde na recuperação, quando a resistência anabólica característica do início da internação já diminuiu." },
-        { h: "Na prática do consultório/UTI", p: "Ao prescrever ou ajustar a nutrição enteral em UTI, evite escalar a proteína além de cerca de 1,2 g/kg/dia apenas porque a diretriz permite até 2,0 g/kg/dia — comece com dose baixa e progrida de forma gradual conforme a evolução clínica, e seja particularmente cauteloso ao elevar a dose em pacientes com lesão renal aguda, onde o sinal de maior mortalidade com dose alta é mais consistente." }
+        { h: "A pergunta do estudo", p: "Cálcio e vitamina D, isolados ou combinados, são recomendados há décadas para prevenir fraturas e quedas, especialmente em adultos mais velhos, mas ensaios individuais mais recentes vinham questionando esse benefício. Os autores reuniram todos os ensaios randomizados disponíveis para testar, de forma mais robusta, se cálcio, vitamina D ou a combinação dos dois realmente reduzem fraturas e quedas." },
+        { h: "Como o estudo foi feito", p: "A revisão sistemática identificou ensaios clínicos randomizados que testaram cálcio isolado, vitamina D isolada ou a combinação dos dois contra controle (placebo ou nenhuma intervenção) em adultos, com desfechos de fratura (qualquer fratura, fratura de quadril) e de quedas. Ao todo, 69 ECRs somando 153.902 participantes entraram na síntese, com certeza da evidência avaliada pelo sistema GRADE." },
+        { h: "O que foi encontrado", p: "Para o desfecho de qualquer fratura, o cálcio isolado teve efeito pequeno ou nulo (RR 0,91; IC95% 0,81-1,01; 11 ECRs, 9.067 participantes; certeza moderada), e a vitamina D isolada também não mostrou efeito relevante (RR próximo de 1,00, com base em 36 ECRs). A combinação de cálcio e vitamina D também não ultrapassou o limiar de diferença clinicamente relevante definido pelos autores para nenhum dos desfechos avaliados." },
+        { h: "O que isso não responde", p: "A revisão não exclui benefício em subgrupos muito específicos, como pessoas com deficiência comprovada de vitamina D ou em uso de medicamentos para osteoporose que dependem de cálcio e vitamina D como base do tratamento — esses cenários não são o alvo da pergunta principal, que é sobre suplementação geral e isolada na população adulta." },
+        { h: "Na prática do consultório", p: "Evite recomendar cálcio e/ou vitamina D de forma genérica, isolada, como estratégia de prevenção de fraturas ou quedas para todo paciente adulto. Reserve a suplementação para indicações específicas (deficiência documentada, parte de tratamento medicamentoso já estabelecido da osteoporose) e, para prevenção geral de fraturas e quedas, priorize estratégias com evidência mais consistente, como exercício de resistência e avaliação multifatorial de risco de queda." }
       ]
     },
 
     /* ------------------------------------------------------------------ */
     {
-      id: "sbd111-simbiotico-perda-ossea-pos-menopausa-ecr",
+      id: "renew-calcio-permeado-leite-saude-ossea-pos-menopausa-ecr",
       categoria: "Saúde da Mulher",
       areas: ["Saúde da Mulher", "Suplementação"],
-      data: "15 ago 2025",
-      title: "ECR multicêntrico (SBD111): simbiótico não reduz a perda óssea da coluna lombar na média das mulheres na pós-menopausa, mas mostra sinal de benefício em subgrupos com obesidade ou osteopenia",
-      resumo: "Ensaio clínico randomizado, duplo-cego, multicêntrico, controlado por placebo, com 286 mulheres de 1 a 6 anos após a menopausa testou o alimento médico simbiótico SBD111 (duas vezes ao dia por 12 meses, com vitamina D para todas as participantes): no desfecho primário — variação da densidade mineral óssea da coluna lombar em 12 meses — não houve diferença significativa entre SBD111 e placebo; em análises de subgrupo pré-especificadas, o SBD111 associou-se a menor perda óssea do quadril em mulheres com IMC ≥30 kg/m² e a menor perda do colo do fêmur em mulheres com osteopenia.",
-      mudou: "Mostra, de forma honesta, que um simbiótico específico comercializado para saúde óssea não sustenta a promessa geral de proteger a coluna lombar na média das mulheres na pós-menopausa — o sinal positivo aparece apenas em subgrupos pré-especificados (obesidade ou osteopenia), o que deve ser lido como hipótese a confirmar, não como benefício estabelecido para todas as pacientes.",
-      aplicar: "Não recomende o SBD111 (ou simbióticos semelhantes) como estratégia geral e isolada para prevenir perda óssea em todas as pacientes na pós-menopausa — se a paciente já usa ou considera usar o produto, explique que o resultado principal do estudo foi negativo, que o sinal positivo existe apenas em subgrupos específicos (obesidade ou osteopenia) e que o estudo foi financiado pela empresa que vende o produto, o que pede cautela adicional na interpretação.",
+      data: "06 mai 2026",
+      title: "ECR RENEW: cálcio obtido do permeado do soro do leite preserva a densidade óssea do colo do fêmur em mulheres na pós-menopausa melhor que placebo, mas o estudo não mede redução de fraturas",
+      resumo: "Ensaio clínico randomizado, duplo-cego, multicêntrico, de 4 braços, com 417 mulheres saudáveis na pós-menopausa (316 completaram os 12 meses) comparou placebo, carbonato de cálcio, cálcio obtido do permeado do soro do leite (subproduto da produção de queijo/whey) e cálcio-permeado associado a inulina, todas com reposição adequada de vitamina D: as participantes do grupo cálcio-permeado tiveram densidade mineral óssea do colo do fêmur significativamente maior ao final de 12 meses do que as do grupo placebo; associar inulina não trouxe benefício adicional.",
+      mudou: "Sugere que a fonte específica de cálcio pode importar para a saúde óssea na pós-menopausa — um subproduto da indústria de laticínios (permeado do soro do leite) mostrou-se superior ao placebo para densidade óssea do fêmur neste estudo — mas os próprios autores destacam que o ensaio não foi desenhado para medir redução de fraturas, então o benefício observado ainda é sobre um marcador substituto (densidade óssea), não sobre o desfecho clínico que mais importa para a paciente.",
+      aplicar: "Ao orientar pacientes na pós-menopausa sobre fontes de cálcio, pode-se citar este estudo como evidência inicial de que o cálcio obtido do permeado do soro do leite preserva a densidade óssea do colo do fêmur melhor que placebo — mas deixe claro que isso ainda não equivale a prevenção comprovada de fratura, e continue priorizando vitamina D adequada e exercício de resistência como base do cuidado ósseo.",
       evidencia: 4,
-      link: "https://doi.org/10.1007/s00198-025-07650-7",
+      link: "https://doi.org/10.1016/j.ajcnut.2026.101339",
       fonte: {
-        autores: "Autoria não detalhada nos resumos consultados — conferir no artigo original",
-        revista: "Osteoporosis International",
-        ano: "2025",
-        desenho: "Ensaio clínico randomizado, duplo-cego, multicêntrico, controlado por placebo",
-        amostra: "286 mulheres na pós-menopausa (1-6 anos após a menopausa); 221 (77%) completaram os 12 meses de acompanhamento",
-        doi: "10.1007/s00198-025-07650-7",
-        acesso: "Verificar acesso ao texto completo no site da revista (Springer); estudo patrocinado pela Solarea Bio, fabricante do SBD111; registro NCT05009875"
+        autores: "Tetens, Hitz e cols. (Universidade de Copenhague)",
+        revista: "The American Journal of Clinical Nutrition",
+        ano: "2026",
+        desenho: "Ensaio clínico randomizado, duplo-cego, multicêntrico, de 4 braços",
+        amostra: "417 mulheres saudáveis na pós-menopausa (idade média de 56 anos); 316 completaram os 12 meses de acompanhamento; registro NCT04836637, financiado pelo Innovation Fund Denmark, com o ingrediente de cálcio-permeado fornecido pela Arla Foods Ingredients",
+        doi: "10.1016/j.ajcnut.2026.101339",
+        acesso: "Verificar acesso ao texto completo no site da revista (Elsevier/AJCN)"
       },
       leitura: [
-        { h: "A pergunta do estudo", p: "Simbióticos (combinações de probióticos e prebióticos) vêm sendo testados como estratégia nutricional para reduzir a perda óssea acelerada que ocorre nos primeiros anos após a menopausa. Os autores testaram se o alimento médico simbiótico SBD111, tomado por 12 meses, reduz a perda de densidade mineral óssea em mulheres recentemente na pós-menopausa." },
-        { h: "Como o estudo foi feito", p: "O ensaio multicêntrico, duplo-cego, controlado por placebo, randomizou 286 mulheres saudáveis de 1 a 6 anos após a menopausa para tomar SBD111 ou placebo (maltodextrina) duas vezes ao dia por 12 meses; todas as participantes também receberam vitamina D. O desfecho primário foi a variação da densidade mineral óssea da coluna lombar em 12 meses, com análises de subgrupo pré-especificadas por IMC e por presença de osteopenia." },
-        { h: "O que foi encontrado", p: "No desfecho primário, não houve diferença estatisticamente significativa entre os grupos na variação da densidade óssea da coluna lombar. Nas análises de subgrupo pré-especificadas, porém, o SBD111 associou-se a menor perda de densidade óssea do quadril em mulheres com IMC ≥30 kg/m² e a menor perda do colo do fêmur em mulheres com osteopenia — os autores descrevem esses achados como exploratórios." },
-        { h: "O que isso não responde", p: "Como o resultado positivo veio de análises de subgrupo, e não do desfecho primário pré-definido, ele deve ser tratado como gerador de hipótese, não como benefício comprovado — seria necessário um novo ensaio desenhado especificamente para essas populações (obesidade ou osteopenia) para confirmar o efeito. O estudo também foi financiado pela empresa que fabrica o produto testado, o que é um conflito de interesse relevante." },
-        { h: "Na prática do consultório", p: "Não recomende o SBD111 como estratégia isolada e geral para proteger a saúde óssea de toda paciente na pós-menopausa. Se a paciente já usa ou pergunta sobre o produto, explique que o desfecho principal do estudo foi negativo, que o sinal positivo apareceu só em subgrupos específicos e que o financiamento do fabricante pede uma leitura cautelosa — priorize as estratégias com evidência mais consolidada (cálcio, vitamina D, exercício de resistência) como base do cuidado ósseo." }
+        { h: "A pergunta do estudo", p: "Nem toda fonte de cálcio tem necessariamente o mesmo efeito sobre a saúde óssea. O projeto RENEW testou se o cálcio obtido do permeado do soro do leite — um subproduto da produção de queijo e whey, rico em cálcio altamente biodisponível — preserva a densidade mineral óssea em mulheres na pós-menopausa melhor do que o carbonato de cálcio convencional ou o placebo, e se associar um prebiótico (inulina) traz benefício extra." },
+        { h: "Como o estudo foi feito", p: "O ensaio multicêntrico, duplo-cego, randomizou 417 mulheres saudáveis na pós-menopausa (idade média de 56 anos) para quatro braços por 12 meses: placebo (maltodextrina), carbonato de cálcio, cálcio-permeado ou cálcio-permeado associado a inulina — todas as participantes receberam reposição adequada de vitamina D. O desfecho avaliado foi a variação da densidade mineral óssea, incluindo no colo do fêmur; 316 mulheres completaram o acompanhamento de 12 meses." },
+        { h: "O que foi encontrado", p: "As mulheres que receberam cálcio-permeado tiveram densidade mineral óssea do colo do fêmur significativamente maior ao final de 12 meses do que as do grupo placebo. Associar inulina ao cálcio-permeado não trouxe benefício adicional em relação ao cálcio-permeado isolado." },
+        { h: "O que isso não responde", p: "O estudo foi desenhado para medir densidade óssea, um marcador substituto, e os próprios autores afirmam que o ensaio não estabelece se essa diferença de densidade se traduz em menor risco de fratura. O ingrediente testado (Capolac MM-0525 BG) foi fornecido pela Arla Foods Ingredients, fabricante do produto, o que é relevante na leitura do resultado, ainda que o financiamento principal do ensaio tenha vindo do Innovation Fund Denmark." },
+        { h: "Na prática do consultório", p: "Pode-se citar este estudo como evidência inicial de que a fonte de cálcio pode importar para a saúde óssea na pós-menopausa, com o cálcio-permeado preservando melhor a densidade do colo do fêmur do que placebo — mas comunique à paciente que isso ainda não é prevenção comprovada de fratura, e mantenha vitamina D adequada e exercício de resistência como pilares já consolidados do cuidado ósseo." }
       ]
     },
 
     /* ------------------------------------------------------------------ */
     {
-      id: "periodizacao-carboidrato-economia-corrida-ecr",
+      id: "suplementos-proteina-desempenho-recuperacao-meta-analise-bayesiana",
       categoria: "Esportiva",
-      areas: ["Esportiva"],
-      data: "15 jan 2026",
-      title: "ECR de 8 semanas: periodizar o consumo de carboidrato melhora a economia de corrida no limiar de lactato em homens recreacionalmente ativos, mas não muda o desempenho geral",
-      resumo: "Ensaio clínico randomizado de 8 semanas comparou a periodização de carboidrato (alternando fases de baixa e alta disponibilidade) com dietas contínuas de baixo carboidrato/alta gordura e de alto carboidrato, em homens recreacionalmente ativos em treinamento de corrida: a economia de corrida no limiar de lactato melhorou apenas no grupo de periodização (p<0,05), e a reintrodução de carboidrato restaurou o padrão de utilização de substrato observado no início do estudo, indicando que a flexibilidade metabólica é reversível; não houve diferença entre os grupos no desempenho geral, que melhorou com o tempo em todos eles.",
-      mudou: "Sugere que periodizar o carboidrato — e não apenas restringi-lo ou mantê-lo alto o tempo todo — pode trazer um benefício metabólico específico e mensurável (a economia de corrida no limiar de lactato), mesmo sem se traduzir, neste estudo, em ganho de desempenho geral; os próprios autores pedem avaliações de desempenho mais sensíveis em estudos futuros antes de recomendações práticas mais firmes.",
-      aplicar: "Para corredores recreacionais que já têm uma base de treino estruturada, considerar a periodização de carboidrato (fases de baixa disponibilidade alternadas com fases de alta disponibilidade, ajustadas à carga de treino) pode ser uma estratégia razoável para melhorar a economia de corrida — mas comunique que, neste estudo, isso não se traduziu em ganho claro de desempenho, tratando-a como ajuste metabólico fino, não como substituto de uma estratégia nutricional básica bem ajustada ao treino.",
-      evidencia: 3,
-      link: "https://doi.org/10.3389/fnut.2025.1750042",
+      areas: ["Esportiva", "Suplementação"],
+      data: "23 dez 2025",
+      title: "Meta-análise bayesiana de 75 ECRs: o benefício de suplementos de proteína no desempenho esportivo e na recuperação aparece sobretudo em estudos que não controlaram a ingestão calórica total",
+      resumo: "Meta-análise bayesiana multinível reuniu 75 ensaios clínicos randomizados (1.206 atletas) sobre suplementação de proteína e desempenho/recuperação: proteína pura superou carboidrato na ressíntese de glicogênio pós-exercício (diferença padronizada de médias 0,83; IC95% 0,21-1,46) e combinações de proteína com carboidrato superaram placebo em desempenho de resistência (0,57; IC95% 0,2-0,93); porém, todos os efeitos estatisticamente significativos vieram de ensaios em que a ingestão calórica total não foi equiparada entre os grupos, levando os autores a concluir que o efeito geral da proteína suplementar 'parece limitado' e que cerca de 2g/kg/dia de proteína total (dieta mais suplemento) parece ser o patamar mais eficaz.",
+      mudou: "Questiona se parte do benefício atribuído historicamente à suplementação proteica para desempenho e recuperação não seria, na verdade, efeito de uma ingestão calórica total maior nesses estudos — e não da proteína em si — já que nenhum achado positivo robusto veio de comparações com calorias equiparadas entre os grupos.",
+      aplicar: "Ao orientar atletas sobre suplementação proteica para desempenho ou recuperação, avalie primeiro a ingestão calórica total antes de atribuir todo o ganho esperado à proteína isolada — o alvo prático mais sustentado pela evidência continua sendo atingir cerca de 2g/kg/dia de proteína total (dieta mais suplemento), e não simplesmente adicionar suplemento sobre uma dieta já adequada em calorias e proteína.",
+      evidencia: 4,
+      link: "https://doi.org/10.1080/15502783.2025.2605338",
       fonte: {
-        autores: "Kripp, Feichter e König",
-        revista: "Frontiers in Nutrition",
-        ano: "2026",
-        desenho: "Ensaio clínico randomizado de 8 semanas, com 3 braços dietéticos",
-        amostra: "Homens recreacionalmente ativos em treinamento de corrida, avaliados no início (T0), em 4 semanas (T1) e em 8 semanas (T2)",
-        doi: "10.3389/fnut.2025.1750042",
-        acesso: "Acesso aberto (texto completo livre, Frontiers)"
+        autores: "Zhao, Zhang, Liang, Ng, Liu e Ning",
+        revista: "Journal of the International Society of Sports Nutrition",
+        ano: "2025 (publicado em 23 de dezembro; artigo nº 2605338)",
+        desenho: "Meta-análise bayesiana multinível de ensaios clínicos randomizados, registrada no PROSPERO (CRD42024608194)",
+        amostra: "75 ECRs, 1.206 atletas",
+        doi: "10.1080/15502783.2025.2605338",
+        acesso: "Acesso aberto (PMC12777903)"
       },
       leitura: [
-        { h: "A pergunta do estudo", p: "Dietas contínuas de baixo carboidrato/alta gordura podem melhorar a oxidação de gordura, mas às vezes às custas de desempenho em alta intensidade; dietas contínuas de alto carboidrato garantem substrato, mas sem o estímulo adaptativo de treinar com baixa disponibilidade. Os autores testaram se alternar fases de baixa e alta disponibilidade de carboidrato (periodização) traz vantagens metabólicas e de desempenho em relação às duas estratégias contínuas." },
-        { h: "Como o estudo foi feito", p: "O ensaio randomizado de 8 semanas distribuiu homens recreacionalmente ativos em treinamento de corrida em três grupos: periodização de carboidrato, dieta contínua de baixo carboidrato/alta gordura e dieta contínua de alto carboidrato. Economia de corrida, flexibilidade metabólica (uso de substrato) e desempenho foram avaliados no início, em 4 semanas e em 8 semanas." },
-        { h: "O que foi encontrado", p: "A economia de corrida no limiar de lactato melhorou de forma significativa apenas no grupo de periodização (p<0,05). A reintrodução de carboidrato nesse grupo restaurou o padrão de utilização de substrato observado no início do estudo, mostrando que a flexibilidade metabólica induzida é reversível. O desempenho geral melhorou ao longo do tempo nos três grupos, sem diferença significativa entre eles." },
-        { h: "O que isso não responde", p: "O estudo não usou um teste de desempenho mais sensível ou específico para detectar diferenças pequenas entre os grupos, e os próprios autores apontam essa limitação. A amostra é de homens recreacionalmente ativos, o que limita a extrapolação para atletas de elite ou para mulheres, e o estudo não avaliou desfechos de longo prazo além das 8 semanas." },
-        { h: "Na prática do consultório", p: "Para corredores recreacionais com base de treino já estruturada, a periodização de carboidrato pode ser considerada como estratégia para melhorar a economia de corrida, mas comunique que o ganho de desempenho geral não foi demonstrado neste estudo — trate-a como um ajuste metabólico fino, a ser somado a uma estratégia nutricional básica já bem ajustada ao volume e à intensidade do treino, não como substituto dela." }
+        { h: "A pergunta do estudo", p: "A suplementação de proteína é amplamente recomendada para melhorar desempenho esportivo e acelerar a recuperação pós-exercício, mas estudos individuais variam muito em qualidade e em controle de variáveis importantes, como a ingestão calórica total dos participantes. Os autores reuniram os ensaios randomizados disponíveis para estimar, com um modelo estatístico mais robusto (bayesiano multinível), o real tamanho desse efeito." },
+        { h: "Como o estudo foi feito", p: "A meta-análise incluiu 75 ensaios clínicos randomizados, somando 1.206 atletas, comparando suplementação de proteína (pura ou combinada com carboidrato) contra placebo ou carboidrato isolado, em desfechos de desempenho (resistência, força) e de recuperação (ressíntese de glicogênio, marcadores de dano muscular). Os autores também classificaram os estudos conforme a ingestão calórica total ter sido ou não equiparada entre os grupos." },
+        { h: "O que foi encontrado", p: "Proteína pura superou carboidrato isolado na ressíntese de glicogênio pós-exercício (SMD 0,83; IC95% 0,21-1,46), e combinações de proteína com carboidrato superaram placebo em desempenho de resistência (SMD 0,57; IC95% 0,2-0,93). Entretanto, todos os efeitos estatisticamente significativos vieram de ensaios sem controle da ingestão calórica total entre os grupos — nos estudos com calorias equiparadas, o efeito da proteína não se confirmou com a mesma força." },
+        { h: "O que isso não responde", p: "Como nenhum dos achados positivos veio de um desenho com calorias rigorosamente equiparadas, não é possível separar, com este corpo de evidência, o efeito específico da proteína do efeito de uma ingestão calórica total maior. A amostra de estudos também é heterogênea em protocolos de treino, tipo de atleta e dose de suplemento." },
+        { h: "Na prática do consultório", p: "Ao orientar atletas sobre suplementação proteica, avalie primeiro se a ingestão calórica total e proteica diária já está adequada (cerca de 2g/kg/dia de proteína total) antes de prometer ganhos adicionais de desempenho ou recuperação só pela adição de suplemento — o suplemento pode ajudar a atingir essa meta diária, mas a evidência não sustenta que ele, por si só, acima de uma dieta já adequada, traga benefício extra consistente." }
       ]
     },
 
     /* ------------------------------------------------------------------ */
     {
-      id: "dieta-ultraprocessada-resposta-cerebral-recompensa-ecr",
-      categoria: "Comportamental",
-      areas: ["Comportamental", "Obesidade"],
-      data: "18 nov 2026",
-      title: "ECR cruzado com ressonância magnética: 2 semanas de dieta ultraprocessada reduzem a resposta cerebral a um alimento recompensador em adultos de 18-21 anos, mas não em adultos de 22-25 anos",
-      resumo: "Ensaio clínico randomizado cruzado fez adultos jovens completarem duas dietas controladas de 14 dias cada (uma rica em alimentos ultraprocessados, outra livre deles), com ressonância magnética funcional antes e depois de cada dieta enquanto recebiam um milkshake ou uma solução sem sabor: nos participantes de 18-21 anos, a dieta ultraprocessada associou-se a menor resposta do córtex orbitofrontal ao milkshake (sinal de recompensa alimentar reduzido) em comparação com a dieta livre de ultraprocessados; nos participantes de 22-25 anos não houve mudança significativa entre as duas dietas.",
-      mudou: "Acrescenta evidência experimental (não apenas observacional) de que uma dieta rica em ultraprocessados pode alterar, em poucas semanas, circuitos cerebrais de recompensa relacionados à comida, e sugere que adultos mais jovens (18-21 anos) podem ser mais sensíveis a essa mudança do que adultos um pouco mais velhos (22-25 anos) — mas o próprio grupo de pesquisa classifica o achado por faixa etária como exploratório, obtido em amostra pequena.",
-      aplicar: "Ao discutir consumo de ultraprocessados com pacientes jovens adultos, pode-se citar este estudo como evidência inicial de que a exposição a dietas ricas em ultraprocessados pode alterar circuitos cerebrais de recompensa relacionados à comida em poucas semanas — mas deixe claro que a amostra é pequena, o achado por faixa etária é exploratório, e o estudo não avaliou se essa mudança persiste além das 2 semanas de intervenção.",
-      evidencia: 3,
-      link: "https://doi.org/10.1002/oby.70341",
-      fonte: {
-        autores: "Leslie, DiFeliceantonio e cols. (Virginia Tech)",
-        revista: "Obesity",
-        ano: "2026",
-        desenho: "Ensaio clínico randomizado cruzado, com ressonância magnética funcional",
-        amostra: "Adultos de 18 a 25 anos; cada participante completou as duas dietas controladas de 14 dias, em ordem randomizada",
-        doi: "10.1002/oby.70341",
-        acesso: "Verificar acesso ao texto completo no site da revista (Wiley)"
-      },
-      leitura: [
-        { h: "A pergunta do estudo", p: "Estudos observacionais já associam o consumo de ultraprocessados a maior busca por recompensa alimentar, mas faltavam ensaios randomizados testando diretamente, com imagem cerebral, se uma dieta rica em ultraprocessados altera a resposta do cérebro a um alimento recompensador em um período curto e controlado." },
-        { h: "Como o estudo foi feito", p: "Adultos de 18 a 25 anos completaram, em ordem randomizada, duas dietas controladas de 14 dias cada: uma rica em alimentos ultraprocessados e outra livre deles. Antes e depois de cada dieta, os participantes passaram por ressonância magnética funcional enquanto recebiam, por um sistema de entrega, um milkshake ou uma solução sem sabor, permitindo medir a resposta de regiões cerebrais ligadas à recompensa, como o córtex orbitofrontal." },
-        { h: "O que foi encontrado", p: "Nos participantes de 18 a 21 anos, a dieta rica em ultraprocessados associou-se a uma resposta reduzida do córtex orbitofrontal ao milkshake, em comparação com a dieta livre de ultraprocessados. Nos participantes de 22 a 25 anos, não houve mudança significativa entre as duas dietas. Os autores descrevem a diferença por faixa etária como um achado exploratório." },
-        { h: "O que isso não responde", p: "A amostra é pequena e a comparação por faixa etária não era o desfecho primário planejado, o que exige cautela na interpretação. A intervenção durou apenas 2 semanas, então não se sabe se a mudança na resposta cerebral persiste, se reflete algo benéfico ou prejudicial a longo prazo, nem se ela se traduz em mudança real de comportamento alimentar fora do ambiente controlado do estudo." },
-        { h: "Na prática do consultório", p: "Pode-se usar este estudo como evidência inicial, ainda preliminar, de que dietas ricas em ultraprocessados podem alterar circuitos cerebrais de recompensa relacionados à comida em poucas semanas, especialmente em adultos mais jovens — mas evite extrapolar o achado como definitivo; ele não mostra, por si só, que isso leva a mais ganho de peso ou a compulsão alimentar no mundo real." }
-      ]
-    },
-
-    /* ------------------------------------------------------------------ */
-    {
-      id: "probiotico-suplemento-vs-fibra-alimentar-nhanes",
-      categoria: "Microbiota",
-      areas: ["Microbiota", "Comportamental"],
-      data: "07 set 2026",
-      title: "Análise de 14 anos do NHANES: uso de suplementos probióticos cresceu até 786% entre crianças e adolescentes nos EUA, mas o consumo de fibra e de alimentos ricos em micróbios não acompanhou esse crescimento",
-      resumo: "Estudo transversal com dados de 7 ciclos do NHANES (2009-2023) encontrou que o uso de suplementos probióticos aumentou 287% entre adultos americanos e até 786% entre menores de 20 anos no período, enquanto a ingestão de fibra alimentar não aumentou de forma relevante (com leve queda em alguns subgrupos) e o consumo de alimentos ricos em micróbios (como iogurte e alimentos fermentados) cresceu apenas de forma mínima; usuários de probióticos, em média, já consumiam mais fibra e tinham melhor qualidade de dieta microbiana do que não usuários.",
-      mudou: "Mostra uma mudança comportamental relevante para orientar pacientes: a população está recorrendo cada vez mais a suplementos probióticos, sem acompanhar isso de mudanças na alimentação que sustentam a própria microbiota (fibra e alimentos fermentados) — o desenho transversal não permite dizer se o probiótico está sendo usado no lugar da fibra ou apenas além dela, nem avalia desfechos clínicos de saúde intestinal.",
-      aplicar: "Ao atender pacientes que relatam uso de probióticos, pergunte ativamente sobre a ingestão de fibra e de alimentos fermentados — não assuma que o suplemento está compensando uma base alimentar pobre em fibra — e reforce que alimentos ricos em fibra continuam sendo a estratégia de primeira linha para sustentar a microbiota, com o probiótico (quando indicado) como complemento, não substituto.",
-      evidencia: 2,
-      link: "https://doi.org/10.1016/j.cgh.2026.08.029",
-      fonte: {
-        autores: "Newman, Lee, Singh e cols. (University of Michigan Medical School)",
-        revista: "Clinical Gastroenterology and Hepatology",
-        ano: "2026",
-        desenho: "Estudo transversal de tendências temporais, com dados representativos nacionais (NHANES)",
-        amostra: "7 ciclos do NHANES (2009-2023), adultos e crianças/adolescentes dos EUA",
-        doi: "10.1016/j.cgh.2026.08.029",
-        acesso: "Verificar acesso ao texto completo no site da revista"
-      },
-      leitura: [
-        { h: "A pergunta do estudo", p: "O uso de suplementos probióticos cresceu muito na última década, mas não se sabia se esse crescimento vinha acompanhado de mudanças na alimentação que, na teoria, sustentam uma microbiota saudável — como maior consumo de fibra e de alimentos fermentados. Os autores quiseram descrever essa tendência ao longo de 14 anos de dados nacionais dos EUA." },
-        { h: "Como o estudo foi feito", p: "Os pesquisadores analisaram dados de 7 ciclos do NHANES (National Health and Nutrition Examination Survey), de 2009 a 2023, comparando o uso relatado de suplementos probióticos com a ingestão de fibra alimentar e de alimentos ricos em micróbios (como iogurte e alimentos fermentados) em adultos e em crianças/adolescentes americanos." },
-        { h: "O que foi encontrado", p: "O uso de suplementos probióticos aumentou 287% entre adultos e até 786% entre menores de 20 anos no período estudado. A ingestão de fibra não acompanhou esse crescimento — manteve-se estável ou caiu levemente em alguns subgrupos — e o consumo de alimentos ricos em micróbios cresceu apenas de forma mínima. Usuários de probióticos, em média, já tinham dieta de melhor qualidade microbiana e consumiam cerca de 1,35 g mais fibra por 1.000 kcal do que não usuários." },
-        { h: "O que isso não responde", p: "Por ser um estudo transversal baseado em inquérito populacional, ele não avalia desfechos clínicos de saúde intestinal, nem prova que o probiótico está substituindo a fibra na prática — pode ser que pessoas com hábitos já mais saudáveis sejam também as que mais usam suplementos. O estudo também não mede composição real da microbiota, apenas hábitos relatados de consumo." },
-        { h: "Na prática do consultório", p: "Ao atender pacientes que já usam ou perguntam sobre probióticos, investigue ativamente a ingestão de fibra e de alimentos fermentados antes de assumir que o suplemento está suprindo essa base — reforce que fibra alimentar continua sendo a estratégia de primeira linha para sustentar a microbiota, posicionando o probiótico, quando houver indicação clínica específica, como complemento e não substituto da alimentação." }
-      ]
-    },
-
-    /* ------------------------------------------------------------------ */
-    {
-      id: "probioticos-cepa-especifica-sindrome-intestino-irritavel-revisao",
-      categoria: "Suplementação",
-      areas: ["Suplementação", "Clínica"],
-      data: "02 fev 2026",
-      title: "Revisão sistemática por cepa: só algumas cepas específicas de probiótico têm evidência consistente de benefício na síndrome do intestino irritável — outras, amplamente vendidas, não mostram efeito",
-      resumo: "Revisão sistemática com meta-análises específicas por cepa, incluindo apenas ensaios randomizados controlados por placebo com probióticos de cepa única, identificou evidência de eficácia para Bifidobacterium longum (antiga B. infantis) 35624, Lactobacillus rhamnosus GG, Lactiplantibacillus plantarum 299v, Saccharomyces cerevisiae CNCM I-3856 e Bacillus coagulans na síndrome do intestino irritável (SII); já Escherichia coli Nissle 1917, Lactobacillus gasseri BNR17 e Lactobacillus casei Shirota não mostraram eficácia nas cepas avaliadas.",
-      mudou: "Reforça que 'tomar um probiótico' genérico para SII não é uma recomendação precisa — o benefício parece depender da cepa específica usada no ensaio, e produtos amplamente comercializados com cepas sem evidência consistente continuam sendo vendidos para essa indicação sem suporte equivalente às cepas estudadas.",
-      aplicar: "Ao indicar probiótico para paciente com síndrome do intestino irritável, oriente a busca por produtos que informem claramente a cepa (não apenas o gênero/espécie) e prefira as cepas com evidência mais consistente nesta revisão (como B. longum 35624, L. rhamnosus GG, L. plantarum 299v, S. cerevisiae CNCM I-3856 ou B. coagulans) em vez de formulações multi-cepas genéricas sem essa informação.",
-      evidencia: 5,
-      link: "https://pubmed.ncbi.nlm.nih.gov/41682832/",
-      fonte: {
-        autores: "Autoria não detalhada nos resumos consultados — conferir no artigo original",
-        revista: "Journal of Clinical Medicine",
-        ano: "2026",
-        desenho: "Revisão sistemática com meta-análises por cepa, de ensaios clínicos randomizados controlados por placebo",
-        amostra: "Ensaios randomizados controlados por placebo com probióticos de cepa única em pacientes com SII; busca até dezembro de 2025; registro PROSPERO CRD420251047092",
-        doi: "10.3390/jcm15031152",
-        acesso: "Acesso aberto (MDPI); PMID 41682832"
-      },
-      leitura: [
-        { h: "A pergunta do estudo", p: "Revisões anteriores sobre probióticos e síndrome do intestino irritável (SII) costumam agrupar resultados de cepas muito diferentes, o que dificulta saber qual produto específico realmente funciona. Os autores quiseram isolar o efeito por cepa, incluindo só ensaios com probióticos de cepa única comparados a placebo, para identificar quais têm evidência reproduzível." },
-        { h: "Como o estudo foi feito", p: "A revisão sistemática buscou em PubMed, Scopus, CENTRAL e ClinicalTrials.gov, até dezembro de 2025, ensaios clínicos randomizados controlados por placebo que testaram probióticos de cepa única (não misturas) em pacientes com SII. Só cepas avaliadas em mais de um ensaio puderam ser incluídas nas meta-análises por cepa, seguindo registro prévio no PROSPERO." },
-        { h: "O que foi encontrado", p: "As meta-análises por cepa mostraram eficácia para Bifidobacterium longum (antiga B. infantis) 35624, Lactobacillus rhamnosus GG, Lactiplantibacillus plantarum 299v, Saccharomyces cerevisiae CNCM I-3856 e Bacillus coagulans. Por outro lado, Escherichia coli Nissle 1917, Lactobacillus gasseri BNR17 e Lactobacillus casei Shirota não mostraram eficácia nas cepas avaliadas pela revisão." },
-        { h: "O que isso não responde", p: "A exigência de mais de um ensaio por cepa exclui produtos testados em apenas um estudo, mesmo que promissores, e revisões anteriores já apontavam certeza de evidência baixa a muito baixa para vários desses desfechos em SII. A revisão também não cobre misturas multi-cepas, que são as formulações mais vendidas no mercado." },
-        { h: "Na prática do consultório", p: "Ao indicar um probiótico para paciente com SII, oriente a escolha de um produto que declare claramente a cepa específica (não apenas o gênero e a espécie) e, sempre que possível, priorize as cepas com evidência mais consistente nesta revisão — e deixe claro para o paciente que cepas diferentes do mesmo gênero não têm necessariamente o mesmo efeito." }
-      ]
-    },
-
-    /* ------------------------------------------------------------------ */
-    {
-      id: "suporte-estruturado-reganho-peso-pos-glp1-ecr-piloto",
-      categoria: "Obesidade",
-      areas: ["Obesidade", "Comportamental"],
-      data: "07 out 2026",
-      title: "ECR piloto: suporte alimentar estruturado (app comportamental ou refeições prontas) reduz o reganho de peso nos 4 meses após a suspensão do GLP-1",
-      resumo: "Ensaio clínico randomizado piloto com 39 adultos que haviam perdido peso usando agonistas de GLP-1 randomizou os participantes, no momento de suspender a medicação, para cuidado usual, um aplicativo digital de mudança de comportamento (Noom) ou refeições prontas nutricionalmente adequadas, por 4 meses: o grupo de cuidado usual reganhou em média 10,75% do peso corporal perdido, enquanto os dois grupos de intervenção tiveram reganho significativamente menor, com diferença ajustada de cerca de 5,8 pontos percentuais com o aplicativo e 6,3 pontos percentuais com as refeições, em relação ao cuidado usual.",
-      mudou: "Fornece um primeiro sinal randomizado — ainda que piloto e pequeno — de que acompanhar a interrupção do GLP-1 com suporte estruturado, seja comportamental digital ou fornecimento de refeições adequadas, pode reduzir o reganho de peso que costuma ocorrer nos meses seguintes à suspensão da medicação, um problema cada vez mais comum na prática clínica.",
-      aplicar: "Ao atender pacientes que estão planejando ou já interromperam o uso de GLP-1, não deixe o acompanhamento nutricional cair nesse momento de transição — considere estruturar um plano de suporte mais intensivo (contato mais frequente, metas comportamentais claras, planejamento de refeições) nos primeiros meses após a suspensão, já que esse parece ser o período de maior risco de reganho.",
-      evidencia: 3,
-      link: "https://doi.org/10.1002/osp4.70194",
-      fonte: {
-        autores: "Hollis-Hansen, Vonderschmidt, Haskins, Kane, Almandoz e Lingvay",
-        revista: "Obesity Science & Practice",
-        ano: "2026",
-        desenho: "Ensaio clínico randomizado piloto, de 3 braços",
-        amostra: "39 adultos com perda de peso prévia induzida por GLP-1, acompanhados remotamente por 4 meses a partir da suspensão da medicação",
-        doi: "10.1002/osp4.70194",
-        acesso: "Acesso aberto (Wiley Open Access)"
-      },
-      leitura: [
-        { h: "A pergunta do estudo", p: "O reganho de peso após a suspensão de agonistas de GLP-1 é um problema cada vez mais relatado na prática clínica, mas havia pouca evidência randomizada sobre como atenuá-lo. Os autores testaram se oferecer suporte estruturado — um aplicativo comportamental ou refeições prontas nutricionalmente adequadas — reduz esse reganho em comparação com o cuidado usual." },
-        { h: "Como o estudo foi feito", p: "Trinta e nove adultos com perda de peso prévia induzida por GLP-1 foram randomizados, no momento da suspensão da medicação, para cuidado usual, um aplicativo digital de mudança de comportamento (Noom) ou refeições prontas nutricionalmente adequadas, e acompanhados remotamente por 4 meses. O desfecho principal foi a variação percentual do peso corporal." },
-        { h: "O que foi encontrado", p: "O grupo de cuidado usual reganhou, em média, 10,75% do peso corporal perdido em 4 meses. Os dois grupos de intervenção tiveram reganho significativamente menor após ajuste para peso basal e perda de peso prévia: a diferença em relação ao cuidado usual foi de cerca de 5,8 pontos percentuais com o aplicativo e 6,3 pontos percentuais com as refeições prontas." },
-        { h: "O que isso não responde", p: "A amostra é pequena (39 participantes) e o estudo é piloto, sem grupo placebo e com acompanhamento de apenas 4 meses — não se sabe se o efeito se mantém a longo prazo, nem se resultados semelhantes ocorreriam em populações mais diversas. Os próprios autores pedem estudos maiores, mais longos e com amostras mais diversas antes de qualquer recomendação definitiva." },
-        { h: "Na prática do consultório", p: "Ao atender pacientes que planejam ou já interromperam o uso de GLP-1, priorize manter ou intensificar o acompanhamento nutricional nesse momento de transição — considerando contato mais frequente, metas comportamentais claras e planejamento de refeições — já que os primeiros meses após a suspensão parecem ser o período de maior risco de reganho de peso." }
-      ]
-    },
-
-    /* ------------------------------------------------------------------ */
-    {
-      id: "preggnut-dieta-ovo-amendoim-gestacao-alergia-infantil-ecr",
+      id: "panda-dose-ferro-oral-gestacao-biomarcadores-ecr",
       categoria: "Materno Infantil",
       areas: ["Materno Infantil", "Saúde da Mulher"],
-      data: "17 set 2026",
-      title: "Ensaio PrEggNut: consumir mais ovo e amendoim na gestação e na amamentação não reduz (nem aumenta) o risco de alergia a esses alimentos no bebê",
-      resumo: "Ensaio clínico randomizado multicêntrico australiano (PrEggNut) randomizou 2.137 gestantes com alto risco familiar de alergia para uma dieta rica em ovo e amendoim (pelo menos 6 ovos e 60 amendoins por semana) ou uma dieta padrão (até 3 ovos e 30 amendoins por semana), mantida na gestação e na amamentação: a alergia a ovo ou amendoim mediada por IgE no primeiro ano de vida foi de 7,8% no grupo de alto consumo contra 8,4% no grupo padrão, sem diferença estatisticamente significativa (RR 0,93; IC95% 0,69-1,26; p=0,65).",
-      mudou: "Contraria a expectativa de que aumentar deliberadamente o consumo materno desses alérgenos durante a gestação e a amamentação preveniria a alergia infantil a eles — o resultado foi neutro, nem benéfico nem prejudicial, em uma população selecionada por alto risco familiar; os autores notam que a prevalência de alergia observada (cerca de 8%) foi menor que a esperada (16%), o que pode ter limitado a capacidade do estudo de detectar um efeito.",
-      aplicar: "Não oriente gestantes a aumentar deliberadamente o consumo de ovo e amendoim com o objetivo específico de prevenir alergia alimentar no bebê — este ensaio não mostra esse benefício; a estratégia com evidência mais consolidada continua sendo introduzir ovo e amendoim na alimentação do próprio bebê de forma precoce, no primeiro ano de vida, o que este estudo não contradiz.",
-      evidencia: 4,
-      link: "https://doi.org/10.1056/NEJMoa2605659",
+      data: "23 abr 2026",
+      title: "Ensaio PANDA: nenhum esquema de dose de ferro oral testado evita que a maioria das gestantes chegue ao fim da gestação com estoques de ferro depletados, mas a dose diária parece atender melhor à demanda",
+      resumo: "Ensaio clínico randomizado com 135 gestantes sem anemia comparou três esquemas de sulfato ferroso oral (200mg diário, em dias alternados, ou três vezes por semana), com coletas de sangue entre 9-13 e 26-30 semanas de gestação: apesar da suplementação, entre 69% e 72% das gestantes apresentavam ferritina abaixo de 30µg/L (indicando depleção dos estoques de ferro) no final da gestação, em todos os grupos; o receptor solúvel de transferrina (marcador de demanda de ferro nos tecidos) só não subiu no grupo de dose diária, sugerindo que essa frequência atende melhor à demanda de ferro da gestação.",
+      mudou: "Mostra que nenhum dos três esquemas testados de ferro oral — nem mesmo o diário — evita que a maioria das gestantes chegue ao fim da gestação com estoques de ferro depletados, o que reforça a necessidade de monitorar a ferritina ao longo do pré-natal mesmo em quem já suplementa; o sinal a favor da dose diária vem de um marcador bioquímico substituto (receptor solúvel de transferrina), não de um desfecho clínico como anemia materna ou desfechos neonatais.",
+      aplicar: "Ao prescrever ferro oral na gestação, prefira o esquema diário em vez de dias alternados ou 3x por semana quando a tolerância gastrointestinal permitir, e monitore a ferritina ao longo do pré-natal mesmo em gestantes que já suplementam — a suplementação padrão não garante, por si só, que os estoques de ferro permaneçam adequados até o fim da gestação.",
+      evidencia: 3,
+      link: "https://doi.org/10.1182/bloodadvances.2026019740",
       fonte: {
-        autores: "Palmer, Campbell, Nanan e cols.",
-        revista: "The New England Journal of Medicine",
-        ano: "2026 (395(11):1090-1099)",
-        desenho: "Ensaio clínico randomizado multicêntrico, simples-cego",
-        amostra: "2.137 gestantes em 4 cidades australianas, com pelo menos dois parentes de primeiro grau com doença alérgica diagnosticada; acompanhamento do bebê até 1 ano",
-        doi: "10.1056/NEJMoa2605659",
-        acesso: "Verificar acesso ao texto completo no site da revista (NEJM)"
+        autores: "Haynes, Armitage, Roy, Morovat, Drakesmith, Churchill, Stanworth e cols.",
+        revista: "Blood Advances",
+        ano: "2026 (volume 10, nº 13, p. 4573-4584)",
+        desenho: "Ensaio clínico randomizado, 3 braços de dosagem de ferro oral",
+        amostra: "135 gestantes sem anemia, com coletas de sangue entre 9-13 e 26-30 semanas de gestação; registro ISRCTN12911644",
+        doi: "10.1182/bloodadvances.2026019740",
+        acesso: "Verificar acesso ao texto completo no site da revista (American Society of Hematology)"
       },
       leitura: [
-        { h: "A pergunta do estudo", p: "Estudos anteriores sugeriram que o consumo materno de alérgenos alimentares comuns, como ovo e amendoim, durante a gestação e a amamentação, poderia influenciar o risco de alergia a esses alimentos no bebê. O ensaio PrEggNut testou diretamente, em gestantes com alto risco familiar de alergia, se aumentar deliberadamente esse consumo reduz a alergia infantil." },
-        { h: "Como o estudo foi feito", p: "O ensaio multicêntrico, simples-cego, randomizou 2.137 gestantes em 4 cidades australianas — elegíveis por terem pelo menos dois parentes de primeiro grau com doença alérgica diagnosticada — para uma dieta rica em ovo e amendoim (pelo menos 6 ovos e 60 amendoins por semana) ou uma dieta padrão (até 3 ovos e 30 amendoins por semana), mantida durante a gestação e a amamentação. O desfecho principal foi a alergia a ovo ou amendoim mediada por IgE no bebê ao 1 ano de idade." },
-        { h: "O que foi encontrado", p: "A alergia a ovo ou amendoim mediada por IgE ocorreu em 7,8% (83/1.066) dos bebês do grupo de alto consumo e em 8,4% (89/1.064) do grupo padrão, uma diferença sem significância estatística (RR 0,93; IC95% 0,69-1,26; p=0,65). Os perfis de segurança foram semelhantes entre os grupos." },
-        { h: "O que isso não responde", p: "A prevalência de alergia observada no estudo (cerca de 8%) foi bem menor do que a esperada no planejamento (16%), o que pode ter reduzido a capacidade do estudo de detectar uma diferença real entre os grupos, caso ela exista. A adesão às dietas assinaladas também foi apenas moderada nesta população, o que pode ter diluído o efeito de qualquer diferença real de consumo." },
-        { h: "Na prática do consultório", p: "Não oriente gestantes a aumentar deliberadamente o consumo de ovo e amendoim com o objetivo específico de prevenir alergia alimentar no bebê — este ensaio não sustenta esse benefício. Continue recomendando a introdução precoce de ovo e amendoim na alimentação do próprio bebê, no primeiro ano de vida, estratégia com evidência mais consolidada e que este estudo não contradiz." }
+        { h: "A pergunta do estudo", p: "A suplementação de ferro oral na gestação é padrão, mas a frequência ideal de dosagem ainda é debatida: doses diárias podem ter pior tolerância gastrointestinal, enquanto esquemas em dias alternados ou poucas vezes por semana poderiam, em teoria, ser absorvidos de forma mais eficiente por reduzirem o aumento reativo da hepcidina. O ensaio PANDA testou diretamente qual esquema melhor atende à demanda de ferro ao longo da gestação." },
+        { h: "Como o estudo foi feito", p: "Cento e trinta e cinco gestantes sem anemia foram randomizadas para 200mg de sulfato ferroso diário, em dias alternados, ou três vezes por semana. Foram coletadas amostras de sangue entre 9-13 semanas (basal) e 26-30 semanas de gestação, medindo hepcidina, ferritina, saturação de transferrina e receptor solúvel de transferrina (sTfR), um marcador de demanda tecidual de ferro." },
+        { h: "O que foi encontrado", p: "Hepcidina, ferritina e saturação de transferrina caíram em todos os três grupos ao longo da gestação, como esperado fisiologicamente. O sTfR aumentou nos grupos de dias alternados (p=0,003) e três vezes por semana (p<0,001), mas não no grupo de dose diária — sugerindo que a dose diária atendeu melhor à demanda de ferro. Ainda assim, entre 69% e 72% das gestantes de todos os grupos tinham ferritina abaixo de 30µg/L entre 26-30 semanas, indicando depleção de estoque de ferro apesar da suplementação." },
+        { h: "O que isso não responde", p: "O desfecho avaliado é bioquímico (biomarcadores de ferro), não um desfecho clínico como anemia materna diagnosticada, desfechos neonatais ou necessidade de ferro intravenoso — os próprios autores pedem confirmação em estudos maiores, com poder estatístico para desfechos clínicos. A amostra também é pequena (135 gestantes) para generalizar com confiança." },
+        { h: "Na prática do consultório", p: "Ao orientar a suplementação de ferro na gestação, prefira o esquema diário quando a paciente tolerar bem, já que os dados sugerem que ele atende melhor à demanda de ferro ao longo da gestação — mas continue monitorando a ferritina periodicamente no pré-natal, já que a maioria das gestantes, independentemente do esquema, ainda chegou ao final da gestação com estoques de ferro baixos neste estudo." }
       ]
     },
 
     /* ------------------------------------------------------------------ */
     {
-      id: "potassio-liberalizado-frutas-vegetais-dklib-ckd-ecr",
+      id: "ribupatide-gemini1-perda-peso-china-ecr-fase3",
+      categoria: "Obesidade",
+      areas: ["Obesidade"],
+      data: "15 nov 2026",
+      title: "ECR fase 3 (GEMINI-1): ribupatide semanal leva a perdas de peso de 10,7% a 17,7% em 48 semanas em adultos chineses com sobrepeso ou obesidade, com casos de câncer de tireoide a monitorar",
+      resumo: "Ensaio clínico randomizado, duplo-cego, controlado por placebo, em 55 centros da China, testou ribupatide (agonista duplo GLP-1/GIP) uma vez por semana em três doses (2mg, 4mg, 6mg) versus placebo em 567 adultos com sobrepeso ou obesidade: em 48 semanas, a perda de peso média foi de 10,7% (2mg), 16,4% (4mg) e 17,7% (6mg), contra 1,4% no placebo (diferenças ajustadas de 9,3 a 16,3 pontos percentuais vs. placebo; p<0,001 para todas as doses); houve 3 casos de câncer papilífero de tireoide no grupo ribupatide, avaliados pelos investigadores como provavelmente não relacionados ao medicamento.",
+      mudou: "Amplia as opções de agonistas GLP-1/GIP para perda de peso com um novo medicamento, de farmacêutica chinesa, com eficácia no mesmo patamar dos agonistas duplos já disponíveis — mas ainda sem comparação direta (head-to-head) com os medicamentos já em uso, e com um sinal de segurança (câncer de tireoide) que pede mais seguimento.",
+      aplicar: "Ao discutir novas opções medicamentosas para obesidade com a equipe médica ou com o paciente, pode-se mencionar o ribupatide como mais uma opção de agonista GLP-1/GIP em teste, com eficácia de perda de peso relevante — mas sem evidência ainda de que supere os agonistas já aprovados, e reforçando que histórico pessoal ou familiar de câncer de tireoide merece atenção especial na triagem, como já ocorre com outros agonistas dessa classe.",
+      evidencia: 4,
+      link: "https://doi.org/10.1001/jama.2026.24796",
+      fonte: {
+        autores: "Investigadores do ensaio GEMINI-1 (farmacêutica Hengrui) — conferir lista completa de autores no artigo original",
+        revista: "JAMA",
+        ano: "2026 (publicado online em 15 de novembro)",
+        desenho: "Ensaio clínico randomizado fase 3, multicêntrico, duplo-cego, controlado por placebo",
+        amostra: "567 adultos com sobrepeso ou obesidade, em 55 centros na China; 4 braços (placebo, 2mg, 4mg e 6mg de ribupatide semanal)",
+        doi: "10.1001/jama.2026.24796",
+        acesso: "Verificar acesso ao texto completo no site da revista (JAMA Network)"
+      },
+      leitura: [
+        { h: "A pergunta do estudo", p: "Os agonistas duplos de GLP-1/GIP mudaram o tratamento farmacológico da obesidade, mas a maioria dos dados vem de medicamentos já estabelecidos em populações ocidentais. O ensaio GEMINI-1 testou um novo agonista duplo, o ribupatide, especificamente em adultos chineses com sobrepeso ou obesidade, avaliando eficácia e segurança em 48 semanas." },
+        { h: "Como o estudo foi feito", p: "O ensaio multicêntrico, duplo-cego, controlado por placebo, randomizou 567 adultos com sobrepeso ou obesidade em 55 centros da China para receber ribupatide semanal em uma de três doses (2mg, 4mg ou 6mg) ou placebo, por 48 semanas, medindo a variação percentual do peso corporal como desfecho principal e monitorando eventos adversos." },
+        { h: "O que foi encontrado", p: "A perda de peso média em 48 semanas foi de 10,7% com 2mg, 16,4% com 4mg e 17,7% com 6mg de ribupatide, contra apenas 1,4% no grupo placebo — diferenças ajustadas de 9,3 a 16,3 pontos percentuais em relação ao placebo (p<0,001 para todas as doses). Três participantes do grupo ribupatide desenvolveram câncer papilífero de tireoide durante o estudo, evento avaliado pelos investigadores como provavelmente não relacionado ao medicamento." },
+        { h: "O que isso não responde", p: "O estudo não compara diretamente o ribupatide com agonistas GLP-1/GIP já aprovados (como a tirzepatida), então não se sabe se a eficácia ou a segurança são superiores, inferiores ou equivalentes. O sinal de câncer de tireoide, embora pequeno e avaliado como provavelmente não relacionado, pede seguimento mais longo e em amostras maiores para ser descartado com confiança." },
+        { h: "Na prática do consultório", p: "Ao atender pacientes que perguntam sobre novas opções medicamentosas para obesidade, pode-se mencionar o ribupatide como mais um agonista GLP-1/GIP em desenvolvimento, com eficácia de perda de peso relevante — mas sem evidência de superioridade sobre opções já aprovadas, e reforçando, junto à equipe médica, a importância de investigar histórico pessoal ou familiar de câncer de tireoide antes do uso de qualquer agonista dessa classe." }
+      ]
+    },
+
+    /* ------------------------------------------------------------------ */
+    {
+      id: "fibra-alimentar-resposta-individualizada-microbiota-ecr",
+      categoria: "Microbiota",
+      areas: ["Microbiota", "Obesidade"],
+      data: "01 dez 2026",
+      title: "ECR de 6 semanas: benefícios da fibra alimentar na saciedade e na barreira intestinal aparecem mesmo com fibra que a microbiota não consegue fermentar, e a resposta cardiometabólica varia por indivíduo",
+      resumo: "Ensaio clínico randomizado de 6 semanas comparou três suplementos de fibra em adultos com excesso de peso: goma acácia e amido resistente tipo 4 (ambos fermentáveis pela microbiota) e celulose microcristalina (não fermentável). Os três suplementos melhoraram um marcador de função de barreira intestinal e aumentaram a saciedade — inclusive a celulose microcristalina, que não fermenta e não alterou a composição da microbiota nem elevou ácidos graxos de cadeia curta; nenhum dos três melhorou marcadores de risco cardiometabólico na média do grupo, mas modelos preditivos associaram respostas individuais de pressão arterial e proteína C-reativa a vias microbianas e perfis de ácidos biliares fecais específicos de cada pessoa.",
+      mudou: "Desafia a suposição de que o benefício da fibra alimentar depende sempre da fermentação pela microbiota — alguns efeitos (saciedade, função de barreira intestinal) apareceram mesmo com uma fibra não fermentável — e reforça que a resposta cardiometabólica à fibra é altamente individual, associada ao perfil microbiano e de ácidos biliares de cada pessoa, e não a um efeito médio de grupo.",
+      aplicar: "Ao recomendar fibra suplementar, não prometa benefício cardiometabólico uniforme (queda de pressão arterial ou de marcadores inflamatórios) só porque o paciente passou a consumi-la — explique que essa resposta varia de pessoa para pessoa, e que ganhos de saciedade e de função intestinal podem ocorrer independentemente de a fibra ser ou não fermentável pela microbiota.",
+      evidencia: 3,
+      link: "https://doi.org/10.1016/j.chom.2026.11.007",
+      fonte: {
+        autores: "Walter e cols. (University of Alberta)",
+        revista: "Cell Host & Microbe",
+        ano: "2026",
+        desenho: "Ensaio clínico randomizado, unicêntrico, de braços paralelos, simples-cego",
+        amostra: "Adultos de 19-50 anos com IMC 25-35 kg/m², 3 braços (goma acácia, amido resistente tipo 4, celulose microcristalina), 6 semanas; registro NCT02322112; versão preliminar publicada no medRxiv em novembro de 2025",
+        doi: "10.1016/j.chom.2026.11.007",
+        acesso: "Verificar acesso ao texto completo no site da revista (Cell Press); data exata de publicação a confirmar — cobertura de imprensa a partir de 1º de dezembro de 2026"
+      },
+      leitura: [
+        { h: "A pergunta do estudo", p: "A visão tradicional é que o benefício da fibra alimentar depende da fermentação pela microbiota intestinal, que produz ácidos graxos de cadeia curta. Os autores testaram essa suposição diretamente, comparando duas fibras fermentáveis com uma fibra não fermentável, e investigaram por que pessoas diferentes respondem de forma tão variável à suplementação de fibra." },
+        { h: "Como o estudo foi feito", p: "O ensaio randomizado, de 6 semanas, unicêntrico e simples-cego, testou três suplementos de fibra em adultos de 19 a 50 anos com IMC entre 25 e 35 kg/m²: goma acácia e amido resistente tipo 4 (fermentáveis) e celulose microcristalina (não fermentável, usada como controle). Os pesquisadores mediram marcadores de função de barreira intestinal, saciedade, composição da microbiota, ácidos graxos de cadeia curta e marcadores de risco cardiometabólico, além de usar modelos de aprendizado de máquina para prever respostas individuais a partir de vias microbianas e ácidos biliares fecais." },
+        { h: "O que foi encontrado", p: "Os três suplementos de fibra melhoraram um marcador de função de barreira intestinal e aumentaram a saciedade — inclusive a celulose microcristalina, que não alterou a composição da microbiota nem elevou ácidos graxos de cadeia curta. Nenhum dos três melhorou marcadores de risco cardiometabólico na média do grupo, mas os modelos preditivos associaram respostas individuais de pressão arterial (com goma acácia) e de proteína C-reativa (com amido resistente) a vias microbianas e perfis de ácidos biliares fecais específicos de cada participante." },
+        { h: "O que isso não responde", p: "Os próprios autores destacam que os mecanismos exatos e a relação causal por trás das respostas individuais preditas ainda precisam ser estabelecidos, e que os modelos preditivos precisam ser validados em outras populações e em ensaios clínicos desenhados especificamente para isso. O estudo também não encontrou benefício cardiometabólico médio de grupo para nenhuma das fibras testadas." },
+        { h: "Na prática do consultório", p: "Ao orientar o uso de fibra suplementar, explique ao paciente que benefícios de saciedade e de função intestinal podem ocorrer mesmo com fibras pouco fermentáveis, mas evite prometer melhora uniforme em marcadores cardiometabólicos (pressão arterial, inflamação) — a resposta parece depender do perfil individual de microbiota e de ácidos biliares de cada pessoa, não de um efeito médio esperado para todos." }
+      ]
+    },
+
+    /* ------------------------------------------------------------------ */
+    {
+      id: "creatina-umbrella-review-saude-desempenho",
+      categoria: "Suplementação",
+      areas: ["Suplementação", "Esportiva"],
+      data: "13 nov 2026",
+      title: "Revisão guarda-chuva de 45 revisões sistemáticas: creatina tem benefício consistente para força, potência e massa magra, mas a qualidade metodológica da maioria das revisões é baixa",
+      resumo: "Revisão guarda-chuva (umbrella review) reuniu 45 revisões sistemáticas e meta-análises sobre suplementação de creatina publicadas nos últimos 20 anos, avaliando desfechos de saúde e desempenho: há benefício consistente e repetido entre revisões para força, potência muscular e massa magra; a evidência para benefício cognitivo é mais fraca e menos consistente. Na avaliação de qualidade metodológica das revisões incluídas (AMSTAR-2), nenhuma das 45 teve confiança alta (3 moderada, 21 baixa, 21 criticamente baixa) — e, como muitas revisões reciclam os mesmos estudos primários, a concordância entre elas não equivale a confirmação totalmente independente.",
+      mudou: "Reforça, de forma ampla, o consenso já existente sobre creatina para ganho de força e massa magra, mas expõe algo que costuma passar despercebido: a maioria das revisões sistemáticas sobre creatina tem qualidade metodológica baixa a criticamente baixa, o que pede mais cautela ao citar 'múltiplas revisões concordam' como argumento de autoridade, já que essas revisões frequentemente analisam os mesmos ensaios originais.",
+      aplicar: "Pode-se continuar recomendando creatina para pacientes com objetivo de ganho de força ou massa magra, com confiança razoável nesse desfecho específico — mas evite prometer benefícios cognitivos com a mesma confiança, e, ao embasar a recomendação em 'várias revisões sistemáticas', lembre que isso não substitui a necessidade de ensaios clínicos originais de boa qualidade sobre a pergunta específica do paciente.",
+      evidencia: 4,
+      link: "https://doi.org/10.3390/nu18223776",
+      fonte: {
+        autores: "Autoria não detalhada nos resumos consultados — conferir no artigo original",
+        revista: "Nutrients",
+        ano: "2026 (18(22), artigo 3776; publicado em 13 de novembro)",
+        desenho: "Revisão guarda-chuva (umbrella review) de revisões sistemáticas e meta-análises, seguindo o checklist PRIOR, registrada no PROSPERO (CRD420261501087)",
+        amostra: "45 revisões sistemáticas/meta-análises sobre creatina, publicadas nos últimos 20 anos",
+        doi: "10.3390/nu18223776",
+        acesso: "Acesso aberto (MDPI)"
+      },
+      leitura: [
+        { h: "A pergunta do estudo", p: "A creatina é um dos suplementos mais estudados em nutrição esportiva, mas existem dezenas de revisões sistemáticas e meta-análises sobre o tema, cobrindo desfechos diferentes (força, massa magra, cognição, saúde óssea) com qualidade metodológica variável. Os autores quiseram sintetizar essas revisões — uma 'revisão de revisões' — para mapear onde a evidência é mais e menos sólida, e avaliar a qualidade das próprias revisões." },
+        { h: "Como o estudo foi feito", p: "A revisão guarda-chuva buscou em PubMed, Scopus e Web of Science revisões sistemáticas e meta-análises sobre suplementação de creatina publicadas nos últimos 20 anos, seguindo o checklist PRIOR e com registro prévio no PROSPERO. Cada uma das 45 revisões incluídas foi avaliada quanto à qualidade metodológica usando a ferramenta AMSTAR-2." },
+        { h: "O que foi encontrado", p: "Há benefício consistente e repetido entre as revisões para força, potência muscular e massa magra. A evidência para benefício cognitivo é mais fraca e inconsistente entre as revisões. Na avaliação AMSTAR-2, nenhuma das 45 revisões teve confiança alta: 3 tiveram confiança moderada, 21 baixa e 21 criticamente baixa. A segurança renal também foi descrita como tendo evidência limitada, com aumento de creatinina sérica sem mudança clara na taxa de filtração glomerular medida." },
+        { h: "O que isso não responde", p: "Como muitas das 45 revisões analisam, em grande parte, os mesmos ensaios clínicos originais, a concordância entre elas não equivale a múltiplas confirmações independentes do efeito — é mais uma repetição da mesma evidência de base sob ângulos diferentes. A revisão guarda-chuva também não gera dados novos: ela depende inteiramente da qualidade das revisões e dos estudos primários que resume." },
+        { h: "Na prática do consultório", p: "Pode-se continuar recomendando creatina a pacientes com objetivo de ganho de força ou massa magra, com confiança razoável nesse desfecho específico. Para benefícios cognitivos, seja mais cauteloso na comunicação, já que a evidência é mais fraca e inconsistente — e, de modo geral, lembre que 'várias revisões sistemáticas concordam' não é o mesmo que várias fontes de evidência independentes, quando elas reciclam os mesmos estudos primários." }
+      ]
+    },
+
+    /* ------------------------------------------------------------------ */
+    {
+      id: "intervencoes-digitais-comportamento-alimentar-revisao-sistematica",
+      categoria: "Comportamental",
+      areas: ["Comportamental", "Obesidade"],
+      data: "28 out 2026",
+      title: "Revisão sistemática com meta-análise: intervenções digitais de saúde reduzem a alimentação emocional em adultos com sobrepeso ou obesidade, mas a evidência para compulsão alimentar e restrição cognitiva ainda é muito incerta",
+      resumo: "Revisão sistemática com meta-análise de 15 ensaios clínicos randomizados (1.518 participantes) avaliou o efeito de intervenções digitais de saúde (aplicativos, programas online) sobre traços do comportamento alimentar em adultos com sobrepeso ou obesidade, comparando com controle mínimo/inativo ou cuidado usual: houve redução pequena na alimentação emocional, com certeza de evidência moderada, e redução na alimentação descontrolada; já o efeito sobre compulsão alimentar e restrição cognitiva foi classificado como de certeza muito baixa, por inconsistência entre os estudos.",
+      mudou: "Dá algum suporte — ainda que com certeza de evidência moderada a baixa — ao uso de intervenções digitais estruturadas como ferramenta para reduzir a alimentação emocional, mas deixa claro que a evidência para o desfecho que mais preocupa clinicamente, a compulsão alimentar, continua muito incerta e inconsistente entre os estudos disponíveis.",
+      aplicar: "Pode-se sugerir aplicativos ou programas digitais estruturados de mudança de comportamento como complemento do acompanhamento nutricional em pacientes com alimentação emocional significativa — mas não apresente essas ferramentas como solução para compulsão alimentar, onde a evidência ainda é muito incerta, e continue priorizando o acompanhamento profissional direto nesses casos.",
+      evidencia: 3,
+      link: "https://doi.org/10.2196/101112",
+      fonte: {
+        autores: "He, Feng e cols. (Zhejiang University)",
+        revista: "JMIR mHealth and uHealth",
+        ano: "2026 (volume 14, artigo e101112; aceite registrado em 28 de outubro)",
+        desenho: "Revisão sistemática com meta-análise de ensaios clínicos randomizados",
+        amostra: "15 ECRs, 1.518 adultos com sobrepeso ou obesidade",
+        doi: "10.2196/101112",
+        acesso: "Acesso aberto (JMIR); data exata de publicação final da versão definitiva a confirmar"
+      },
+      leitura: [
+        { h: "A pergunta do estudo", p: "Aplicativos e programas digitais de mudança de comportamento são cada vez mais usados no manejo do peso, mas não estava claro se eles realmente mudam traços específicos do comportamento alimentar — como alimentação emocional, alimentação descontrolada, compulsão alimentar e restrição cognitiva — em adultos com sobrepeso ou obesidade. Os autores reuniram os ensaios randomizados disponíveis para responder a essa pergunta." },
+        { h: "Como o estudo foi feito", p: "A revisão sistemática com meta-análise incluiu 15 ensaios clínicos randomizados, somando 1.518 adultos com sobrepeso ou obesidade, comparando intervenções digitais de saúde com controle mínimo, inativo ou cuidado usual. Os desfechos foram medidos por instrumentos validados de comportamento alimentar, e a certeza da evidência para cada desfecho foi avaliada pelo sistema GRADE." },
+        { h: "O que foi encontrado", p: "Houve redução pequena, com certeza de evidência moderada, na alimentação emocional, e redução na alimentação descontrolada. Já os efeitos sobre compulsão alimentar e restrição cognitiva foram classificados como de certeza muito baixa, por inconsistência importante entre os estudos incluídos." },
+        { h: "O que isso não responde", p: "A certeza de evidência baixa a muito baixa para a maioria dos desfechos significa que novos estudos, maiores e mais rigorosos, podem mudar essas estimativas de forma relevante — os próprios autores pedem ensaios com desfechos padronizados e seguimento mais longo. A revisão também não permite saber quais componentes específicos das intervenções digitais (lembretes, monitoramento, interação com profissional) seriam responsáveis pelo efeito observado." },
+        { h: "Na prática do consultório", p: "Pode-se sugerir aplicativos ou programas digitais estruturados como ferramenta complementar ao acompanhamento nutricional em pacientes com alimentação emocional relevante, com expectativa realista de benefício moderado. Para compulsão alimentar, não apresente essas ferramentas como solução — a evidência ainda é muito incerta — e mantenha o acompanhamento profissional direto como abordagem principal nesses casos." }
+      ]
+    },
+
+    /* ------------------------------------------------------------------ */
+    {
+      id: "redackd-produtos-alcalinizantes-vs-bicarbonato-drc-ecr-piloto",
       categoria: "Clínica",
       areas: ["Renal", "Clínica"],
       data: "22 out 2026",
-      title: "ECR cruzado (DK-Lib CKD): liberalizar o potássio de frutas e vegetais aumenta a excreção urinária de potássio sem elevar o potássio sérico em adultos com doença renal crônica",
-      resumo: "Ensaio clínico randomizado cruzado, aberto, com 30 adultos de Winnipeg (Canadá) com doença renal crônica (TFGe 15-45 mL/min/1,73m² e potássio sérico basal de 4,5-5,5 mEq/L) comparou, por 6 semanas cada, uma dieta liberalizada de potássio vindo de frutas e vegetais (cerca de 3.500 mg/dia) com a dieta padrão restrita em potássio (abaixo de 2.000 mg/dia): a dieta liberalizada aumentou a excreção urinária de potássio sem elevar significativamente o potássio sérico. Os resultados foram apresentados no Kidney Week 2026 (American Society of Nephrology) e ainda não foram publicados como artigo completo revisado por pares com os dados numéricos detalhados.",
-      mudou: "Soma-se a outros sinais recentes — incluindo o estudo de coorte KNOW-CKD já destacado neste feed — de que a restrição rígida e generalizada de potássio proveniente de frutas e vegetais pode não ser necessária para todos os pacientes com DRC: os rins parecem conseguir excretar o potássio extra sem elevar o nível sérico, ao menos neste subgrupo com função renal moderadamente reduzida e potássio basal não muito elevado.",
-      aplicar: "Antes de restringir automaticamente frutas e vegetais ricos em potássio em todo paciente com DRC, avalie individualmente a TFGe e o potássio sérico basal — para pacientes com função renal moderadamente reduzida e potássio sérico não elevado, pode haver espaço para liberalizar o consumo de frutas e vegetais, mas trate este resultado como preliminar (apresentado em congresso, ainda sem artigo completo publicado) e mantenha o monitoramento laboratorial ao ajustar a conduta.",
-      evidencia: 3,
-      link: "https://doi.org/10.1681/ASN.2026t1yq1btf",
+      title: "ECR piloto de factibilidade (ReDACKD): entregar frutas e vegetais alcalinizantes em casa é viável como alternativa ao bicarbonato de sódio oral na acidose metabólica da doença renal crônica, mas o estudo é pequeno demais para provar equivalência",
+      resumo: "Ensaio clínico randomizado piloto, em dois centros (Winnipeg e Halifax, Canadá), testou a factibilidade de entregar semanalmente frutas e vegetais alcalinizantes (produtores de base) no domicílio, comparado a bicarbonato de sódio oral, em 36 adultos com doença renal crônica e acidose metabólica: o bicarbonato sérico não diferiu de forma estatisticamente significativa entre os grupos, mas a amostra pequena, própria de um estudo piloto de factibilidade, não permite concluir que as duas estratégias sejam equivalentes. Os resultados foram apresentados no Kidney Week 2026 (American Society of Nephrology) e ainda não foram publicados como artigo completo revisado por pares.",
+      mudou: "Soma-se a outros sinais recentes — incluindo o estudo DK-Lib CKD já destacado neste feed — de que intervenções alimentares com frutas e vegetais podem ser uma alternativa viável e aceitável ao bicarbonato de sódio oral para tratar a acidose metabólica da doença renal crônica, mas este estudo específico testou principalmente a factibilidade da entrega domiciliar, não a eficácia comparativa — os dois tratamentos ainda não podem ser considerados comprovadamente equivalentes.",
+      aplicar: "Ao discutir com a equipe médica alternativas ao bicarbonato de sódio oral para acidose metabólica em pacientes com DRC, pode-se citar a entrega domiciliar de frutas e vegetais alcalinizantes como estratégia factível e em estudo — mas trate o resultado como preliminar (resumo de congresso, amostra pequena) e não substitua o bicarbonato já prescrito sem acompanhamento laboratorial e orientação médica.",
+      evidencia: 2,
+      link: "https://doi.org/10.1681/ASN.2026j3pzr03c",
       fonte: {
-        autores: "Tangri, Seniuk, Hager e cols.",
-        revista: "Resumo apresentado no Kidney Week 2026 (American Society of Nephrology), Denver",
+        autores: "Tangri e cols.",
+        revista: "Resumo apresentado no Kidney Week 2026 (American Society of Nephrology), Denver — Abstract TH-PO1248",
         ano: "2026",
-        desenho: "Ensaio clínico randomizado cruzado, aberto, de 2 períodos",
-        amostra: "30 adultos de Winnipeg (Canadá) com DRC (TFGe 15-45 mL/min/1,73m², potássio sérico basal 4,5-5,5 mEq/L); protocolo publicado em BMC Nephrology em 2023 (estudo DK-Lib CKD, NCT05090865)",
-        doi: "10.1681/ASN.2026t1yq1btf",
-        acesso: "Resumo de congresso (Abstract TH-PO1247); protocolo completo com acesso aberto em BMC Nephrology (PMC10576319); aguardar publicação do artigo completo com os resultados"
+        desenho: "Ensaio clínico randomizado piloto de factibilidade, 2 centros",
+        amostra: "36 adultos com DRC e acidose metabólica, em Winnipeg e Halifax (Canadá)",
+        doi: "10.1681/ASN.2026j3pzr03c",
+        acesso: "Resumo de congresso; aguardar publicação do artigo completo com os resultados detalhados"
       },
       leitura: [
-        { h: "A pergunta do estudo", p: "A orientação clássica para doença renal crônica (DRC) é restringir alimentos ricos em potássio, incluindo frutas e vegetais, para evitar hipercalemia. Mas essa restrição pode reduzir a qualidade geral da dieta, e evidências recentes sugerem que a capacidade renal de excretar potássio pode ser maior do que se pensava em pacientes com função renal moderadamente reduzida. Os autores testaram diretamente, em um ensaio randomizado, se liberalizar o potássio de frutas e vegetais eleva o potássio sérico." },
-        { h: "Como o estudo foi feito", p: "O ensaio cruzado, aberto, randomizou 30 adultos de Winnipeg com DRC (TFGe 15-45 mL/min/1,73m² e potássio sérico basal entre 4,5 e 5,5 mEq/L) para seguir, em ordem randomizada, uma dieta liberalizada de potássio de frutas e vegetais (cerca de 3.500 mg/dia) e a dieta padrão restrita (abaixo de 2.000 mg/dia), por 6 semanas cada, com um período de washout entre as fases. O protocolo completo do estudo (DK-Lib CKD) foi publicado em 2023 na BMC Nephrology." },
-        { h: "O que foi encontrado", p: "A dieta liberalizada de potássio aumentou a excreção urinária de potássio em relação à dieta restrita, sem elevar de forma estatisticamente significativa o potássio sérico. Os resultados foram apresentados como resumo (Abstract TH-PO1247) no Kidney Week 2026, em Denver, mas os valores numéricos detalhados (médias, intervalos de confiança) ainda não estão disponíveis em artigo completo revisado por pares." },
-        { h: "O que isso não responde", p: "Por ora, os dados vêm de um resumo de congresso, não de um artigo completo revisado por pares — os números exatos, a análise estatística detalhada e eventuais limitações metodológicas ainda precisam ser verificados na publicação final. A amostra também é pequena (30 participantes) e restrita a um perfil específico de função renal e potássio basal, o que limita a generalização para pacientes com DRC mais avançada ou potássio basal mais alto." },
-        { h: "Na prática do consultório", p: "Evite restringir automaticamente frutas e vegetais ricos em potássio em todo paciente com DRC — avalie individualmente a TFGe e o potássio sérico basal antes de decidir. Para pacientes com perfil semelhante ao deste estudo (função renal moderadamente reduzida, potássio sérico não muito elevado), pode haver espaço para liberalizar o consumo, mas trate o achado como preliminar até a publicação do artigo completo, e mantenha o monitoramento laboratorial ao fazer qualquer ajuste." }
+        { h: "A pergunta do estudo", p: "O bicarbonato de sódio oral é o tratamento padrão para a acidose metabólica da doença renal crônica (DRC), mas frutas e vegetais alcalinizantes vêm sendo estudados como alternativa alimentar, com potencial benefício adicional para a qualidade geral da dieta. Antes de testar eficácia em larga escala, os autores avaliaram se é factível entregar esses alimentos semanalmente no domicílio dos pacientes, como alternativa prática ao bicarbonato." },
+        { h: "Como o estudo foi feito", p: "O ensaio piloto de factibilidade, em dois centros (Winnipeg e Halifax, Canadá), randomizou 36 adultos com DRC e acidose metabólica para receber entrega semanal de frutas e vegetais alcalinizantes no domicílio ou para tomar bicarbonato de sódio oral, avaliando a factibilidade logística da entrega e, secundariamente, o bicarbonato sérico." },
+        { h: "O que foi encontrado", p: "O bicarbonato sérico não diferiu de forma estatisticamente significativa entre os grupos de frutas/vegetais e bicarbonato oral. Os resultados foram apresentados como resumo (Abstract TH-PO1248) no Kidney Week 2026, em Denver, sem artigo completo revisado por pares disponível até o momento desta curadoria." },
+        { h: "O que isso não responde", p: "Por ser um estudo piloto de factibilidade, com apenas 36 participantes, ele não tem poder estatístico para provar que as duas estratégias são equivalentes em controlar a acidose metabólica — a ausência de diferença significativa pode refletir tamanho de amostra insuficiente, não equivalência real. Os dados detalhados (valores numéricos, intervalos de confiança) ainda não estão disponíveis em publicação revisada por pares." },
+        { h: "Na prática do consultório", p: "Evite apresentar a entrega domiciliar de frutas e vegetais alcalinizantes como substituto comprovadamente equivalente ao bicarbonato de sódio oral — trate-a, por ora, como uma estratégia promissora e factível, ainda em fase de estudo piloto. Qualquer mudança de conduta em paciente com DRC e acidose metabólica deve manter o monitoramento laboratorial e a orientação da equipe médica responsável." }
       ]
     }
   ]
